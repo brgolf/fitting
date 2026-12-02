@@ -3,9 +3,12 @@
 body{background:var(--paper);color:var(--ink)}
 body h1,body h2,body h3,body .business-footer .logo{color:#243c33}
 body .hero h1 em{color:#476c56}
-body .hero .hero-copy>.eyebrow,body .hero .hero-copy>.studio-name{color:#715b35!important}
 body .hero .booking-preview h2{color:#243c33}
 body header{background:var(--paper);border-color:#dddcd1;min-height:90px;backdrop-filter:blur(16px)}
+body header:has(#main-navigation) {
+  min-height: 72px;
+  padding-block: 10px;
+}
 body .logo,body .business-details strong{color:#243c33}
 body .main-navigation .nav-group>summary,body .main-navigation .nav-blog-direct{background:transparent;color:#294638;border-color:#d5dbd2}
 body .main-navigation .nav-group>summary:hover,body .main-navigation .nav-blog-direct:hover,body .main-navigation .nav-group[open]>summary{background:#e3e9df;color:#243c33;border-color:#bbc9bd}
@@ -13,12 +16,12 @@ body .nav-submenu{background:var(--paper);border-color:#d5dbd2;box-shadow:0 14px
 body .nav-submenu a{color:#294638}body .nav-submenu a:hover{background:#eef1e9}
 body .menu-toggle{color:#294638;border-color:#bcc9bd}
 body .hero {
-  min-height: 650px;
-  padding: 48px 7%;
-  grid-template-columns: minmax(0, 1.15fr) minmax(300px, .8fr);
+  min-height: 0;
+  padding: clamp(18px, 3.3svh, 36px) clamp(24px, 5vw, 84px);
+  grid-template-columns: minmax(0, 1fr) minmax(300px, clamp(350px, 36vw, 560px));
   grid-template-areas: "copy storefront" "copy booking";
-  column-gap: 7%;
-  row-gap: 20px;
+  column-gap: clamp(24px, 5vw, 78px);
+  row-gap: clamp(10px, 1.6svh, 18px);
   align-items: center;
   background: var(--paper);
 }
@@ -27,6 +30,8 @@ body .hero-copy { grid-area: copy; }
   grid-area: storefront;
   overflow: hidden;
   aspect-ratio: 16 / 9;
+  width: 100%;
+  height: clamp(150px, 26svh, 290px);
   border: 1px solid #d7d9cc;
   border-radius: 24px;
   background: #e8ede3;
@@ -44,23 +49,85 @@ body .hero-copy { grid-area: copy; }
   from { transform: scale(1); }
   to { transform: scale(1.2); }
 }
-body .hero-copy h1{font-size:clamp(42px,4.9vw,70px);color:#203c30;line-height:1.22;letter-spacing:-2.4px}
-body .hero-copy>.eyebrow,body .hero .studio-name{color:#715b35}
-body .hero .equipment-logos{margin-top:24px;margin-bottom:22px}
-body .hero-copy .lead,body .hero-copy .hero-hours{color:#425e50}
+body .hero-copy h1{font-size:clamp(40px, min(4.6vw, 7.8svh), 68px);color:#203c30;line-height:1.12;letter-spacing:-2.4px;margin:0}
+body .hero .hero-intro > :is(.eyebrow, .studio-name) {
+  color: #715b35;
+  font-size: clamp(12px, 1.6svh, 15px);
+  line-height: 1.45;
+  margin: 0 0 clamp(8px, 1.4svh, 14px);
+}
+body .hero .equipment-logos { margin: clamp(16px, 2.8svh, 28px) 0 12px; }
+body .hero-copy .lead,
+body .hero-copy .hero-hours {
+  color: #425e50;
+  font-size: clamp(14px, 1.7svh, 17px);
+  line-height: 1.55;
+  margin: 0 0 16px;
+}
+body .hero-copy .hero-hours { font-size: 14px; margin: 14px 0 0; }
+.hero-hours .hours-range { white-space: nowrap; }
+body .hero-copy > .button { min-height: 44px; padding: 10px 20px; }
 body .hero-phone{color:#294e40;border-color:#92a597}
 body .button,body .contact-actions .button{background:#294e40;color:#fffdf6;border-color:#294e40}
 body .button:hover{background:#1d3e30}
-.booking-preview{grid-area:booking;background:var(--paper);border:1px solid #d7d9cc;border-radius:24px;padding:34px;box-shadow:0 18px 50px #2946380c}
-.booking-preview .eyebrow{color:var(--lime);margin-bottom:12px}
-body .booking-preview h2{font-size:30px;line-height:1.4;margin-bottom:16px}
-.booking-preview p{color:#56685f;line-height:1.8}
-.booking-preview .button{display:flex;width:100%;justify-content:space-between;margin-top:24px;cursor:pointer;font:inherit}
-.booking-preview .naver-booking{margin-top:12px;font-size:16px;min-height:48px}
-.booking-preview .booking-phone{color:#294e40;font-size:15px}
-.booking-preview .preview-hours{border-top:1px solid #dedfd5;padding-top:20px;margin-top:24px;font-size:14px}
+.booking-preview{grid-area:booking;background:var(--paper);border:1px solid #d7d9cc;border-radius:20px;padding:clamp(15px, 2.5svh, 28px);box-shadow:0 18px 50px #2946380c}
+.booking-preview .eyebrow{color:var(--lime);margin:0 0 7px;font-size:12px}
+body .booking-preview h2 {
+  font-size: clamp(23px, 3.1svh, 29px);
+  line-height: 1.28;
+  margin: 0 0 8px;
+}
+.booking-preview p { color: #56685f; line-height: 1.5; margin: 0; font-size: 15px; }
+body .booking-preview > :is(.button, .naver-booking) {
+  display: flex;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 14px;
+  align-items: center;
+  font-size: 15px;
+  line-height: 1.3;
+  margin: 8px 0 0;
+}
+body .booking-preview > .button { justify-content: space-between; gap: 8px; margin-top: 12px; cursor: pointer; text-align: left; }
+.booking-preview .booking-phone { color: #294e40; margin-top: 8px; font-size: 14px; }
+.booking-preview .preview-hours {
+  border-top: 1px solid #dedfd5;
+  padding-top: 8px;
+  margin-top: 8px;
+  font-size: 13px;
+}
 body .service-strip{background:var(--paper);color:#243c33;border-color:#d3dacd}
-body .service-strip>a{border-color:#cbd5c7}body .service-strip small{color:#56685f}
+body .service-strip {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) max-content;
+  padding: 0 clamp(24px, 5vw, 84px);
+}
+body .service-strip > a {
+  min-width: 0;
+  min-height: 60px;
+  padding: 9px 16px;
+  border-color: #cbd5c7;
+}
+body .service-strip > a > span:first-of-type {
+  font-size: 15px;
+  line-height: 1.3;
+}
+body .service-strip small {
+  margin-top: 3px;
+  color: #56685f;
+  font-size: 13px;
+  line-height: 1.3;
+}
+body .service-strip > a.service-chat {
+  position: static;
+  align-self: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-left: 10px;
+  padding: 6px 14px;
+  border: 0;
+  box-shadow: none;
+  font-size: 13px;
+}
 body .service-strip b,body .service-strip a>span:last-child{color:var(--lime)}
 body .section{padding-top:72px;padding-bottom:72px}
 body .about,body .studio,body .fitting-faq,body .news-section,body #journal,body #cases{background:var(--paper);border-color:#d9ded2}
@@ -140,9 +207,86 @@ body .naver-direction:hover {
   background: #02ac4d;
 }
 :focus-visible{outline:3px solid var(--lime);outline-offset:4px}
-@media(max-width:1080px){body .hero{grid-template-columns:1fr 1fr;gap:30px}body .main-navigation{background:var(--paper)}body .hero-copy h1{font-size:48px}}
-@media(max-width:700px){body header{min-height:80px}body .hero{grid-template-columns:1fr;grid-template-areas:"storefront" "copy" "booking";padding:24px 6% 38px;gap:28px;min-height:0}.hero-storefront{aspect-ratio:16/10;border-radius:16px}.hero-storefront img{animation-duration:9s}body .hero-copy h1{font-size:43px}body .hero-copy .hero-hours{font-size:14px}body .hero .equipment-logos{margin-top:20px;margin-bottom:18px}.booking-preview{padding:24px}body .section{padding:50px 6%}body .program-photo{height:280px}body .care-grid img{height:320px}body .product-guide img{height:250px}body #studio .studio-photo img{height:190px}body .booking-dialog .quick-booking{padding:10px 18px 22px}body .mobile-contact{background:var(--paper)}body .mobile-contact a{background:#294e40;color:white}body .mobile-contact a+a{background:#fee500;color:#191600}body .floating-contact{font-size:14px}body #journal .blog-post h3{font-size:16px}}
+@media(max-width:1080px){body .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:26px}body .main-navigation{background:var(--paper)}}
+@media(max-width:700px){body .section{padding:50px 6%}body .program-photo{height:280px}body .care-grid img{height:320px}body .product-guide img{height:250px}body #studio .studio-photo img{height:190px}body .booking-dialog .quick-booking{padding:10px 18px 22px}body .mobile-contact{background:var(--paper)}body .mobile-contact a{background:#294e40;color:white}body .mobile-contact a+a{background:#fee500;color:#191600}body .floating-contact{font-size:14px}body #journal .blog-post h3{font-size:16px}}
+@media (360px <= width <= 700px), (min-width: 701px) and (max-height: 850px) {
+  .booking-preview {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 8px;
+  }
+  .booking-preview > :not(.button, .naver-booking) { grid-column: 1 / -1; }
+  body .booking-preview > .button { margin-top: 8px; }
+}
+@media (min-width: 701px) and (max-height: 850px) {
+  body .hero { padding-block: 18px; }
+  .hero-storefront { height: clamp(138px, 25svh, 215px); }
+  body .booking-preview > :is(.button, .naver-booking) { padding-inline: 10px; }
+}
+@media (701px <= width <= 850px) and (max-height: 850px) {
+  .booking-preview p { font-size: 14px; }
+  .booking-preview .preview-hours { font-size: 13px; }
+  body .booking-preview > :is(.button, .naver-booking) { font-size: 13px; }
+  body .service-strip > a:not(.service-chat) { padding-inline: 10px; }
+}
+@media (max-width: 700px) {
+  body header:has(#main-navigation) { min-height: 64px; padding-block: 7px; }
+  body .hero {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    grid-template-areas:
+      "intro storefront"
+      "logos logos"
+      "lead lead"
+      "call hours"
+      "booking booking";
+    align-items: center;
+    padding: 12px 5%;
+    gap: 8px 12px;
+  }
+  body .hero-copy { display: contents; }
+  body .hero-intro { grid-area: intro; }
+  body .hero-copy h1 { font-size: clamp(23px, 6.2vw, 34px); letter-spacing: -1.35px; }
+  body .hero .hero-intro > :is(.eyebrow, .studio-name) { font-size: 11px; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .hero-storefront { height: clamp(100px, 16svh, 150px); border-radius: 14px; }
+  .hero-storefront img { animation-duration: 9s; }
+  body .hero .equipment-logos { grid-area: logos; margin: 0; }
+  body .hero-copy .lead { grid-area: lead; font-size: 13px; line-height: 1.4; margin: 0; }
+  body .hero-copy > .button {
+    grid-area: call;
+    min-height: 44px;
+    padding: 6px 10px;
+    font-size: 13px;
+    justify-self: start;
+  }
+  body .hero-copy .hero-hours {
+    grid-area: hours;
+    font-size: 12px;
+    line-height: 1.4;
+    margin: 0;
+  }
+  .booking-preview { padding: 12px; border-radius: 14px; }
+  body .booking-preview h2 { font-size: 22px; }
+  .booking-preview p { font-size: 13px; }
+  .booking-preview .preview-hours { font-size: 12px; }
+  body .booking-preview > :is(.button, .naver-booking) { padding-inline: 8px; font-size: 13px; }
+  body .booking-preview > .button { margin-top: 8px; }
+  body .service-strip { padding-inline: 5%; }
+  body .service-strip > a {
+    gap: 4px;
+    padding: 8px 7px;
+    border-right: 1px solid #cbd5c7;
+    border-bottom: 0;
+  }
+  body .service-strip > a:last-child { border-right: 0; }
+  body .service-strip > a > span:first-of-type { font-size: 12px; }
+  body .service-strip > a > span:last-child { font-size: 12px; }
+  body .service-strip small { font-size: 11px; }
+}
 @media (max-width: 620px) {
-  body .floating-contact { display: none; }
+  body .service-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  body .service-strip > a.service-chat { display: none; }
+  body .service-strip > a:nth-child(3) { border-right: 0; }
+  /* The introduction already shows these hours and parking details on small screens. */
+  .booking-preview .preview-hours { display: none; }
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-storefront img{animation:none}}

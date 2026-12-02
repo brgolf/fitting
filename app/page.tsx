@@ -30,13 +30,15 @@ export default function Page() {
             />
           </div>
           <div className="hero-copy">
-            <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
-            <p className="studio-name">부산 동래 바른골프피팅센터</p>
-            <h1>
-              데이터로 증명하는
-              <br />
-              <em>골프피팅</em>
-            </h1>
+            <div className="hero-intro">
+              <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
+              <p className="studio-name">부산 동래 바른골프피팅센터</p>
+              <h1>
+                데이터로 증명하는
+                <br />
+                <em>골프피팅</em>
+              </h1>
+            </div>
             <div
               className="equipment-logos"
               role="group"
@@ -70,7 +72,8 @@ export default function Page() {
               전화 상담 연결하기 <span>↗</span>
             </a>
             <p className="hero-hours">
-              평일 11:00–20:00 / 토·일 11:00–18:00
+              <span className="hours-range">평일 11:00–20:00</span>{" / "}
+              <span className="hours-range">토·일 11:00–18:00</span>
               <br />
               사직야구장 맞은편 · 지하 2~3층 무료주차 (삼정자이언츠파크)
             </p>
@@ -113,6 +116,15 @@ export default function Page() {
               방문안내<small>지하 2·3층 무료 주차</small>
             </span>
             <span>↗</span>
+          </a>
+          <a
+            className="floating-contact kakao service-chat"
+            id="floating-contact"
+            href="https://pf.kakao.com/_BxaZVn/chat"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            카카오톡 1:1 상담 ↗
           </a>
         </div>
         <section className="about section" id="about">
@@ -1246,15 +1258,6 @@ export default function Page() {
           카카오톡 상담 ↗
         </a>
       </div>
-      <a
-        className="floating-contact kakao"
-        id="floating-contact"
-        href="https://pf.kakao.com/_BxaZVn/chat"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        카카오톡 1:1 상담 ↗
-      </a>
     </>
   );
 }
