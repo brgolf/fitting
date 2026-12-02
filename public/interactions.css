@@ -1,0 +1,111 @@
+/* Only add motion when it matches the visitor's motion preference. */
+@media (prefers-reduced-motion: no-preference) {
+  :is(
+    button:enabled,
+    summary,
+    a.button,
+    a.nav-button,
+    .nav-blog-direct,
+    .nav-submenu a,
+    .naver-booking,
+    .booking-phone,
+    .direction-button,
+    .floating-contact,
+    .mobile-contact a
+  ) {
+    transition-property:
+      translate, scale, background-color, border-color, color, box-shadow;
+    transition-duration: 180ms;
+    transition-timing-function: ease-out;
+  }
+
+  :is(
+    button:enabled,
+    summary,
+    a.button,
+    a.nav-button,
+    .nav-blog-direct,
+    .nav-submenu a,
+    .naver-booking,
+    .booking-phone,
+    .direction-button,
+    .floating-contact,
+    .mobile-contact a
+  ):focus-visible {
+    translate: 0 -2px;
+  }
+
+  [data-photo-motion],
+  .photo-dialog[open] #photo-full {
+    animation: photo-reveal 480ms ease-out;
+  }
+
+  :is(.card, .studio-photo, .static-store-map, .blog-post) img {
+    transition:
+      scale 260ms ease-out,
+      transform 260ms ease-out;
+  }
+
+  :is(.card, .studio-photo, .static-store-map, .blog-post):focus-visible img {
+    scale: 1.03;
+  }
+
+  @media (hover: hover) {
+    :is(
+      button:enabled,
+      summary,
+      a.button,
+      a.nav-button,
+      .nav-blog-direct,
+      .nav-submenu a,
+      .naver-booking,
+      .booking-phone,
+      .direction-button,
+      .floating-contact,
+      .mobile-contact a
+    ):hover {
+      translate: 0 -2px;
+    }
+
+    :is(.card, .studio-photo, .static-store-map, .blog-post):hover img {
+      scale: 1.03;
+    }
+  }
+
+  :is(
+    button:enabled,
+    summary,
+    a.button,
+    a.nav-button,
+    .nav-blog-direct,
+    .nav-submenu a,
+    .naver-booking,
+    .booking-phone,
+    .direction-button,
+    .floating-contact,
+    .mobile-contact a
+  ):is(:active, [data-touch-pressed]) {
+    translate: 0 0;
+    scale: 0.97;
+    transition-duration: 65ms;
+  }
+
+  :is(.card, .studio-photo, .static-store-map, .blog-post):is(
+      :active,
+      [data-touch-pressed]
+    )
+    img {
+    scale: 0.98;
+  }
+}
+
+@keyframes photo-reveal {
+  from {
+    opacity: 0.88;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
