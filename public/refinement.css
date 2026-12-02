@@ -440,3 +440,110 @@ body .fitting-services h3 {
     padding-inline: 6%;
   }
 }
+
+/* Visible location near the introduction; keep the complete supplied map. */
+body .hero { grid-template-areas: "copy storefront" "copy booking" "map map"; }
+.hero-map { grid-area:map; display:flex; gap:20px; align-items:center; border:1px solid #d7dfd1; border-radius:16px; background:#f4f7f0; padding:12px 20px; color:#294e40; text-decoration:none; }
+.hero-map img { width:180px; height:126px; object-fit:contain; background:#fff; border-radius:9px; flex-shrink:0; }
+.hero-map strong,.hero-map span,.hero-map small { display:block; }
+.hero-map strong { font-size:19px; margin-bottom:4px; }
+.hero-map span { font-size:15px; }.hero-map small { font-size:13px; color:#53684f; margin-top:5px; }
+.hero-map:hover { border-color:#718968; box-shadow:0 5px 16px #294e4010; }
+/* Begin with the entire storefront, then approach its central entrance. */
+.hero-storefront { background:#e9ece6; }
+.hero-storefront img { object-fit:contain; object-position:center; transform-origin:50% 63%; animation:storefront-door-approach 10s cubic-bezier(.2,.1,.35,1) 1 both; will-change:transform; }
+@keyframes storefront-door-approach { from { transform:scale(1); } to { transform:scale(2.15); } }
+.sticky-booking { position:fixed; right:22px; bottom:22px; z-index:80; display:flex; align-items:center; gap:18px; min-height:50px; padding:13px 21px; border-radius:30px; background:#294e40; color:#fffdf4; font-size:16px; font-weight:600; text-decoration:none; box-shadow:0 5px 20px #173d3440; }
+.sticky-booking:hover { background:#1c3c2e; }
+body:has(dialog[open]) .sticky-booking { visibility:hidden; }
+body .business-footer { padding-bottom:100px; }
+@media (max-width:700px) {
+  body .hero { grid-template-areas:"intro storefront" "logos logos" "lead lead" "call hours" "booking booking" "map map"; }
+  .hero-map { padding:8px; gap:12px; border-radius:12px; }
+  .hero-map img { width:128px; height:94px; }
+  .hero-map strong { font-size:15px; }.hero-map span { font-size:13px; }.hero-map small { font-size:12px; line-height:1.5; }
+  .hero-storefront img { animation-duration:10s; }
+  .sticky-booking { right:12px; bottom:calc(68px + env(safe-area-inset-bottom)); min-height:46px; padding:10px 16px; font-size:14px; }
+  body .section { padding:28px 5%; }
+  body h2 { font-size:26px; line-height:1.3; margin-bottom:14px; }
+  body main .section p:not(.eyebrow) { font-size:15px; line-height:1.65; }
+  body .eyebrow { font-size:11px; margin-bottom:8px; }
+  body .section-top { margin-bottom:16px; gap:10px; }
+  body .about { display:grid; grid-template-columns:110px minmax(0,1fr); gap:12px; align-items:start; }
+  .about .philosophy-visual { grid-column:1; grid-row:1 / 3; margin:0; }
+  .about .philosophy-visual>.eyebrow { padding:0; font-size:10px; letter-spacing:.5px; }
+  .about .philosophy-model-kit { width:100%; max-width:110px; margin:0; padding:3px; border-radius:9px; }
+  .about .philosophy-model-kit figcaption { font-size:8px; letter-spacing:0; padding:4px 0; }
+  .about>div:last-child { display:contents; }
+  body .about>div:last-child>h2 { grid-column:2; font-size:23px; margin:0; }
+  body .about>div:last-child>p { grid-column:2; margin:0; }
+  .about .principles { grid-column:1 / -1; font-size:12px; gap:8px; margin:0; flex-wrap:wrap; }
+  .about .measurement-methods { grid-column:1 / -1; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:4px; }
+  .about .measurement-card { padding:12px; border-radius:12px; }
+  .about .measurement-card .method-logo { margin-bottom:10px; max-width:100%; }
+  body .about .measurement-card h3 { font-size:17px; margin-bottom:8px; }
+  body main .about.section .measurement-card p:not(.method-brand) { font-size:14px; line-height:1.6; }
+  body #fitter { display:grid; grid-template-columns:minmax(0,1fr) 116px; gap:12px; align-items:center; }
+  body #fitter h2 { font-size:24px; }
+  body #fitter .fitter-swing { width:116px; max-width:100%; margin:0; }
+  body #fitter .fitter-swing img { width:100%; height:116px; object-fit:contain; }
+  body #fitter .fitter-copy p { margin-bottom:10px; }
+  .fitting-services { --service-photo-height:128px; gap:24px; padding:26px 5%; }
+  .fitting-services .section-top { min-height:0; margin-bottom:12px; }
+  .fitting-services .cards { display:grid; grid-template-columns:1fr; gap:10px; }
+  body .fitting-services .card { display:grid; grid-template-columns:104px minmax(0,1fr); gap:5px 12px; padding:12px; border-radius:12px; align-items:start; }
+  body .fitting-services .card .card-top { grid-column:1 / -1; font-size:10px; }
+  body .fitting-services .card .program-photo { grid-column:1; grid-row:2 / 5; height:120px; margin:0; }
+  body .fitting-services .card :is(h3,p,.tag) { grid-column:2; margin:0; }
+  body .fitting-services .card h3 { font-size:19px; }
+  body main .fitting-services .card p { font-size:14px; line-height:1.55; }
+  body .fitting-services .card .tag { justify-self:start; font-size:11px; padding:4px 8px; }
+  body #care .care-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+  body #care.fitting-care .care-grid article>.care-photo-crop { height:128px; }
+  body #care.fitting-care .care-grid article>div:not(.care-photo-crop) { padding:12px; }
+  body #care.fitting-care h3 { font-size:18px; }
+  body main #care.fitting-care p:not(.eyebrow) { font-size:14px; line-height:1.6; }
+  body .process { display:block; }
+  body .process ol { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:16px; }
+  body .process li { padding:12px 0; margin:0; }
+  body .process h3 { font-size:18px; }.process li p { margin:0; }
+  body .info-columns { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+  body .info-columns h3 { font-size:18px; margin-bottom:8px; }
+  body #studio .equipment-summary { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-bottom:18px; }
+  #studio .equipment-summary article:last-child { grid-column:1 / -1; }
+  body #studio .equipment-summary article { padding:12px; }
+  body #studio .equipment-summary h3 { font-size:18px; }
+  body #studio .equipment-summary p:not(.eyebrow) { font-size:14px; line-height:1.6; margin-bottom:0; }
+  body #studio .studio-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:8px; }
+  body #studio .studio-photo img { height:90px; max-height:none; object-fit:cover; }
+  body #studio .studio-photo { border-radius:10px; }
+  body #studio .studio-item figcaption { padding-top:8px; }
+  body #studio .studio-item figcaption>span { font-size:9px; letter-spacing:.2px; }
+  body #studio .studio-item h3 { font-size:15px; line-height:1.45; margin-top:4px; }
+  body #studio .photo-expand { padding:4px; right:5px; bottom:5px; }
+  body #products .product-guide-grid { grid-template-columns:1fr; gap:12px; margin-top:16px; }
+  body #products .product-guide-grid article { display:grid; grid-template-columns:94px minmax(0,1fr); gap:5px 12px; margin:0; padding:12px; border-radius:12px; }
+  body #products .product-guide-grid img { grid-column:1; grid-row:1 / 4; width:94px; height:110px; aspect-ratio:auto; object-fit:contain; border-radius:8px; }
+  body #products .product-guide-grid article :is(h3,p,a) { grid-column:2; margin:0; }
+  body #products h3 { font-size:20px; }
+  body #products .product-guide-grid article p { font-size:14px; line-height:1.55; }
+  body #journal .blog-post { grid-template-columns:64px minmax(0,1fr) 12px; gap:10px; padding:10px 0; }
+  body #journal .blog-post-thumb { width:64px; height:54px; }
+  body #journal .blog-post h3 { font-size:15px; -webkit-line-clamp:2; }
+  body .visit-info { padding:18px 14px; margin-top:0; }
+  body .visit-details dl { display:grid; grid-template-columns:74px minmax(0,1fr); gap:8px 10px; }
+  body .visit-details :is(dt,dd) { margin:0; font-size:14px; }
+  body .visit-map .static-store-map img { height:190px; width:100%; object-fit:contain; }
+  body .visit-map .map-store-label { padding:10px; }
+  body .fitting-faq { gap:10px; }
+  body .faq-list summary { padding-block:14px; font-size:16px; }
+  body .booking-links { gap:10px; }
+  body .business-footer { padding:24px 5% 135px; gap:16px; }
+  body .business-details p { font-size:12px; }
+}
+@media (max-width:359px) {
+  body #fitter { grid-template-columns:minmax(0,1fr) 88px; }
+  body #fitter .fitter-swing { width:88px; }body #fitter .fitter-swing img { height:100px; }
+  .hero-map { gap:8px; }.hero-map img { width:104px; height:80px; }
+}
+@media(prefers-reduced-motion:reduce) { .hero-storefront img { animation:none; will-change:auto; } }

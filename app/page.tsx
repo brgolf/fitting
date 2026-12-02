@@ -149,6 +149,10 @@ export default function Page() {
               전화로 예약하기 · 0507-1390-5980 ↗
             </a>
           </aside></ReservationBooking>
+          <a className="hero-map" href="https://map.naver.com/p/entry/place/1759569518" target="_blank" rel="noopener noreferrer" aria-label="매장 약도 보기 · 네이버 지도 열기">
+            <img src={sitePath("assets/store-location-map.png")} width={764} height={557} alt="사직야구장 맞은편 삼정자이언츠파크 매장 위치 약도" decoding="async" />
+            <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
+          </a>
         </section>
         <div className="service-strip">
           <a href="#programs">
@@ -1280,6 +1284,7 @@ export default function Page() {
         </div>
       </footer>
       <PhotoDialog />
+      <a className="sticky-booking" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">시타·피팅 예약 신청 <span aria-hidden="true">↗</span></a>
       <div className="mobile-contact">
         <a href="tel:050713905980">
           <svg
