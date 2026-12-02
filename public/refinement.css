@@ -12,9 +12,38 @@ body .main-navigation .nav-group>summary:hover,body .main-navigation .nav-blog-d
 body .nav-submenu{background:var(--paper);border-color:#d5dbd2;box-shadow:0 14px 35px #29463814}
 body .nav-submenu a{color:#294638}body .nav-submenu a:hover{background:#eef1e9}
 body .menu-toggle{color:#294638;border-color:#bcc9bd}
-body .hero{min-height:650px;padding:64px 7%;grid-template-columns:minmax(0,1.15fr) minmax(300px,.8fr);gap:7%;background:var(--paper);align-items:center}
-body .hero::before{background-color:transparent;opacity:.16;filter:saturate(.65)}
-body .hero::after{background:linear-gradient(90deg,#fff 0%,#fffffff2 46%,#ffffff80 100%)}
+body .hero {
+  min-height: 650px;
+  padding: 48px 7%;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, .8fr);
+  grid-template-areas: "copy storefront" "copy booking";
+  column-gap: 7%;
+  row-gap: 20px;
+  align-items: center;
+  background: var(--paper);
+}
+body .hero-copy { grid-area: copy; }
+.hero-storefront {
+  grid-area: storefront;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #d7d9cc;
+  border-radius: 24px;
+  background: #e8ede3;
+}
+.hero-storefront img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 46%;
+  transform-origin: 50% 55%;
+  animation: storefront-approach 8s ease-out both;
+}
+@keyframes storefront-approach {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
 body .hero-copy h1{font-size:clamp(42px,4.9vw,70px);color:#203c30;line-height:1.22;letter-spacing:-2.4px}
 body .hero-copy>.eyebrow,body .hero .studio-name{color:#715b35}
 body .hero .equipment-logos{margin-top:24px;margin-bottom:22px}
@@ -22,7 +51,7 @@ body .hero-copy .lead,body .hero-copy .hero-hours{color:#425e50}
 body .hero-phone{color:#294e40;border-color:#92a597}
 body .button,body .contact-actions .button{background:#294e40;color:#fffdf6;border-color:#294e40}
 body .button:hover{background:#1d3e30}
-.booking-preview{background:var(--paper);border:1px solid #d7d9cc;border-radius:24px;padding:34px;box-shadow:0 18px 50px #2946380c}
+.booking-preview{grid-area:booking;background:var(--paper);border:1px solid #d7d9cc;border-radius:24px;padding:34px;box-shadow:0 18px 50px #2946380c}
 .booking-preview .eyebrow{color:var(--lime);margin-bottom:12px}
 body .booking-preview h2{font-size:30px;line-height:1.4;margin-bottom:16px}
 .booking-preview p{color:#56685f;line-height:1.8}
@@ -112,8 +141,8 @@ body .naver-direction:hover {
 }
 :focus-visible{outline:3px solid var(--lime);outline-offset:4px}
 @media(max-width:1080px){body .hero{grid-template-columns:1fr 1fr;gap:30px}body .main-navigation{background:var(--paper)}body .hero-copy h1{font-size:48px}}
-@media(max-width:700px){body header{min-height:80px}body .hero{grid-template-columns:1fr;padding:38px 6%;gap:28px;min-height:0}body .hero-copy h1{font-size:43px}body .hero-copy .hero-hours{font-size:14px}body .hero .equipment-logos{margin-top:20px;margin-bottom:18px}.booking-preview{padding:24px}body .section{padding:50px 6%}body .program-photo{height:280px}body .care-grid img{height:320px}body .product-guide img{height:250px}body #studio .studio-photo img{height:190px}body .booking-dialog .quick-booking{padding:10px 18px 22px}body .mobile-contact{background:var(--paper)}body .mobile-contact a{background:#294e40;color:white}body .mobile-contact a+a{background:#fee500;color:#191600}body .floating-contact{font-size:14px}body #journal .blog-post h3{font-size:16px}}
+@media(max-width:700px){body header{min-height:80px}body .hero{grid-template-columns:1fr;grid-template-areas:"storefront" "copy" "booking";padding:24px 6% 38px;gap:28px;min-height:0}.hero-storefront{aspect-ratio:16/10;border-radius:16px}.hero-storefront img{animation-duration:9s}body .hero-copy h1{font-size:43px}body .hero-copy .hero-hours{font-size:14px}body .hero .equipment-logos{margin-top:20px;margin-bottom:18px}.booking-preview{padding:24px}body .section{padding:50px 6%}body .program-photo{height:280px}body .care-grid img{height:320px}body .product-guide img{height:250px}body #studio .studio-photo img{height:190px}body .booking-dialog .quick-booking{padding:10px 18px 22px}body .mobile-contact{background:var(--paper)}body .mobile-contact a{background:#294e40;color:white}body .mobile-contact a+a{background:#fee500;color:#191600}body .floating-contact{font-size:14px}body #journal .blog-post h3{font-size:16px}}
 @media (max-width: 620px) {
   body .floating-contact { display: none; }
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body .hero::before{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-storefront img{animation:none}}

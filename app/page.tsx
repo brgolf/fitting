@@ -20,6 +20,15 @@ export default function Page() {
       <HomeHeader />
       <main>
         <section className="hero" id="home">
+          <div className="hero-storefront">
+            <img
+              src={sitePath("assets/storefront-hero.webp")}
+              alt="바른골프피팅센터 동래점 매장 입구"
+              width={1280}
+              height={960}
+              fetchPriority="high"
+            />
+          </div>
           <div className="hero-copy">
             <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
             <p className="studio-name">부산 동래 바른골프피팅센터</p>
