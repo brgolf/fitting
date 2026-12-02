@@ -129,6 +129,10 @@ export default function Page() {
               <br />
               사직야구장 맞은편 · 지하 2~3층 무료주차 (삼정자이언츠파크)
             </p>
+          <a className="hero-map" href="https://map.naver.com/p/entry/place/1759569518" target="_blank" rel="noopener noreferrer" aria-label="매장 약도 보기 · 네이버 지도 열기">
+            <img src={sitePath("assets/store-location-map.png")} width={764} height={557} alt="사직야구장 맞은편 삼정자이언츠파크 매장 위치 약도" decoding="async" />
+            <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
+          </a>
           </div>
           <ReservationBooking><aside className="quick-booking" aria-labelledby="booking-title">
             <p className="eyebrow">RESERVATION / 100% 예약제</p>
@@ -149,10 +153,6 @@ export default function Page() {
               전화로 예약하기 · 0507-1390-5980 ↗
             </a>
           </aside></ReservationBooking>
-          <a className="hero-map" href="https://map.naver.com/p/entry/place/1759569518" target="_blank" rel="noopener noreferrer" aria-label="매장 약도 보기 · 네이버 지도 열기">
-            <img src={sitePath("assets/store-location-map.png")} width={764} height={557} alt="사직야구장 맞은편 삼정자이언츠파크 매장 위치 약도" decoding="async" />
-            <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
-          </a>
         </section>
         <div className="service-strip">
           <a href="#programs">
@@ -652,8 +652,9 @@ export default function Page() {
           </div>
           <a href="tel:050713905980">시간과 비용 전화 문의 ↗</a>
         </section>
+        <div className="studio-products">
         <section
-          className="studio section"
+          className="studio section compact-showcase"
           id="studio"
           aria-labelledby="studio-title"
         >
@@ -684,7 +685,7 @@ export default function Page() {
               BR GOLF의 매장을 둘러보세요.
             </p>
           </div>
-          <div className="equipment-summary">
+          <details className="studio-equipment-details"><summary>시설·장비 안내 보기</summary><div className="equipment-summary">
             <article>
               <p className="eyebrow">FLIGHTSCOPE</p>
               <h3>조합을 비교하고 검증하다</h3>
@@ -710,7 +711,8 @@ export default function Page() {
               </p>
             </article>
           </div>
-          <div className="studio-grid">
+          </details>
+<div className="studio-grid">
             <figure className="studio-item">
               <button
                 className="studio-photo"
@@ -828,7 +830,7 @@ export default function Page() {
             </figure>
           </div>
         </section>
-        <section className="section product-guide" id="products">
+        <section className="section product-guide compact-showcase" id="products">
           <p className="eyebrow">PRODUCT GUIDE</p>
           <h2>내 클럽을 이루는 세 가지 선택.</h2>
           <p>취급 제품과 재고, 주문 가능한 브랜드는 상담 시 확인해 주세요.</p>
@@ -842,7 +844,7 @@ export default function Page() {
                 height={1200}
               />
               <h3>클럽</h3>
-              <p>
+              <details className="product-description"><summary>상세 안내</summary><p>
                 헤드 형태와 구성, 원하는 샷을 함께 살펴봅니다. 다른 클럽 제품과
                 피팅 체크 포인트는 이토보리 소개 글에서도 확인할 수 있습니다.
               </p>
@@ -853,7 +855,7 @@ export default function Page() {
               >
                 이토보리 제품 소개 ↗
               </a>
-            </article>
+            </details></article>
             <article id="product-shafts">
               <img
                 src={sitePath("assets/product-shaft-ventus.jpg")}
@@ -861,12 +863,12 @@ export default function Page() {
                 loading="lazy"
               />
               <h3>샤프트</h3>
-              <p>
+              <details className="product-description"><summary>상세 안내</summary><p>
                 스윙 템포와 무게감, 기존 클럽의 사용감을 바탕으로 상담합니다.
                 정확한 모델과 사양은 재고 확인 후 안내합니다.
               </p>
               <a href="tel:050713905980">샤프트 문의 ↗</a>
-            </article>
+            </details></article>
             <article id="product-grips">
               <img
                 src={sitePath("assets/grip-collection.jpg")}
@@ -876,14 +878,15 @@ export default function Page() {
                 height={644}
               />
               <h3>그립</h3>
-              <p>
+              <details className="product-description"><summary>상세 안내</summary><p>
                 손에 맞는 두께와 질감, 선호하는 색상을 비교해 보세요. 그립 교체
                 가능 여부와 비용은 전화로 확인할 수 있습니다.
               </p>
               <a href="#care">그립 교체 안내 ↗</a>
-            </article>
+            </details></article>
           </div>
         </section>
+        </div>
         <section className="section menu-note" id="cases">
           <p className="eyebrow">FITTING STORIES</p>
           <h2>피팅 사례 · 블로그</h2>

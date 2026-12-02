@@ -547,3 +547,71 @@ body .business-footer { padding-bottom:100px; }
   .hero-map { gap:8px; }.hero-map img { width:104px; height:80px; }
 }
 @media(prefers-reduced-motion:reduce) { .hero-storefront img { animation:none; will-change:auto; } }
+
+/* Fit the location into the left introduction instead of adding a hero row. */
+body .hero { grid-template-areas:"copy storefront" "copy booking"; }
+body .hero-copy>.hero-map { grid-area:auto; align-self:flex-start; width:100%; max-width:410px; margin-top:14px; padding:8px 10px; gap:12px; }
+body .hero-copy>.hero-map img { width:120px; height:88px; }
+body .hero-copy>.hero-map strong { font-size:16px; }
+body .hero-copy>.hero-map span { font-size:13px; }
+body .hero-copy>.hero-map small { font-size:12px; }
+/* Travel from the full storefront toward the illuminated upper sign. */
+.hero-storefront img { transform-origin:50% 28%; animation-name:storefront-sign-approach; }
+@keyframes storefront-sign-approach { from { transform:scale(1); } to { transform:scale(1.85); } }
+.studio-products { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:28px; max-width:1660px; padding:28px 4%; margin-inline:auto; align-items:start; }
+body .studio-products>.section { padding:0; min-width:0; }
+body .studio-products h2 { font-size:clamp(23px,2.1vw,30px); margin:0 0 10px; }
+body .studio-products .section-top { display:block; margin:0 0 12px; }
+body main .studio-products .section p:not(.eyebrow) { font-size:14px; line-height:1.6; margin:0 0 10px; }
+body .studio-products .eyebrow { font-size:11px; margin:0 0 6px; }
+.studio-equipment-details { margin:0 0 12px; }
+.studio-equipment-details>summary { font-size:14px; padding:8px 0; color:#315a45; cursor:pointer; }
+body #studio .studio-equipment-details .equipment-summary { margin:8px 0 12px; gap:8px; grid-template-columns:repeat(3,minmax(0,1fr)); }
+body #studio .studio-equipment-details .equipment-summary article { grid-column:auto; padding:10px; }
+body #studio .studio-equipment-details .equipment-summary h3 { font-size:16px; }
+body #studio .studio-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+body #studio .studio-item { margin:0; min-width:0; }
+body #studio .studio-photo img { height:130px; max-height:none; object-fit:cover; }
+body #studio .studio-item figcaption { padding-top:8px; }
+body #studio .studio-item figcaption>span { font-size:10px; letter-spacing:.3px; }
+body #studio .studio-item h3 { font-size:17px; line-height:1.4; margin:5px 0 0; }
+body #products .product-guide-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin-top:16px; }
+body #products .product-guide-grid article { display:block; padding:12px; margin:0; min-width:0; border-radius:12px; }
+body #products .product-guide-grid img { width:100%; height:120px; aspect-ratio:auto; object-fit:contain; border-radius:8px; }
+body #products .product-guide-grid article h3 { font-size:20px; margin:10px 0 0; }
+.product-description { margin:0; }
+.product-description>summary { cursor:pointer; font-size:14px; padding:9px 0; color:#315a45; }
+body #products .product-description p { margin:4px 0 10px; }
+body #products .product-description a { font-size:14px; color:#315a45; text-decoration:underline; }
+@media(max-width:700px){
+ body .hero { grid-template-areas:"intro storefront" "logos logos" "lead lead" "call hours" "map map" "booking booking"; }
+ body .hero-copy>.hero-map { grid-area:map; max-width:none; margin:0; }
+ .booking-preview>p:not(.eyebrow,.preview-hours) { display:none; }
+ body .booking-preview h2 { font-size:20px; }
+ .studio-products { grid-template-columns:1fr; gap:24px; padding:24px 5%; }
+ body .studio-products h2 { font-size:24px; }
+ body main .studio-products .section p:not(.eyebrow) { font-size:14px; line-height:1.5; }
+ body #studio .studio-photo img { height:84px; }
+ body #studio .studio-item h3 { font-size:14px; }
+ body #studio .studio-item figcaption>span { font-size:8px; }
+ body #studio .studio-equipment-details .equipment-summary { grid-template-columns:1fr; }
+ body #products .product-guide-grid { gap:8px; margin-top:10px; }
+ body #products .product-guide-grid article { padding:8px; }
+ body #products .product-guide-grid img { height:78px; }
+ body #products .product-guide-grid article h3 { font-size:18px; margin-top:6px; }
+ .product-description>summary { font-size:13px; padding:8px 0; }
+}
+@media(prefers-reduced-motion:reduce){.hero-storefront img{animation:none;transform:none;will-change:auto}}
+/* Match the photo button itself to the thumbnail, not its old tall frame. */
+body #studio .studio-photo { display:block; width:100%; height:130px; min-height:0; aspect-ratio:auto; padding:0; }
+body #studio .studio-photo img { display:block; width:100%; height:100%; }
+@media(max-width:700px){
+ body #studio .studio-photo { height:84px; }
+ .studio-products { gap:18px; padding-block:18px; }
+ body .studio-products .section-top { margin-bottom:8px; }
+ body .hero .booking-preview { padding:10px 12px; }
+ body .hero .booking-preview h2 { font-size:18px; margin-bottom:4px; }
+ body .hero .booking-preview h2 br { display:none; }
+ body .hero .booking-preview>.booking-phone { margin-top:4px; }
+ body .hero-copy>.hero-map img { height:78px; width:106px; }
+}
