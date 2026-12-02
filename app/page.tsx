@@ -252,205 +252,203 @@ export default function Page() {
             />
           </figure>
         </div>
-        <section className="section" id="programs">
-          <div className="section-top">
-            <div>
-              <p className="eyebrow">
-                <svg
-                  className="ui-icon "
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="m16 2-6 14M10 16c-3-2-7 0-7 3 0 2 5 3 8 1l2-2-3-2Z"></path>
-                </svg>
-                FITTING PROGRAMS
-              </p>
-              <h2>당신의 골프에 맞는 선택.</h2>
-            </div>
-            <p>지금의 고민에 맞는 피팅을 만나보세요.</p>
-          </div>
-          <div className="cards">
-            <a className="card" href="#consult" data-program="드라이버 피팅">
-              <div className="card-top">
-                DISTANCE &amp; DIRECTION <span>↗</span>
-              </div>
-              <div className="program-photo">
-                <img
-                  src={sitePath("assets/driver-fitting-itobori.png")}
-                  alt="이토보리 드라이버 헤드"
-                  width={580}
-                  height={664}
-                  loading="lazy"
-                  className="driver-product-photo"
-                />
-              </div>
-              <h3 className="icon-heading">
-                <svg
-                  className="ui-icon heading-icon"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <path d="M5 21V3m0 1c5-4 9 4 14 0v9c-5 4-9-4-14 0"></path>
-                </svg>
-                드라이버 피팅
-              </h3>
-              <p>
-                더 멀리, 더 정확하게.
-                <br />
-                드라이버·우드·유틸리티의 탄도와 스핀, 방향성의 균형을 찾습니다.
-              </p>
-              <span className="tag">비거리 · 방향성</span>
-            </a>
-            <a className="card" href="#consult" data-program="아이언 피팅">
-              <div className="card-top">
-                CONSISTENCY &amp; CONTROL <span>↗</span>
-              </div>
-              <div className="program-photo">
-                <img
-                  src={sitePath("assets/itobori-5.jpg")}
-                  alt="이토보리 아이언 제품 구성"
-                  width={966}
-                  height={644}
-                  loading="lazy"
-                />
-              </div>
-              <h3 className="icon-heading">
-                <svg
-                  className="ui-icon heading-icon"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <circle cx="12" cy="12" r="9"></circle>
-                  <circle cx="12" cy="12" r="5"></circle>
-                  <circle cx="12" cy="12" r="1"></circle>
-                </svg>
-                아이언 · 웨지 피팅
-              </h3>
-              <p>
-                일관된 임팩트, 자신 있는 샷.
-                <br />
-                거리 간격과 라이각을 세밀하게 조정합니다.
-              </p>
-              <span className="tag">정확성 · 일관성</span>
-            </a>
-            <a className="card" href="#consult" data-program="풀백 피팅">
-              <div className="card-top">
-                YOUR COMPLETE GAME <span>↗</span>
-              </div>
-              <div className="program-photo">
-                <img
-                  src={sitePath("assets/fullbag-fitting.jpg")}
-                  alt="드라이버부터 아이언까지 구성한 맞춤 골프 클럽 세트"
-                  loading="lazy"
-                  className="fullbag-product-photo"
-                />
-              </div>
-              <h3 className="icon-heading">
-                <svg
-                  className="ui-icon heading-icon"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.6"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                  focusable="false"
-                >
-                  <rect x="5" y="7" width={14} height={14} rx="3"></rect>
-                  <path d="M9 7V3m4 4V2m4 5V4M5 13h14M9 17h6"></path>
-                </svg>
-                풀백 피팅
-              </h3>
-              <p>
-                티샷부터 마지막 퍼트까지.
-                <br />
-                클럽 전체의 연결과 밸런스를 설계합니다.
-              </p>
-              <span className="tag">클럽 구성 · 전체 밸런스</span>
-            </a>
-          </div>
-        </section>
-        <section className="section care" id="care">
-          <div className="section-top">
-            <div>
-              <p className="eyebrow">CLUB CARE / GRIP &amp; REPAIR</p>
-              <h2>
-                익숙한 클럽에도,
-                <br />
-                새로운 감각을.
-              </h2>
-            </div>
-            <p>지금 사용하는 클럽의 불편함부터 이야기해 주세요.</p>
-          </div>
-          <div className="care-grid">
-            <article>
-              <div className="care-photo-crop">
-                <img
-                  src={sitePath("assets/grip-replacement.jpg")}
-                  alt="샤프트에 장착된 회색 골프 그립 클로즈업"
-                  loading="lazy"
-                />
-              </div>
+        <div className="fitting-services">
+          <section className="section" id="programs" aria-labelledby="programs-title">
+            <div className="section-top">
               <div>
-                <span className="eyebrow">GRIP CHANGE</span>
-                <h3>그립 교체</h3>
-                <p>
-                  미끄러짐, 마모, 손에 맞지 않는 두께가 고민이라면.
-                  <br />
-                  다양한 그립을 살펴보고 촉감과 두께를 비교해 보세요.
+                <p className="eyebrow">
+                  <svg
+                    className="ui-icon "
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="m16 2-6 14M10 16c-3-2-7 0-7 3 0 2 5 3 8 1l2-2-3-2Z"></path>
+                  </svg>
+                  FITTING PROGRAMS
                 </p>
-                <a href="tel:050713905980">그립 교체 문의 ↗</a>
+                <h2 id="programs-title">당신의 골프에 맞는 선택.</h2>
               </div>
-            </article>
-            <article>
-              <div className="care-photo-crop">
-                <img
-                  src={sitePath("assets/club-check-pro-swing.png")}
-                  alt={
-                    "실내 피팅 타석에서 스윙하며 클럽 데이터를 점검하는 모습"
-                  }
-                  loading="lazy"
-                  className="club-consultation-photo"
-                  width={384}
-                  height={512}
-                />
-              </div>
+              <p>지금의 고민에 맞는 피팅을 만나보세요.</p>
+            </div>
+            <div className="cards">
+              <a className="card" href="#consult" data-program="드라이버 피팅">
+                <div className="card-top">
+                  DISTANCE &amp; DIRECTION <span>↗</span>
+                </div>
+                <div className="program-photo">
+                  <img
+                    src={sitePath("assets/driver-fitting-itobori.png")}
+                    alt="이토보리 드라이버 헤드"
+                    width={580}
+                    height={664}
+                    loading="lazy"
+                    className="driver-product-photo"
+                  />
+                </div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 21V3m0 1c5-4 9 4 14 0v9c-5 4-9-4-14 0"></path>
+                  </svg>
+                  드라이버 피팅
+                </h3>
+                <p>
+                  더 멀리, 더 정확하게.
+                  <br />
+                  드라이버·우드·유틸리티의 탄도와 스핀, 방향성의 균형을 찾습니다.
+                </p>
+                <span className="tag">비거리 · 방향성</span>
+              </a>
+              <a className="card" href="#consult" data-program="아이언 피팅">
+                <div className="card-top">
+                  CONSISTENCY &amp; CONTROL <span>↗</span>
+                </div>
+                <div className="program-photo">
+                  <img
+                    src={sitePath("assets/itobori-5.jpg")}
+                    alt="이토보리 아이언 제품 구성"
+                    width={966}
+                    height={644}
+                    loading="lazy"
+                  />
+                </div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <circle cx="12" cy="12" r="1"></circle>
+                  </svg>
+                  아이언 · 웨지 피팅
+                </h3>
+                <p>
+                  일관된 임팩트, 자신 있는 샷.
+                  <br />
+                  거리 간격과 라이각을 세밀하게 조정합니다.
+                </p>
+                <span className="tag">정확성 · 일관성</span>
+              </a>
+              <a className="card" href="#consult" data-program="풀백 피팅">
+                <div className="card-top">
+                  YOUR COMPLETE GAME <span>↗</span>
+                </div>
+                <div className="program-photo">
+                  <img
+                    src={sitePath("assets/fullbag-fitting.jpg")}
+                    alt="드라이버부터 아이언까지 구성한 맞춤 골프 클럽 세트"
+                    loading="lazy"
+                    className="fullbag-product-photo"
+                  />
+                </div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <rect x="5" y="7" width={14} height={14} rx="3"></rect>
+                    <path d="M9 7V3m4 4V2m4 5V4M5 13h14M9 17h6"></path>
+                  </svg>
+                  풀백 피팅
+                </h3>
+                <p>
+                  티샷부터 마지막 퍼트까지.
+                  <br />
+                  클럽 전체의 연결과 밸런스를 설계합니다.
+                </p>
+                <span className="tag">클럽 구성 · 전체 밸런스</span>
+              </a>
+            </div>
+          </section>
+          <section className="section care fitting-care" id="care" aria-labelledby="care-title">
+            <div className="section-top">
               <div>
-                <span className="eyebrow">CLUB CHECK</span>
-                <h3>클럽 점검 &amp; 수리 상담</h3>
-                <p>
-                  샤프트 교체나 클럽 세팅 변경이 필요하다면.
-                  <br />
-                  현재 클럽 상태를 확인한 뒤 가능한 작업을 안내합니다.
-                </p>
-                <a href="tel:050713905980">클럽 상태 상담 ↗</a>
+                <p className="eyebrow">CLUB CARE / GRIP &amp; REPAIR</p>
+                <h2 id="care-title">익숙한 클럽에도, 새로운 감각을.</h2>
               </div>
-            </article>
-          </div>
-          <p className="care-note">
-            작업 가능 여부, 비용, 부품 재고와 소요 시간은 클럽 상태 확인 및 상담
-            후 안내합니다.
-          </p>
-        </section>
+              <p>지금 사용하는 클럽의 불편함부터 이야기해 주세요.</p>
+            </div>
+            <div className="care-grid">
+              <article>
+                <div className="care-photo-crop">
+                  <img
+                    src={sitePath("assets/grip-replacement.jpg")}
+                    alt="샤프트에 장착된 회색 골프 그립 클로즈업"
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <span className="eyebrow">GRIP CHANGE</span>
+                  <h3>그립 교체</h3>
+                  <p>
+                    미끄러짐, 마모, 손에 맞지 않는 두께가 고민이라면.
+                    <br />
+                    다양한 그립을 살펴보고 촉감과 두께를 비교해 보세요.
+                  </p>
+                  <a href="tel:050713905980">그립 교체 문의 ↗</a>
+                </div>
+              </article>
+              <article>
+                <div className="care-photo-crop">
+                  <img
+                    src={sitePath("assets/club-check-pro-swing.png")}
+                    alt={
+                      "실내 피팅 타석에서 스윙하며 클럽 데이터를 점검하는 모습"
+                    }
+                    loading="lazy"
+                    className="club-consultation-photo"
+                    width={384}
+                    height={512}
+                  />
+                </div>
+                <div>
+                  <span className="eyebrow">CLUB CHECK</span>
+                  <h3>클럽 점검 &amp; 수리 상담</h3>
+                  <p>
+                    샤프트 교체나 클럽 세팅 변경이 필요하다면.
+                    <br />
+                    현재 클럽 상태를 확인한 뒤 가능한 작업을 안내합니다.
+                  </p>
+                  <a href="tel:050713905980">클럽 상태 상담 ↗</a>
+                </div>
+              </article>
+            </div>
+            <p className="care-note">
+              작업 가능 여부, 비용, 부품 재고와 소요 시간은 클럽 상태 확인 및 상담
+              후 안내합니다.
+            </p>
+          </section>
+        </div>
         <section className="process section" id="process">
           <div>
             <p className="eyebrow">

@@ -324,3 +324,119 @@ body .naver-direction:hover {
   .booking-preview .preview-hours { display: none; }
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero-storefront img{animation:none}}
+
+/* Fitting and club care share a row on desktop. */
+.fitting-services {
+  --service-photo-height: clamp(136px, 22svh, 196px);
+  --service-card-gap: clamp(10px, 1.15vw, 18px);
+  display: grid;
+  gap: clamp(24px, 3vw, 48px);
+  max-width: 1660px;
+  margin-inline: auto;
+  padding: clamp(24px, 5svh, 50px) 4%;
+}
+body .fitting-services > .section {
+  scroll-margin-top: 10px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+.fitting-services .section-top {
+  display: block;
+  min-width: 0;
+  margin: 0 0 18px;
+}
+.fitting-services .section-top .eyebrow {
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+body .fitting-services .section-top h2 {
+  font-size: clamp(24px, 2.35vw, 34px);
+  line-height: 1.25;
+}
+body main .fitting-services .section p:not(.eyebrow) {
+  font-size: 14px;
+  line-height: 1.55;
+}
+.fitting-services .section-top > p {
+  margin: 6px 0 0;
+}
+.fitting-services :is(.cards, .care-grid) {
+  gap: var(--service-card-gap);
+}
+.fitting-services :is(.card, .care-grid article) {
+  min-width: 0;
+  border-radius: 16px;
+}
+.fitting-services .card {
+  display: flex;
+  flex-direction: column;
+  padding: 14px;
+}
+body .fitting-services .card-top {
+  gap: 5px;
+  font-size: 11px;
+  line-height: 1.35;
+}
+.fitting-services .card-top span { font-size: 16px; }
+body .fitting-services .program-photo {
+  height: var(--service-photo-height);
+  margin: 10px 0 12px;
+  overflow: hidden;
+  border-radius: 9px;
+}
+body #care.fitting-care .care-grid article > div:not(.care-photo-crop) {
+  padding: 14px;
+}
+body #care.fitting-care .care-grid article > .care-photo-crop {
+  height: var(--service-photo-height);
+  border-radius: 0;
+  background: #e9ece3;
+}
+body #care.fitting-care .care-photo-crop > img {
+  height: 100%;
+  transform: none;
+}
+body .fitting-services h3 {
+  font-size: clamp(17px, 1.46vw, 22px);
+  line-height: 1.35;
+  margin: 0 0 7px;
+}
+.fitting-services .card .heading-icon {
+  flex: 0 0 auto;
+  width: 18px;
+  height: 18px;
+}
+.fitting-services .card p { margin: 0 0 12px; }
+.fitting-services .card .tag {
+  align-self: flex-start;
+  margin-top: auto;
+  font-size: 12px;
+}
+.fitting-services .care-grid article {
+  display: flex;
+  flex-direction: column;
+}
+.fitting-services .care-grid article > div:last-child {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+.fitting-services .care-grid .eyebrow { margin-bottom: 5px; }
+.fitting-services .care-grid p { margin: 0 0 8px; }
+.fitting-services .care-grid article a {
+  align-self: flex-start;
+  margin-top: auto;
+}
+.fitting-services .care-note { margin: 10px 0 0; }
+
+@media (min-width: 960px) {
+  .fitting-services { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); }
+  .fitting-services .section-top { min-height: 108px; }
+}
+@media (max-width: 620px) {
+  .fitting-services {
+    --service-photo-height: clamp(178px, 52vw, 260px);
+    padding-inline: 6%;
+  }
+}
