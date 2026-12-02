@@ -286,6 +286,7 @@ export default function Page() {
             </div>
           </div>
         </section>
+        <div className="consultation-process">
         <div className="section menu-note" id="fitter">
           <div className="fitter-copy">
             <p className="eyebrow">FITTING CONSULTATION</p>
@@ -306,6 +307,134 @@ export default function Page() {
               loading="lazy"
             />
           </figure>
+        </div>
+        <section className="process section" id="process">
+          <div>
+            <p className="eyebrow">
+              <svg
+                className="ui-icon "
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M5 3v5m0 4v9M12 3v10m0 4v4M19 3v2m0 4v12"></path>
+                <circle cx="5" cy="10" r="2"></circle>
+                <circle cx="12" cy="15" r="2"></circle>
+                <circle cx="19" cy="7" r="2"></circle>
+              </svg>
+              THE PROCESS
+            </p>
+            <h2>
+              감각을 데이터로.{" "}
+              <br />
+              데이터를 <em>확신으로.</em>
+            </h2>
+            <p>
+              충분히 듣고, 정밀하게 분석하고,
+              <br />
+              직접 경험하며 맞춰갑니다.
+            </p>
+          </div>
+          <ol>
+            <li>
+              <div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M21 11a9 8 0 0 1-9 8H5l-3 3V11a9 8 0 0 1 19 0Z"></path>
+                    <path d="M7 10h10M7 14h6"></path>
+                  </svg>
+                  상담 &amp; 클럽 체크
+                </h3>
+                <p>플레이 스타일과 고민, 현재 사용하는 클럽을 확인합니다.</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M4 3v17h17M8 15l4-5 4 2 5-7"></path>
+                  </svg>
+                  스윙 데이터 분석
+                </h3>
+                <p>
+                  FlightScope·QED 데이터를 바탕으로 볼스피드, 발사각, 스핀과 샷
+                  패턴을 분석합니다.
+                </p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M5 3v5m0 4v9M12 3v10m0 4v4M19 3v2m0 4v12"></path>
+                    <circle cx="5" cy="10" r="2"></circle>
+                    <circle cx="12" cy="15" r="2"></circle>
+                    <circle cx="19" cy="7" r="2"></circle>
+                  </svg>
+                  테스트 &amp; 맞춤 피팅
+                </h3>
+                <p>헤드와 샤프트 조합을 비교하며 적합한 세팅을 찾습니다.</p>
+              </div>
+            </li>
+            <li>
+              <div>
+                <h3 className="icon-heading">
+                  <svg
+                    className="ui-icon heading-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.6"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <circle cx="12" cy="12" r="9"></circle>
+                    <path d="m8 12 3 3 5-6"></path>
+                  </svg>
+                  최종 세팅 &amp; 피드백
+                </h3>
+                <p>완성된 클럽을 점검하고 사용 방향을 안내합니다.</p>
+              </div>
+            </li>
+          </ol>
+        </section>
         </div>
         <div className="fitting-services">
           <section className="section" id="programs" aria-labelledby="programs-title">
@@ -504,133 +633,7 @@ export default function Page() {
             </p>
           </section>
         </div>
-        <section className="process section" id="process">
-          <div>
-            <p className="eyebrow">
-              <svg
-                className="ui-icon "
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M5 3v5m0 4v9M12 3v10m0 4v4M19 3v2m0 4v12"></path>
-                <circle cx="5" cy="10" r="2"></circle>
-                <circle cx="12" cy="15" r="2"></circle>
-                <circle cx="19" cy="7" r="2"></circle>
-              </svg>
-              THE PROCESS
-            </p>
-            <h2>
-              감각을 데이터로.
-              <br />
-              데이터를 <em>확신으로.</em>
-            </h2>
-            <p>
-              충분히 듣고, 정밀하게 분석하고,
-              <br />
-              직접 경험하며 맞춰갑니다.
-            </p>
-          </div>
-          <ol>
-            <li>
-              <div>
-                <h3 className="icon-heading">
-                  <svg
-                    className="ui-icon heading-icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path d="M21 11a9 8 0 0 1-9 8H5l-3 3V11a9 8 0 0 1 19 0Z"></path>
-                    <path d="M7 10h10M7 14h6"></path>
-                  </svg>
-                  상담 &amp; 클럽 체크
-                </h3>
-                <p>플레이 스타일과 고민, 현재 사용하는 클럽을 확인합니다.</p>
-              </div>
-            </li>
-            <li>
-              <div>
-                <h3 className="icon-heading">
-                  <svg
-                    className="ui-icon heading-icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path d="M4 3v17h17M8 15l4-5 4 2 5-7"></path>
-                  </svg>
-                  스윙 데이터 분석
-                </h3>
-                <p>
-                  FlightScope·QED 데이터를 바탕으로 볼스피드, 발사각, 스핀과 샷
-                  패턴을 분석합니다.
-                </p>
-              </div>
-            </li>
-            <li>
-              <div>
-                <h3 className="icon-heading">
-                  <svg
-                    className="ui-icon heading-icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <path d="M5 3v5m0 4v9M12 3v10m0 4v4M19 3v2m0 4v12"></path>
-                    <circle cx="5" cy="10" r="2"></circle>
-                    <circle cx="12" cy="15" r="2"></circle>
-                    <circle cx="19" cy="7" r="2"></circle>
-                  </svg>
-                  테스트 &amp; 맞춤 피팅
-                </h3>
-                <p>헤드와 샤프트 조합을 비교하며 적합한 세팅을 찾습니다.</p>
-              </div>
-            </li>
-            <li>
-              <div>
-                <h3 className="icon-heading">
-                  <svg
-                    className="ui-icon heading-icon"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.6"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                    focusable="false"
-                  >
-                    <circle cx="12" cy="12" r="9"></circle>
-                    <path d="m8 12 3 3 5-6"></path>
-                  </svg>
-                  최종 세팅 &amp; 피드백
-                </h3>
-                <p>완성된 클럽을 점검하고 사용 방향을 안내합니다.</p>
-              </div>
-            </li>
-          </ol>
-        </section>
+
         <section className="section menu-note" id="fitting-price">
           <p className="eyebrow">TIME &amp; COST</p>
           <h2>소요 시간 · 비용 안내</h2>
