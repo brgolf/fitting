@@ -6,16 +6,67 @@ import { ReservationBooking } from "@/components/ReservationBooking";
 import { ReservationForm } from "@/components/ReservationForm";
 import { PhotoDialog } from "@/components/PhotoDialog";
 import { BlogPosts } from "@/components/BlogPosts";
+import { primarySiteUrl } from "@/lib/seo";
+
+const title = "부산 동래 바른골프피팅센터 | 정밀 골프 피팅·시타 예약";
+const description =
+  "부산 동래구 사직동 바른골프피팅센터에서 FlightScope·QED 스윙 분석, 드라이버·아이언 맞춤 피팅, 그립 교체를 받으세요. 시타와 방문 상담을 예약할 수 있습니다.";
+const googleVerification = process.env.GOOGLE_SITE_VERIFICATION?.trim();
+const naverVerification = process.env.NAVER_SITE_VERIFICATION?.trim();
 
 export const metadata: Metadata = {
-  title: "부산 동래 바른골프피팅센터 | FlightScope·QED 정밀 피팅",
-  description:
-    "부산 사직동 데이터 기반 정밀 골프 피팅. FlightScope·QED 분석, 시타 및 피팅 예약 상담. 평일 11~20시, 주말 11~18시.",
+  title,
+  description,
+  alternates: { canonical: `${primarySiteUrl}/` },
+  openGraph: {
+    type: "website",
+    locale: "ko_KR",
+    siteName: "바른골프피팅센터 동래점",
+    url: `${primarySiteUrl}/`,
+    title,
+    description,
+    images: [
+      {
+        url: "/assets/storefront-hero.webp",
+        width: 1280,
+        height: 960,
+        alt: "바른골프피팅센터 동래점 매장 입구",
+      },
+    ],
+  },
+  verification: {
+    google: googleVerification,
+    other: naverVerification
+      ? { "naver-site-verification": naverVerification }
+      : undefined,
+  },
+};
+
+const business = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "@id": `${primarySiteUrl}/#store`,
+  name: "바른골프피팅센터 동래점",
+  url: `${primarySiteUrl}/`,
+  image: `${primarySiteUrl}/assets/storefront-hero.webp`,
+  telephone: "+82-507-1390-5980",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "사직북로 4, 삼정자이언츠파크 2층 210호",
+    addressLocality: "동래구",
+    addressRegion: "부산광역시",
+    addressCountry: "KR",
+  },
+  openingHours: ["Mo-Fr 11:00-20:00", "Sa-Su 11:00-18:00"],
+  hasMap: "https://map.naver.com/p/entry/place/1759569518",
 };
 
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json">
+        {JSON.stringify(business).replace(/</g, "\\u003c")}
+      </script>
       <PageStyles navigation planning />
       <HomeHeader />
       <main>

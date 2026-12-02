@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 
-export const metadata: Metadata = { title: "개인정보 처리 안내 | BR GOLF" };
+export const metadata: Metadata = {
+  title: "개인정보 처리 안내 | BR GOLF",
+  description: "바른골프피팅센터 동래점의 예약 신청 정보 수집, 이용 및 보관 기준을 안내합니다.",
+  alternates: { canonical: "/privacy" },
+};
 
 export default function Page() {
   return (

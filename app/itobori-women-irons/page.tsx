@@ -7,6 +7,7 @@ export const metadata: Metadata = {
     "이토보리 여성 골퍼를 위한 아이언, 나만의 컬러로 완성하는 피팅 | BR GOLF",
   description:
     "컬러 헤드와 그립이 돋보이는 이토보리 아이언 사진과 여성 골퍼를 위한 피팅 체크 포인트를 소개합니다.",
+  alternates: { canonical: "/itobori-women-irons" },
 };
 
 export default function Page() {

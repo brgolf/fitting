@@ -17,6 +17,14 @@ npm run build
 
 Vercel은 Next.js 프리셋과 시스템 환경 변수 VERCEL=1을 사용합니다. Vercel 홈페이지는 https://fitting-cyan.vercel.app/ 에서 열리며 내부 페이지는 .html 확장자 없이 제공됩니다. GitHub Pages에서는 /fitting 경로와 기존 .html 주소를 사용합니다. 예약 완료 주소는 배포 대상에 맞춰 설정됩니다.
 
+## 구글·네이버 검색 등록
+
+운영 대표 주소는 `https://www.busanfitting.com/`입니다. 이 주소의 HTTPS 연결이 완료되면 아래 절차를 진행합니다.
+
+1. 구글 Search Console에는 `https://www.busanfitting.com/`을 **URL 접두어** 속성으로 추가하고 HTML 태그 인증을 선택합니다. 네이버 서치어드바이저에도 같은 HTTPS 주소를 등록하고 HTML 태그 인증을 선택합니다.
+2. 발급된 각 메타 태그의 `content` 값만 Vercel 프로젝트의 **Production** 환경 변수 `GOOGLE_SITE_VERIFICATION` 및 `NAVER_SITE_VERIFICATION`에 각각 저장한 뒤 재배포합니다. 로컬 확인 시에는 `.env.local`에 같은 이름으로 설정할 수 있습니다.
+3. 각 도구에서 소유 확인을 완료하고 `https://www.busanfitting.com/sitemap.xml`을 제출합니다. 검색 로봇 설정은 `https://www.busanfitting.com/robots.txt`에서 확인할 수 있습니다.
+
 ## 운영 활성화
 1. 홈페이지에서 실제 예약이 아닌 설정 확인용이라고 명시한 테스트 신청을 한 번 제출합니다.
 2. yhjo0720@naver.com 받은메일함 또는 스팸함에서 FormSubmit 인증 이메일을 열고 수신을 활성화합니다.
