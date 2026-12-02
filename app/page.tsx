@@ -33,6 +33,7 @@ export default function Page() {
             <div className="hero-intro">
               <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
               <p className="studio-name">부산 동래 바른골프피팅센터</p>
+              <p className="hero-domain">www.busanfitting.com</p>
               <h1>
                 데이터로 증명하는
                 <br />

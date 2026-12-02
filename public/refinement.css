@@ -6,8 +6,8 @@ body .hero h1 em{color:#476c56}
 body .hero .booking-preview h2{color:#243c33}
 body header{background:var(--paper);border-color:#dddcd1;min-height:90px;backdrop-filter:blur(16px)}
 body header:has(#main-navigation) {
-  min-height: 72px;
-  padding-block: 10px;
+  min-height: 74px;
+  padding-block: 6px;
 }
 body .logo,body .business-details strong{color:#243c33}
 body .main-navigation .nav-group>summary,body .main-navigation .nav-blog-direct{background:transparent;color:#294638;border-color:#d5dbd2}
@@ -17,8 +17,9 @@ body .nav-submenu a{color:#294638}body .nav-submenu a:hover{background:#eef1e9}
 body .menu-toggle{color:#294638;border-color:#bcc9bd}
 body .hero {
   min-height: 0;
-  padding: clamp(18px, 3.3svh, 36px) clamp(24px, 5vw, 84px);
-  grid-template-columns: minmax(0, 1fr) minmax(300px, clamp(350px, 36vw, 560px));
+  padding-block: clamp(18px, 3.6svh, 36px);
+  padding-inline: max(clamp(24px, 4vw, 76px), calc((100% - 1210px) / 2));
+  grid-template-columns: minmax(0, 1fr) minmax(300px, min(46vw, 510px));
   grid-template-areas: "copy storefront" "copy booking";
   column-gap: clamp(24px, 5vw, 78px);
   row-gap: clamp(10px, 1.6svh, 18px);
@@ -31,7 +32,7 @@ body .hero-copy { grid-area: copy; }
   overflow: hidden;
   aspect-ratio: 16 / 9;
   width: 100%;
-  height: clamp(150px, 26svh, 290px);
+  height: clamp(150px, 29.4svh, 280px);
   border: 1px solid #d7d9cc;
   border-radius: 24px;
   background: #e8ede3;
@@ -49,18 +50,19 @@ body .hero-copy { grid-area: copy; }
   from { transform: scale(1); }
   to { transform: scale(1.2); }
 }
-body .hero-copy h1{font-size:clamp(40px, min(4.6vw, 7.8svh), 68px);color:#203c30;line-height:1.12;letter-spacing:-2.4px;margin:0}
-body .hero .hero-intro > :is(.eyebrow, .studio-name) {
+body .hero-copy h1{font-size:clamp(39px, 4.75vw, 48px);color:#203c30;line-height:1.14;letter-spacing:-2px;margin:0}
+body .hero .hero-intro > :is(.eyebrow, .studio-name, .hero-domain) {
   color: #715b35;
-  font-size: clamp(12px, 1.6svh, 15px);
+  font-size: clamp(13px, 1.6svh, 15px);
   line-height: 1.45;
   margin: 0 0 clamp(8px, 1.4svh, 14px);
 }
+body .hero .hero-intro > .hero-domain { color: var(--green); font-weight: 600; }
 body .hero .equipment-logos { margin: clamp(16px, 2.8svh, 28px) 0 12px; }
 body .hero-copy .lead,
 body .hero-copy .hero-hours {
   color: #425e50;
-  font-size: clamp(14px, 1.7svh, 17px);
+  font-size: clamp(14px, 1.65svh, 16px);
   line-height: 1.55;
   margin: 0 0 16px;
 }
@@ -73,7 +75,7 @@ body .button:hover{background:#1d3e30}
 .booking-preview{grid-area:booking;background:var(--paper);border:1px solid #d7d9cc;border-radius:20px;padding:clamp(15px, 2.5svh, 28px);box-shadow:0 18px 50px #2946380c}
 .booking-preview .eyebrow{color:var(--lime);margin:0 0 7px;font-size:12px}
 body .booking-preview h2 {
-  font-size: clamp(23px, 3.1svh, 29px);
+  font-size: clamp(23px, 3.1svh, 28px);
   line-height: 1.28;
   margin: 0 0 8px;
 }
@@ -207,7 +209,39 @@ body .naver-direction:hover {
   background: #02ac4d;
 }
 :focus-visible{outline:3px solid var(--lime);outline-offset:4px}
-@media(max-width:1080px){body .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:26px}body .main-navigation{background:var(--paper)}}
+@media (max-width: 1080px) {
+  body .hero { column-gap: 26px; }
+  body .main-navigation { background: var(--paper); }
+}
+@media (min-width: 1081px) {
+  body .hero,
+  body header:has(#main-navigation),
+  body .service-strip {
+    padding-inline: max(4vw, calc((100% - 1520px) / 2));
+  }
+  body .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.96fr);
+    column-gap: clamp(30px, 4vw, 64px);
+  }
+  body .hero-copy h1 {
+    font-size: clamp(46px, min(4.5vw, 6.5svh), 66px);
+  }
+  .hero-storefront img {
+    object-position: 50% 36%;
+  }
+}
+@media (min-width: 1081px) and (min-height: 970px) {
+  .hero-storefront { height: clamp(280px, 32svh, 350px); }
+}
+@media (701px <= width <= 1080px) {
+  body .hero,
+  body header:has(#main-navigation),
+  body .service-strip { padding-inline: 4% 2%; }
+}
+@media (min-width: 701px) and (min-height: 851px) {
+  body .hero { row-gap: 16px; }
+  .booking-preview { padding: clamp(22px, 2.85svh, 28px); }
+}
 @media(max-width:700px){body .section{padding:50px 6%}body .program-photo{height:280px}body .care-grid img{height:320px}body .product-guide img{height:250px}body #studio .studio-photo img{height:190px}body .booking-dialog .quick-booking{padding:10px 18px 22px}body .mobile-contact{background:var(--paper)}body .mobile-contact a{background:#294e40;color:white}body .mobile-contact a+a{background:#fee500;color:#191600}body .floating-contact{font-size:14px}body #journal .blog-post h3{font-size:16px}}
 @media (360px <= width <= 700px), (min-width: 701px) and (max-height: 850px) {
   .booking-preview {
@@ -246,7 +280,7 @@ body .naver-direction:hover {
   body .hero-copy { display: contents; }
   body .hero-intro { grid-area: intro; }
   body .hero-copy h1 { font-size: clamp(23px, 6.2vw, 34px); letter-spacing: -1.35px; }
-  body .hero .hero-intro > :is(.eyebrow, .studio-name) { font-size: 11px; letter-spacing: 0.5px; margin-bottom: 4px; }
+  body .hero .hero-intro > :is(.eyebrow, .studio-name, .hero-domain) { font-size: 11px; letter-spacing: 0.5px; margin-bottom: 4px; }
   .hero-storefront { height: clamp(100px, 16svh, 150px); border-radius: 14px; }
   .hero-storefront img { animation-duration: 9s; }
   body .hero .equipment-logos { grid-area: logos; margin: 0; }
