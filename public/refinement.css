@@ -876,3 +876,32 @@ body #products .product-guide-grid article:focus-within { border-color:#789071; 
  body #products .product-guide-grid article,body #products .product-guide-grid article img { transition:none; }
  body #products .product-guide-grid article:hover,body #products .product-guide-grid article:hover img { transform:none; }
 }
+
+/* Connect each service to the golfer's concern, then offer a clear next step. */
+body main .fitting-services .section p.service-concern { color:#45633e; font-size:15px; font-weight:600; line-height:1.5; margin:0 0 8px; }
+body main #care.fitting-care p.service-concern { color:#85683e; }
+.measurement-benefit { margin:18px 0 0; }
+body .about .measurement-benefit h3 { font-size:21px; line-height:1.45; margin:0 0 10px; }
+body main .about.section .measurement-benefit p { font-size:16px; line-height:1.7; margin:0; }
+.service-guidance { grid-column:1 / -1; display:flex; align-items:center; justify-content:space-between; gap:24px; padding:22px 24px; border-radius:10px; background:#f2f6ef; border:1px solid #dce5d5; }
+body .service-guidance h3 { font-size:22px; line-height:1.4; margin:0 0 8px; }
+body .service-guidance p { font-size:16px; line-height:1.65; margin:0; color:#56685f; }
+.service-guidance-actions { display:flex; flex-wrap:wrap; gap:10px; flex-shrink:0; }
+body .service-guidance-actions .button { min-height:46px; padding:12px 16px; border-radius:7px; font-size:15px; gap:8px; }
+body .service-guidance-actions .guidance-phone { background:white; color:#294e40; border:1px solid #9eaf9c; }
+@media(max-width:1100px){.service-guidance{flex-direction:column;align-items:flex-start}.service-guidance-actions{flex-shrink:1}}
+@media(max-width:700px){
+ .measurement-benefit { grid-column:1 / -1; margin:6px 0 0; }
+ body .about .measurement-benefit h3 { font-size:20px; }
+ body main .about.section .measurement-benefit p { font-size:15px; }
+ body .fitting-services .card .program-photo { grid-row:1 / 4; }
+ body main .fitting-services .section p.service-concern { font-size:15px; margin:0; }
+ body main #care.fitting-care p.service-concern { margin:0 0 6px; }
+ .service-guidance { padding:18px 16px; gap:16px; }
+ body .service-guidance h3 { font-size:20px; }
+ body .service-guidance p { font-size:15px; }
+ .service-guidance-actions { width:100%; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+ body .service-guidance-actions .button { padding:12px 8px; font-size:14px; justify-content:center; }
+}
+@media(max-width:359px){.service-guidance-actions{grid-template-columns:1fr}}
+@media(min-width:701px){body main .fitting-services .section p.service-concern{min-height:3em}}

@@ -224,20 +224,10 @@ export default function Page() {
               <br />
               <span>당신을 먼저 이해합니다.</span>
             </h2>
-            <p>
-              같은 클럽도 누구의 손에 쥐어지느냐에 따라 달라집니다.
-              <br />
-              <strong>
-                FlightScope와 QED, 서로 다른 측정 방식의 두 장비를 함께
-                운용합니다.
-              </strong>
-              <br />한 단계 더 세밀하게 스윙과 샷 데이터를 분석해, 고객님께 맞는
-              최적의 클럽 조합을 찾아드립니다.
-            </p>
-            <div className="principles">
-              <span>데이터 기반 분석</span>
-              <span>FlightScope · QED 정밀 장비</span>
-              <span>세밀한 밸런스 조정</span>
+            <p>같은 클럽도 누구의 손에 쥐어지느냐에 따라 달라집니다.</p>
+            <div className="measurement-benefit">
+              <h3>서로 다른 방식으로, 한 단계 더 세밀하게.</h3>
+              <p>FlightScope와 QED의 측정 데이터를 함께 살펴 스윙과 샷의 특성을 분석하고, 고객님께 맞는 클럽 조합을 찾아드립니다.</p>
             </div>
             <div className="measurement-methods" aria-label="장비 측정 방식">
               <article className="measurement-card">
@@ -462,6 +452,7 @@ export default function Page() {
                     className="driver-product-photo"
                   />
                 </div>
+                <p className="service-concern">비거리·방향성이 고민이라면</p>
                 <h3 className="icon-heading">
                   <svg
                     className="ui-icon heading-icon"
@@ -479,11 +470,8 @@ export default function Page() {
                   드라이버 피팅
                 </h3>
                 <p>
-                  더 멀리, 더 정확하게.
-                  <br />
                   드라이버·우드·유틸리티의 탄도와 스핀, 방향성의 균형을 찾습니다.
                 </p>
-                <span className="tag">비거리 · 방향성</span>
               </a>
               <a className="card" href="#consult" data-program="아이언 피팅">
                 <div className="program-photo">
@@ -495,6 +483,7 @@ export default function Page() {
                     loading="lazy"
                   />
                 </div>
+                <p className="service-concern">아이언 거리 간격이 일정하지 않다면</p>
                 <h3 className="icon-heading">
                   <svg
                     className="ui-icon heading-icon"
@@ -514,11 +503,8 @@ export default function Page() {
                   아이언 · 웨지 피팅
                 </h3>
                 <p>
-                  일관된 임팩트, 자신 있는 샷.
-                  <br />
                   거리 간격과 라이각을 세밀하게 조정합니다.
                 </p>
-                <span className="tag">정확성 · 일관성</span>
               </a>
               <a className="card" href="#consult" data-program="풀백 피팅">
                 <div className="program-photo">
@@ -529,6 +515,7 @@ export default function Page() {
                     className="fullbag-product-photo"
                   />
                 </div>
+                <p className="service-concern">클럽 전체의 구성을 점검하고 싶다면</p>
                 <h3 className="icon-heading">
                   <svg
                     className="ui-icon heading-icon"
@@ -547,11 +534,8 @@ export default function Page() {
                   풀백 피팅
                 </h3>
                 <p>
-                  티샷부터 마지막 퍼트까지.
-                  <br />
                   클럽 전체의 연결과 밸런스를 설계합니다.
                 </p>
-                <span className="tag">클럽 구성 · 전체 밸런스</span>
               </a>
             </div>
           </section>
@@ -574,6 +558,7 @@ export default function Page() {
                 </div>
                 <div>
 
+                  <p className="service-concern">그립이 미끄럽거나 두께가 불편하다면</p>
                   <h3>그립 교체</h3>
                   <p>
                     마모와 두께를 확인하고, 손에 맞는 촉감과 그립을 비교합니다.
@@ -596,6 +581,7 @@ export default function Page() {
                 </div>
                 <div>
 
+                  <p className="service-concern">샤프트 교체나 수리가 필요하다면</p>
                   <h3>클럽 점검 &amp; 수리 상담</h3>
                   <p>
                     클럽 상태를 점검해 샤프트 교체·세팅 조정 등 필요한 작업을 안내합니다.
@@ -609,6 +595,13 @@ export default function Page() {
               후 안내합니다.
             </p>
           </section>
+          <aside className="service-guidance" aria-labelledby="service-guidance-title">
+            <div><h3 id="service-guidance-title">어떤 피팅이 필요한지 모르셔도 괜찮습니다.</h3><p>현재 사용하는 클럽과 불편한 점을 알려주시면 상담 방향을 안내해 드립니다.</p></div>
+            <div className="service-guidance-actions">
+              <a className="button guidance-phone" href="tel:050713905980">내 클럽 전화 상담 ↗</a>
+              <a className="button" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 상담 예약 ↗</a>
+            </div>
+          </aside>
         </div>
 
         <section className="section menu-note" id="fitting-price">
