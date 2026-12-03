@@ -84,7 +84,6 @@ export default function Page() {
             <div className="hero-intro">
               <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
               <p className="studio-name">부산 동래 바른골프피팅센터</p>
-              <p className="hero-domain">www.busanfitting.com</p>
               <h1>
                 데이터로 증명하는
                 <br />
@@ -147,7 +146,7 @@ export default function Page() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <strong aria-hidden="true">N</strong> 네이버로 예약하기 ↗
+              <strong aria-hidden="true">N</strong> 네이버예약 ↗
             </a>
             <a className="booking-phone" href="tel:050713905980">
               전화로 예약하기 · 0507-1390-5980 ↗
@@ -173,15 +172,10 @@ export default function Page() {
             </span>
             <span>↗</span>
           </a>
-          <a
-            className="floating-contact kakao service-chat"
-            id="floating-contact"
-            href="https://pf.kakao.com/_BxaZVn/chat"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            카카오톡 1:1 상담 ↗
-          </a>
+          <div className="service-contact-actions">
+            <a className="naver-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
+            <a className="kakao-chat" id="floating-contact" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
+          </div>
         </div>
         <section className="about section" id="about">
           <div className="philosophy-visual">
@@ -199,7 +193,7 @@ export default function Page() {
               >
                 <path d="M20 3C9 2 3 7 4 14c1 6 7 8 12 3 4-4 4-9 4-14ZM5 20 16 8"></path>
               </svg>
-              OUR PHILOSOPHY
+              피팅 철학
             </p>
             <figure className="philosophy-model-kit">
               <div className="philosophy-artwork">
@@ -222,7 +216,6 @@ export default function Page() {
                   decoding="async"
                 />
               </div>
-              <figcaption>YOUR SWING. YOUR COMPLETE SET.</figcaption>
             </figure>
           </div>
           <div>
@@ -287,12 +280,10 @@ export default function Page() {
         <div className="consultation-process">
         <div className="section menu-note" id="fitter">
           <div className="fitter-copy">
-            <p className="eyebrow">FITTING CONSULTATION</p>
+
             <h2>클럽의 고민을 함께 살펴봅니다.</h2>
             <p>
-              현재 사용하는 클럽과 스윙에서 느끼는 불편함을 말씀해 주세요.
-              원하는 피팅 범위와 클럽 상태를 확인한 뒤 상담과 작업 방향을
-              안내합니다.
+              현재 클럽의 불편함을 알려 주세요. 스윙과 클럽 상태를 확인해 피팅 방향을 안내합니다.
             </p>
             <a href="tel:050713905980">피팅 상담 문의 0507-1390-5980 ↗</a>
           </div>
@@ -317,7 +308,7 @@ export default function Page() {
                 <circle cx="12" cy="15" r="2"></circle>
                 <circle cx="19" cy="7" r="2"></circle>
               </svg>
-              THE PROCESS
+              피팅 과정
             </p>
             <h2>
               감각을 데이터로.{" "}
@@ -453,7 +444,7 @@ export default function Page() {
                   >
                     <path d="m16 2-6 14M10 16c-3-2-7 0-7 3 0 2 5 3 8 1l2-2-3-2Z"></path>
                   </svg>
-                  맞춤 피팅 / FITTING PROGRAMS
+                  맞춤 피팅
                 </p>
                 <h2 id="programs-title">당신의 골프에 맞는 선택.</h2>
               </div>
@@ -461,9 +452,6 @@ export default function Page() {
             </div>
             <div className="cards">
               <a className="card" href="#consult" data-program="드라이버 피팅">
-                <div className="card-top">
-                  DISTANCE &amp; DIRECTION <span>↗</span>
-                </div>
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/driver-fitting-itobori.png")}
@@ -498,9 +486,6 @@ export default function Page() {
                 <span className="tag">비거리 · 방향성</span>
               </a>
               <a className="card" href="#consult" data-program="아이언 피팅">
-                <div className="card-top">
-                  CONSISTENCY &amp; CONTROL <span>↗</span>
-                </div>
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/itobori-5.jpg")}
@@ -536,9 +521,6 @@ export default function Page() {
                 <span className="tag">정확성 · 일관성</span>
               </a>
               <a className="card" href="#consult" data-program="풀백 피팅">
-                <div className="card-top">
-                  YOUR COMPLETE GAME <span>↗</span>
-                </div>
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/fullbag-fitting.jpg")}
@@ -576,14 +558,13 @@ export default function Page() {
           <section className="section care fitting-care" id="care" aria-labelledby="care-title">
             <div className="section-top">
               <div>
-                <p className="eyebrow">클럽 관리·수리 / CLUB CARE</p>
+                <p className="eyebrow">클럽 관리·수리</p>
                 <h2 id="care-title">익숙한 클럽에도, 새로운 감각을.</h2>
               </div>
               <p>사용 중인 클럽의 그립·부품·상태를 점검하고 관리합니다.</p>
             </div>
             <div className="care-grid">
               <article>
-                <div className="care-card-top card-top">GRIP CHANGE <span aria-hidden="true">↗</span></div>
                 <div className="care-photo-crop">
                   <img
                     src={sitePath("assets/grip-replacement.jpg")}
@@ -595,15 +576,12 @@ export default function Page() {
 
                   <h3>그립 교체</h3>
                   <p>
-                    미끄러짐, 마모, 손에 맞지 않는 두께가 고민이라면.
-                    <br />
-                    다양한 그립을 살펴보고 촉감과 두께를 비교해 보세요.
+                    마모와 두께를 확인하고, 손에 맞는 촉감과 그립을 비교합니다.
                   </p>
                   <a href="tel:050713905980">그립 교체 문의 ↗</a>
                 </div>
               </article>
               <article>
-                <div className="care-card-top card-top">CLUB CHECK <span aria-hidden="true">↗</span></div>
                 <div className="care-photo-crop">
                   <img
                     src={sitePath("assets/club-check-pro-swing.png")}
@@ -620,9 +598,7 @@ export default function Page() {
 
                   <h3>클럽 점검 &amp; 수리 상담</h3>
                   <p>
-                    샤프트 교체나 클럽 세팅 변경이 필요하다면.
-                    <br />
-                    현재 클럽 상태를 확인한 뒤 가능한 작업을 안내합니다.
+                    클럽 상태를 점검해 샤프트 교체·세팅 조정 등 필요한 작업을 안내합니다.
                   </p>
                   <a href="tel:050713905980">클럽 상태 상담 ↗</a>
                 </div>
@@ -636,7 +612,7 @@ export default function Page() {
         </div>
 
         <section className="section menu-note" id="fitting-price">
-          <p className="eyebrow">TIME &amp; COST</p>
+
           <h2>소요 시간 · 비용 안내</h2>
           <div className="info-columns">
             <article>
@@ -679,7 +655,7 @@ export default function Page() {
                   <path d="m8 5 2-2h4l2 2h4a2 2 0 0 1 2 2v12H2V7a2 2 0 0 1 2-2Z"></path>
                   <circle cx="12" cy="12" r="4"></circle>
                 </svg>
-                INSIDE BR GOLF
+                매장 안내
               </p>
               <h2 id="studio-title">당신의 골프를 위한 공간.</h2>
             </div>
@@ -835,7 +811,7 @@ export default function Page() {
           </div>
         </section>
         <section className="section product-guide compact-showcase" id="products">
-          <p className="eyebrow">PRODUCT GUIDE</p>
+          <p className="eyebrow">제품 안내</p>
           <h2>내 클럽을 이루는 세 가지 선택.</h2>
           <p>취급 제품과 재고, 주문 가능한 브랜드는 상담 시 확인해 주세요.</p>
           <div className="product-guide-grid">
@@ -891,24 +867,10 @@ export default function Page() {
           </div>
         </section>
         </div>
-        <section className="section menu-note" id="cases">
-          <p className="eyebrow">FITTING STORIES</p>
-          <h2>피팅 사례 · 블로그</h2>
-          <p>
-            매장의 피팅 이야기와 클럽·샤프트·그립 소개를 네이버 블로그에서
-            확인하세요.
-          </p>
-        </section>
-        <section className="section" id="journal">
-          <div className="blog-list-heading">
-            <p className="eyebrow">BR GOLF JOURNAL</p>
-            <a
-              href="https://blog.naver.com/yhjo0720"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              블로그 전체 글 보기 ↗
-            </a>
+        <section className="section" id="journal" aria-labelledby="journal-title">
+          <div className="blog-list-heading" id="cases">
+            <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
+            <a href="https://blog.naver.com/yhjo0720" target="_blank" rel="noopener noreferrer">블로그 전체 글 보기 ↗</a>
           </div>
           <BlogPosts />
         </section>
@@ -929,7 +891,7 @@ export default function Page() {
                 <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
-              VISIT BR GOLF
+              오시는 길
             </p>
             <h2 id="visit-title">부산 동래 바른골프피팅센터 오시는 길</h2>
             <div className="visit-grid">
@@ -1139,7 +1101,7 @@ export default function Page() {
         </div>
         <section className="section fitting-faq" id="faq">
           <div>
-            <p className="eyebrow">BEFORE YOUR VISIT</p>
+
             <h2>피팅이 처음이라면.</h2>
             <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
           </div>
@@ -1185,43 +1147,12 @@ export default function Page() {
             </details>
           </div>
         </section>
-        <section className="section menu-note" id="booking">
-          <p className="eyebrow">BOOKING &amp; CONSULTATION</p>
-          <h2>시타 및 피팅 예약 안내</h2>
-          <p>
-            연락처, 희망 일시와 피팅 품목을 작성하고 예약 신청 버튼을 눌러
-            주세요. 신청 내용은 매장 이메일로 전달되며, 매장 확인 후 방문 일정이
-            확정됩니다.
-          </p>
-          <div className="booking-links">
-            <a
-              className="button naver-booking"
-              href="https://pcmap.place.naver.com/place/1759569518/booking"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              네이버로 예약하기 ↗
-            </a>
-            <a className="button" href="#consult">
-              예약 신청하기 ↗
-            </a>
-            <a
-              className="button kakao-chat"
-              href="https://pf.kakao.com/_BxaZVn/chat"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              카카오톡 1:1 상담 ↗
-            </a>
-          </div>
-          <p className="channel-note">
-            평일 11:00–20:00 / 토·일 11:00–18:00 · 100% 예약제
-            <br />
-            전화 0507-1390-5980으로도 문의하실 수 있습니다.
-          </p>
+        <section className="section menu-note booking-summary" id="booking" aria-labelledby="booking-guide-title">
+          <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>희망 일시와 품목을 남겨 주세요. 매장 확인 후 방문 일정이 확정됩니다.</p></div>
+          <a className="button" href="#consult">예약 신청하기 ↗</a>
         </section>
         <section className="section news-section" id="news">
-          <p className="eyebrow">NEWS</p>
+          <p className="eyebrow">매장 소식</p>
           <h2>소식</h2>
           <details>
             <summary>
@@ -1234,26 +1165,6 @@ export default function Page() {
           </details>
           <p>진행 중인 이벤트는 등록되어 있지 않습니다.</p>
           <a href="#journal">센터 이야기 보기 ↗</a>
-        </section>
-        <section className="contact section" id="contact">
-          <div>
-            <p className="eyebrow">CONTACT &amp; RESERVATION</p>
-            <h2>
-              다음 라운드의 변화,
-              <br />
-              정밀한 분석에서 시작하세요.
-            </h2>
-            <p>시타부터 맞춤 클럽 제작까지, 당신의 고민을 함께 살펴봅니다.</p>
-          </div>
-          <div className="contact-actions">
-            <a className="button" href="#consult">
-              시타 및 피팅 예약 신청하기 ↗
-            </a>
-            <a className="booking-phone" href="tel:050713905980">
-              0507-1390-5980 · 전화 상담 ↗
-            </a>
-            <p>평일 11:00–20:00 / 토·일 11:00–18:00</p>
-          </div>
         </section>
       </main>
       <footer className="business-footer">
@@ -1272,7 +1183,7 @@ export default function Page() {
           </p>
           <p>
             전화: <a href="tel:050713905980">0507-1390-5980</a>{" "}
-            <span>호스팅: GitHub, Inc. (GitHub Pages)</span>
+            <span>호스팅: Vercel</span>
           </p>
           <p>
             본 홈페이지는 매장·제품 소개 및 상담 준비를 위한 안내 사이트입니다.
@@ -1292,34 +1203,12 @@ export default function Page() {
       </footer>
       <PhotoDialog />
       <a className="sticky-booking" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">시타·피팅 예약 신청 <span aria-hidden="true">↗</span></a>
-      <div className="mobile-contact">
-        <a href="tel:050713905980">
-          <svg
-            className="ui-icon"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="1.6"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path
-              d={
-                "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
-              }
-            ></path>
-          </svg>{" "}
-          전화 상담
-        </a>
-        <a
-          href="https://pf.kakao.com/_BxaZVn/chat"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          카카오톡 상담 ↗
-        </a>
-      </div>
+      <nav className="mobile-contact" aria-label="빠른 예약 및 상담">
+        <a className="mobile-reservation" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">예약 신청</a>
+        <a className="mobile-phone" href="tel:050713905980">전화 상담</a>
+        <a className="mobile-naver" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
+        <a className="mobile-kakao" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
+      </nav>
     </>
   );
 }

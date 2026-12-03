@@ -25,13 +25,10 @@ export function ReservationBooking({ children }: { children: ReactNode }) {
   }, []);
   return <>
     <aside className="booking-preview" aria-labelledby="booking-preview-title">
-      <p className="eyebrow">RESERVATION / 100% 예약제</p>
+      <p className="eyebrow">100% 예약제</p>
       <h2 id="booking-preview-title">당신에게 맞는 클럽,<br />상담부터 시작하세요.</h2>
-      <p>스윙과 클럽의 고민을 함께 살펴봅니다.<br />희망 일정을 남기시면 매장에서 확인 후 연락드립니다.</p>
+      <p>희망 일정을 남기시면 매장 확인 후 연락드립니다.</p>
       <button className="button" type="button" aria-haspopup="dialog" aria-controls="booking-dialog" onClick={event => open(event.currentTarget)}>시타 및 피팅 예약 신청 <span aria-hidden="true">↗</span></button>
-      <a className="naver-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer"><strong aria-hidden="true">N</strong> 네이버로 예약하기 ↗</a>
-      <a className="booking-phone" href="tel:050713905980">전화 상담 · 0507-1390-5980</a>
-      <p className="preview-hours">평일 11:00–20:00 / 토·일 11:00–18:00<br />삼정자이언츠파크 지하 2·3층 무료주차</p>
     </aside>
     <dialog ref={dialog} id="booking-dialog" className="booking-dialog" aria-labelledby="booking-title" onClose={() => trigger.current?.focus()} onClick={event => {
       if (event.target !== event.currentTarget) return;
