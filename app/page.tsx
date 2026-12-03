@@ -1121,11 +1121,13 @@ export default function Page() {
             </details>
             <details>
               <summary>방문할 때 무엇을 가져가면 좋나요?</summary>
-              <p>
-                현재 사용하는 클럽과 평소 착용하는 골프 장갑·골프화를 준비하면
-                상담에 도움이 됩니다. 전체 세트를 가져와야 하는지는 전화로 먼저
-                확인해 주세요.
-              </p>
+              <p className="visit-preparation-title"><strong>상담받을 클럽을 꼭 가져와 주세요.</strong></p>
+              <dl className="visit-preparation">
+                <div><dt>클럽</dt><dd>드라이버 피팅은 <strong>사용 중인 드라이버</strong>, 아이언 피팅은 <strong>사용 중인 아이언</strong>을 준비해 주세요. 전체 클럽 구성을 점검받으실 경우 <strong>골프백 전체</strong>를 가져오시면 됩니다.</dd></div>
+                <div><dt>장갑</dt><dd>평소 사용하는 골프 장갑을 준비해 주세요.</dd></div>
+                <div><dt>골프화</dt><dd>평소 착용하는 골프화를 준비해 주세요.</dd></div>
+              </dl>
+              <p>아직 클럽이 없는 입문자는 예약 시 말씀해 주세요.</p>
             </details>
             <details>
               <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>

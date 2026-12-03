@@ -922,3 +922,12 @@ body .hero .equipment-brand-flightscope .flightscope-logo-window>img,body .about
 body .hero .equipment-brand-qed>img,body .about .measurement-card .equipment-brand-qed>img { width:var(--qed-art-size); height:var(--qed-art-size); }
 @media(max-width:620px){:root{--fs-mark-width:108px;--fs-mark-height:38px;--fs-art-width:104px;--fs-art-height:23px;--qed-mark-width:77px;--qed-mark-height:32px;--qed-art-size:71px}}
 @media(max-width:360px){:root{--fs-mark-width:98px;--fs-art-width:94px;--fs-art-height:21px;--qed-mark-width:69px;--qed-art-size:64px}}
+
+/* Make bringing the actual clubs the first, unmistakable preparation step. */
+body .faq-list details .visit-preparation-title strong { color:#294e40; font-weight:750; }
+.visit-preparation { margin:14px 0; }
+.visit-preparation>div { display:grid; grid-template-columns:58px minmax(0,1fr); gap:12px; padding:10px 0; border-bottom:1px solid #dce5d5; }
+.visit-preparation dt { margin:0; color:#294e40; font-weight:700; font-size:16px; line-height:1.65; }
+.visit-preparation dd { margin:0; color:#56685f; font-size:16px; line-height:1.7; }
+.visit-preparation dd strong { color:#294e40; }
+@media(max-width:700px){.visit-preparation dd{font-size:15px}.visit-preparation>div{grid-template-columns:48px minmax(0,1fr);gap:10px}}
