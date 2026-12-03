@@ -931,3 +931,9 @@ body .faq-list details .visit-preparation-title strong { color:#294e40; font-wei
 .visit-preparation dd { margin:0; color:#56685f; font-size:16px; line-height:1.7; }
 .visit-preparation dd strong { color:#294e40; }
 @media(max-width:700px){.visit-preparation dd{font-size:15px}.visit-preparation>div{grid-template-columns:48px minmax(0,1fr);gap:10px}}
+
+.faq-parking-highlight { margin:16px 0; padding:18px 20px; background:#eef4e9; border-left:4px solid #587b55; border-radius:7px; }
+.faq-parking-highlight>strong { display:block; color:#294e40; font-size:22px; line-height:1.4; font-weight:750; }
+body main .faq-list details .faq-parking-highlight p { margin:8px 0 0; font-size:16px; line-height:1.6; }
+.visit-preparation dd a { color:#294e40; font-weight:650; text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:700px){.faq-parking-highlight{padding:14px 16px}.faq-parking-highlight>strong{font-size:20px}body main .faq-list details .faq-parking-highlight p{font-size:15px}}

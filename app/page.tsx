@@ -1146,11 +1146,14 @@ export default function Page() {
             </details>
             <details>
               <summary>주차와 방문 예약은 어떻게 하나요?</summary>
-              <p>
-                삼정자이언츠파크 지하 2층·3층 무료 주차를 이용할 수 있습니다.
-                매장은 2층 210호이며, 방문 일정은 0507-1390-5980으로 문의해
-                주세요.
-              </p>
+              <div className="faq-parking-highlight">
+                <strong>지하 2층·3층 무료주차</strong>
+                <p>삼정자이언츠파크 건물 지하 주차장을 이용해 주세요.</p>
+              </div>
+              <dl className="visit-preparation">
+                <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
+                <div><dt>예약</dt><dd><a href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 예약 신청</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
+              </dl>
             </details>
           </div>
         </section>
