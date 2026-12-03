@@ -851,3 +851,28 @@ body .mobile-contact { display:none; }
  body main .fitting-services .section p:not(.eyebrow),body main .consultation-process .section p:not(.eyebrow),body main .consultation-process #process li p,body main .studio-products .section p:not(.eyebrow){font-size:16px;line-height:1.65}
  body .fitting-services h3,body #products .product-guide-grid article h3,body #studio .studio-item h3{font-size:20px;line-height:1.4}
 }
+
+/* Let the opening composition occupy a full screen again. */
+@media(min-width:701px){
+ body .hero { min-height:calc(100svh - 140px); box-sizing:border-box; padding-block:clamp(24px,4svh,48px); align-content:center; row-gap:24px; }
+ body .hero-copy { align-self:center; }
+ body .hero-storefront { height:clamp(220px,38svh,420px); aspect-ratio:auto; }
+ body .hero .booking-preview { display:block; padding:clamp(18px,2.5svh,28px); }
+ body .hero .booking-preview>.button { width:100%; }
+ body .service-strip { min-height:66px; box-sizing:border-box; }
+}
+@media(max-width:700px){
+ body .hero { min-height:calc(100svh - 128px - env(safe-area-inset-bottom)); box-sizing:border-box; align-content:space-evenly; padding-block:18px; }
+}
+/* Match product cards to the subtle lift and photo motion of fitting cards. */
+body #products .product-guide-grid article { transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; }
+body #products .product-guide-grid article img { transition:transform .3s ease; }
+body #products .product-guide-grid article:focus-within { border-color:#789071; box-shadow:0 8px 20px #25442d15; }
+@media(hover:hover) and (pointer:fine){
+ body #products .product-guide-grid article:hover { transform:translateY(-4px); border-color:#96ac89; box-shadow:0 12px 28px #25442d16; }
+ body #products .product-guide-grid article:hover img { transform:scale(1.025); }
+}
+@media(prefers-reduced-motion:reduce){
+ body #products .product-guide-grid article,body #products .product-guide-grid article img { transition:none; }
+ body #products .product-guide-grid article:hover,body #products .product-guide-grid article:hover img { transform:none; }
+}
