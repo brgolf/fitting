@@ -264,8 +264,7 @@ export default function Page() {
                 </div>
                 <h3>도플러 레이더 기반</h3>
                 <p>
-                  도플러 레이더로 공의 움직임을 추적해 속도와 탄도 등 샷
-                  데이터를 분석합니다.
+                  도플러 레이더로 공을 추적해 속도와 탄도를 분석합니다.
                 </p>
               </article>
               <article className="measurement-card">
@@ -279,8 +278,7 @@ export default function Page() {
                 </div>
                 <h3>초고속 카메라 기반</h3>
                 <p>
-                  두 대의 고속 카메라로 타격 순간을 촬영해 공과 클럽의 움직임을
-                  분석합니다.
+                  두 대의 고속 카메라로 타격 순간의 공과 클럽을 분석합니다.
                 </p>
               </article>
             </div>
@@ -298,7 +296,7 @@ export default function Page() {
             </p>
             <a href="tel:050713905980">피팅 상담 문의 0507-1390-5980 ↗</a>
           </div>
-          
+
         </div>
         <section className="process section" id="process">
           <div>
@@ -455,11 +453,11 @@ export default function Page() {
                   >
                     <path d="m16 2-6 14M10 16c-3-2-7 0-7 3 0 2 5 3 8 1l2-2-3-2Z"></path>
                   </svg>
-                  FITTING PROGRAMS
+                  맞춤 피팅 / FITTING PROGRAMS
                 </p>
                 <h2 id="programs-title">당신의 골프에 맞는 선택.</h2>
               </div>
-              <p>지금의 고민에 맞는 피팅을 만나보세요.</p>
+              <p>스윙 데이터를 바탕으로 새로운 클럽 조합을 찾습니다.</p>
             </div>
             <div className="cards">
               <a className="card" href="#consult" data-program="드라이버 피팅">
@@ -578,13 +576,14 @@ export default function Page() {
           <section className="section care fitting-care" id="care" aria-labelledby="care-title">
             <div className="section-top">
               <div>
-                <p className="eyebrow">CLUB CARE / GRIP &amp; REPAIR</p>
+                <p className="eyebrow">클럽 관리·수리 / CLUB CARE</p>
                 <h2 id="care-title">익숙한 클럽에도, 새로운 감각을.</h2>
               </div>
-              <p>지금 사용하는 클럽의 불편함부터 이야기해 주세요.</p>
+              <p>사용 중인 클럽의 그립·부품·상태를 점검하고 관리합니다.</p>
             </div>
             <div className="care-grid">
               <article>
+                <div className="care-card-top card-top">GRIP CHANGE <span aria-hidden="true">↗</span></div>
                 <div className="care-photo-crop">
                   <img
                     src={sitePath("assets/grip-replacement.jpg")}
@@ -593,7 +592,7 @@ export default function Page() {
                   />
                 </div>
                 <div>
-                  <span className="eyebrow">GRIP CHANGE</span>
+
                   <h3>그립 교체</h3>
                   <p>
                     미끄러짐, 마모, 손에 맞지 않는 두께가 고민이라면.
@@ -604,6 +603,7 @@ export default function Page() {
                 </div>
               </article>
               <article>
+                <div className="care-card-top card-top">CLUB CHECK <span aria-hidden="true">↗</span></div>
                 <div className="care-photo-crop">
                   <img
                     src={sitePath("assets/club-check-pro-swing.png")}
@@ -617,7 +617,7 @@ export default function Page() {
                   />
                 </div>
                 <div>
-                  <span className="eyebrow">CLUB CHECK</span>
+
                   <h3>클럽 점검 &amp; 수리 상담</h3>
                   <p>
                     샤프트 교체나 클럽 세팅 변경이 필요하다면.

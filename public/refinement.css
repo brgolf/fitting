@@ -683,3 +683,64 @@ body .consultation-process #process ol { gap:10px 22px; }
  body .consultation-process #process h2 { font-size:22px; }
 }
 @media(max-width:359px){.consultation-process{grid-template-columns:minmax(0,1fr) 108px}body .consultation-process>.fitter-swing{width:108px}}
+
+/* Distinct service groups, consistent card frames and interaction. */
+body .fitting-services>#programs,body .fitting-services>#care { padding:18px; border:1px solid #dce3d6; border-radius:20px; }
+body .fitting-services>#programs { background:#f5f8f3; border-top:3px solid #789071; }
+body .fitting-services>#care { background:#faf7f1; border-color:#e3d9c8; border-top:3px solid #b3976a; }
+body .fitting-services>#programs .section-top .eyebrow { color:#45633e; }
+body .fitting-services>#care .section-top .eyebrow { color:#85683e; }
+body .fitting-services :is(.card,.care-grid article) { background:#fff; border:1px solid #d5dfcd; border-radius:16px; box-shadow:0 4px 14px #25442d05; transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease; }
+body .fitting-services .care-grid article { padding:14px; overflow:hidden; }
+body #care.fitting-care .care-grid article>.care-card-top { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:0; font-size:11px; line-height:1.35; color:#826b42; letter-spacing:1px; margin:0; }
+body #care.fitting-care .care-card-top span { font-size:16px; }
+body #care.fitting-care .care-grid article>.care-photo-crop { margin:10px 0 12px; border-radius:9px; height:var(--service-photo-height); background:#e9ece3; }
+body #care.fitting-care .care-photo-crop>img { display:block; width:100%; height:100%; object-fit:contain; object-position:center; transform:none; }
+body #care.fitting-care .care-grid article>div:last-child { padding:0; }
+body #care.fitting-care .care-grid article>div:last-child>a { display:inline-flex; align-items:center; margin-top:auto; padding:6px 10px; border:0; border-radius:20px; background:#e8ede3; color:#415d4a; font-size:12px; }
+body .fitting-services :is(.program-photo img,.care-photo-crop img) { transition:transform .3s ease; }
+@media(hover:hover) and (pointer:fine){
+ body .fitting-services :is(.card,.care-grid article):hover { transform:translateY(-4px); border-color:#96ac89; box-shadow:0 12px 28px #25442d16; }
+ body .fitting-services :is(.card,.care-grid article):hover :is(.program-photo img,.care-photo-crop img) { transform:scale(1.025); }
+}
+body .fitting-services :is(.card,.care-grid article):focus-within { border-color:#789071; box-shadow:0 8px 20px #25442d15; }
+@media(max-width:700px){
+ body .fitting-services>#programs,body .fitting-services>#care { padding:12px; border-radius:16px; }
+ body .fitting-services .care-grid article { padding:10px; }
+ body #care.fitting-care .care-grid article>div:last-child { padding:0; }
+ body #care.fitting-care .care-grid article>.care-card-top { font-size:9px; letter-spacing:.5px; }
+ body #care.fitting-care .care-grid article>.care-photo-crop { height:128px; margin:8px 0 10px; }
+}
+@media(prefers-reduced-motion:reduce){body .fitting-services :is(.card,.care-grid article,.program-photo img,.care-photo-crop img){transition:none}body .fitting-services :is(.card,.care-grid article):hover,body .fitting-services :is(.card,.care-grid article):hover :is(.program-photo img,.care-photo-crop img){transform:none}}
+
+/* Small square equipment cards instead of full-width horizontal strips. */
+body .about .measurement-methods { width:100%; max-width:424px; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; align-items:stretch; }
+body .about .measurement-card { box-sizing:border-box; aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:10px; padding:16px; min-width:0; }
+body .about .measurement-card .method-logo { flex-shrink:0; margin:0; }
+body .about .measurement-card h3 { font-size:16px; line-height:1.4; margin:0; width:100%; }
+body main .about.section .measurement-card p:not(.method-brand) { font-size:14px; line-height:1.5; margin:0; }
+/* Override the earlier care-body padding rule for the matching top labels. */
+body #care.fitting-care .care-grid article>div.care-card-top:not(.care-photo-crop) { padding:0; flex:0 0 auto; }
+@media(max-width:700px){
+ body .about .measurement-methods { max-width:360px; gap:8px; }
+ body .about .measurement-card { padding:10px; gap:7px; }
+ body .about .measurement-card h3 { font-size:14px; }
+ body main .about.section .measurement-card p:not(.method-brand) { font-size:12px; line-height:1.45; }
+}
+
+/* Give the process its own readable break below the consultation copy. */
+.consultation-process { row-gap:34px; }
+body .consultation-process #process { border-top:1px solid #d8e0d2; padding-top:26px; }
+body .consultation-process #process>div>p:not(.eyebrow) { margin-top:10px; margin-bottom:22px; }
+body .consultation-process #process ol { row-gap:16px; }
+@media(max-width:700px){
+ .consultation-process { row-gap:26px; }
+ body .consultation-process #process { padding-top:20px; }
+ body .consultation-process #process>div>p:not(.eyebrow) { margin-top:8px; margin-bottom:16px; }
+ body .consultation-process #process ol { row-gap:12px; }
+}
+
+/* A soft sage panel distinguishes the process from the white consultation. */
+body .consultation-process #process { background:#f2f6ef; border:1px solid #dce5d5; border-radius:16px; padding:22px; }
+.consultation-process { row-gap:24px; }
+@media(max-width:700px){body .consultation-process #process{padding:16px;border-radius:14px}.consultation-process{row-gap:20px}}
