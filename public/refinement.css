@@ -937,3 +937,41 @@ body .faq-list details .visit-preparation-title strong { color:#294e40; font-wei
 body main .faq-list details .faq-parking-highlight p { margin:8px 0 0; font-size:16px; line-height:1.6; }
 .visit-preparation dd a { color:#294e40; font-weight:650; text-decoration:underline; text-underline-offset:3px; }
 @media(max-width:700px){.faq-parking-highlight{padding:14px 16px}.faq-parking-highlight>strong{font-size:20px}body main .faq-list details .faq-parking-highlight p{font-size:15px}}
+
+/* Mobile-only composition changes; keep the desktop presentation intact. */
+body .service-contact-actions>.mobile-hero-call { display:none; }
+@media(max-width:700px){
+ body .hero { grid-template-columns:minmax(0,1.1fr) minmax(0,1.2fr); grid-template-areas:"intro storefront" "logos logos" "lead lead" "hours hours" "map map" "booking booking"; }
+ body .hero-copy>.button { display:none; }
+ body .hero-storefront { height:clamp(150px,22svh,200px); }
+ body .hero .equipment-brand-flightscope { width:calc(var(--fs-mark-width) * 2 / 3); height:calc(var(--fs-mark-height) * 2 / 3); }
+ body .hero .equipment-brand-flightscope .flightscope-logo-window { width:calc(var(--fs-art-width) * 2 / 3); height:calc(var(--fs-art-height) * 2 / 3); }
+ body .hero .equipment-brand-flightscope .flightscope-logo-window>img { width:calc(var(--fs-art-width) * 2 / 3); }
+ body .hero .equipment-brand-qed { width:calc(var(--qed-mark-width) * 2 / 3); height:calc(var(--qed-mark-height) * 2 / 3); }
+ body .hero .equipment-brand-qed>img { width:calc(var(--qed-art-size) * 2 / 3); height:calc(var(--qed-art-size) * 2 / 3); }
+ body .hero-copy>.hero-map { padding:6px 8px; gap:8px; }
+ body .hero-copy>.hero-map img { width:78px; height:54px; }
+ body .hero-copy>.hero-map strong { font-size:14px; line-height:1.4; }
+ body .hero-copy>.hero-map span,body .hero-copy>.hero-map small { font-size:12px; line-height:1.45; }
+ body .service-contact-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; gap:8px; }
+ body .service-contact-actions>.mobile-hero-call { display:flex; grid-column:1 / -1; background:#d7c29e; color:#243c33; justify-content:space-between; padding-inline:16px; }
+ body .about .measurement-card { min-height:120px; padding:10px; gap:6px; }
+ body .about .measurement-card h3 { font-size:14px; line-height:1.4; }
+ body main .about.section .measurement-card p:not(.method-brand) { font-size:12px; line-height:1.45; }
+}
+@media(max-width:700px){
+ body .consultation-process { grid-template-columns:minmax(0,1fr); grid-template-areas:"intro" "video" "steps"; }
+ body .consultation-process>.fitter-swing { padding:0; border:0; }
+}
+
+/* Both mobile editorial visuals occupy the same half-width column. */
+@media(max-width:700px){
+ body .about { grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+ body .about .philosophy-visual { grid-row:1; }
+ body .about .philosophy-model-kit { width:100%; max-width:none; }
+ body .about>div:last-child>p { grid-column:1 / -1; }
+ body .consultation-process { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-areas:"intro video" "steps steps"; column-gap:12px; }
+ body .consultation-process>.fitter-swing { width:100%; max-width:none; height:auto; aspect-ratio:1; align-self:start; padding:0; border:0; }
+ body .consultation-process>.fitter-swing img { width:100%; height:100%; object-fit:contain; }
+}
+@media(max-width:700px){body .hero{grid-template-columns:repeat(2,minmax(0,1fr))}}

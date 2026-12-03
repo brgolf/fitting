@@ -173,6 +173,7 @@ export default function Page() {
             <span>↗</span>
           </a>
           <div className="service-contact-actions">
+            <a className="button mobile-hero-call" href="tel:050713905980">전화 상담 연결하기 <span aria-hidden="true">↗</span></a>
             <a className="naver-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
             <a className="kakao-chat" id="floating-contact" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
           </div>
