@@ -912,3 +912,13 @@ body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-win
 body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-window>img { width:100%; }
 body .about .measurement-card .equipment-brand-qed>img { width:calc(100% - 8px); height:auto; aspect-ratio:1; }
 @media(max-width:700px){body .about .measurement-card .method-logo{height:44px}}
+
+/* The hero and measurement cards share exactly the same brand dimensions. */
+:root { --fs-mark-width:142px; --fs-mark-height:46px; --fs-art-width:138px; --fs-art-height:30px; --qed-mark-width:108px; --qed-mark-height:38px; --qed-art-size:100px; }
+body .hero .equipment-brand-flightscope,body .about .measurement-card .method-logo.equipment-brand-flightscope { width:var(--fs-mark-width); height:var(--fs-mark-height); }
+body .hero .equipment-brand-qed,body .about .measurement-card .method-logo.equipment-brand-qed { width:var(--qed-mark-width); height:var(--qed-mark-height); }
+body .hero .equipment-brand-flightscope .flightscope-logo-window,body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-window { width:var(--fs-art-width); height:var(--fs-art-height); aspect-ratio:auto; }
+body .hero .equipment-brand-flightscope .flightscope-logo-window>img,body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-window>img { width:var(--fs-art-width); }
+body .hero .equipment-brand-qed>img,body .about .measurement-card .equipment-brand-qed>img { width:var(--qed-art-size); height:var(--qed-art-size); }
+@media(max-width:620px){:root{--fs-mark-width:108px;--fs-mark-height:38px;--fs-art-width:104px;--fs-art-height:23px;--qed-mark-width:77px;--qed-mark-height:32px;--qed-art-size:71px}}
+@media(max-width:360px){:root{--fs-mark-width:98px;--fs-art-width:94px;--fs-art-height:21px;--qed-mark-width:69px;--qed-art-size:64px}}
