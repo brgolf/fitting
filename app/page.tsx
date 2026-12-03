@@ -298,15 +298,7 @@ export default function Page() {
             </p>
             <a href="tel:050713905980">피팅 상담 문의 0507-1390-5980 ↗</a>
           </div>
-          <figure className="fitter-swing">
-            <img
-              src={sitePath("assets/fitting-swing-sequence.gif")}
-              alt="실내 피팅 타석에서 골프 스윙을 연속 동작으로 보여주는 영상"
-              width={358}
-              height={358}
-              loading="lazy"
-            />
-          </figure>
+          
         </div>
         <section className="process section" id="process">
           <div>
@@ -435,6 +427,15 @@ export default function Page() {
             </li>
           </ol>
         </section>
+          <figure className="fitter-swing">
+            <img
+              src={sitePath("assets/fitting-swing-sequence.gif")}
+              alt="실내 피팅 타석에서 골프 스윙을 연속 동작으로 보여주는 영상"
+              width={358}
+              height={358}
+              loading="lazy"
+            />
+          </figure>
         </div>
         <div className="fitting-services">
           <section className="section" id="programs" aria-labelledby="programs-title">

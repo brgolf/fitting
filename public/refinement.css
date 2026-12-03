@@ -664,3 +664,22 @@ body main .about.section .measurement-card p:not(.method-brand) { grid-column:1 
  body .about .measurement-card h3 { grid-column:1; grid-row:auto; font-size:15px; }
  body main .about.section .measurement-card p:not(.method-brand) { font-size:13px; line-height:1.5; }
 }
+
+/* All consultation and process copy on the left; larger swing media on the right. */
+.consultation-process { grid-template-columns:minmax(0,1.45fr) minmax(260px,.8fr); grid-template-areas:"intro video" "steps video"; gap:20px 40px; align-items:center; }
+body .consultation-process #fitter { grid-area:intro; display:block; }
+body .consultation-process #process { grid-area:steps; }
+body .consultation-process>.fitter-swing { grid-area:video; width:100%; max-width:450px; margin:0; justify-self:end; align-self:center; border-radius:18px; overflow:hidden; }
+body .consultation-process>.fitter-swing img { display:block; width:100%; height:auto; max-height:520px; object-fit:contain; }
+body .consultation-process #process h2 br { display:none; }
+body .consultation-process #process h2 { font-size:26px; }
+body .consultation-process #process>div>p:not(.eyebrow) br { display:none; }
+body .consultation-process #process ol { gap:10px 22px; }
+@media(max-width:700px){
+ .consultation-process { grid-template-columns:minmax(0,1fr) 128px; grid-template-areas:"intro video" "steps steps"; gap:18px 12px; }
+ body .consultation-process #fitter { display:block; }
+ body .consultation-process #fitter h2 { font-size:22px; }
+ body .consultation-process>.fitter-swing { width:128px; border-radius:12px; }
+ body .consultation-process #process h2 { font-size:22px; }
+}
+@media(max-width:359px){.consultation-process{grid-template-columns:minmax(0,1fr) 108px}body .consultation-process>.fitter-swing{width:108px}}
