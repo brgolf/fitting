@@ -84,6 +84,7 @@ export default function Page() {
             <div className="hero-intro">
               <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
               <p className="studio-name">부산 동래 바른골프피팅센터</p>
+              <p className="hero-domain">www.busanfitting.com</p>
               <h1>
                 데이터로 증명하는
                 <br />
@@ -656,7 +657,7 @@ export default function Page() {
             <p>
               다양한 그립과 샤프트, 그리고 편안한 상담 공간.
               <br />
-              BR GOLF의 매장을 둘러보세요.
+              BFGOLF의 매장을 둘러보세요.
             </p>
           </div>
           <details className="studio-equipment-details"><summary>시설·장비 안내 보기</summary><div className="equipment-summary">
@@ -1180,7 +1181,7 @@ export default function Page() {
       </main>
       <footer className="business-footer">
         <a className="logo" href={sitePath("index.html")}>
-          BR<span>GOLF</span>
+          BF<span>GOLF</span>
           <small>FITTING STUDIO</small>
         </a>
         <div className="business-details">
@@ -1209,7 +1210,7 @@ export default function Page() {
             <a href={sitePath("site-guide.html")}>사이트 이용 안내</a>
             <a href={sitePath("index.html#visit")}>오시는 길</a>
           </div>
-          <small>© 2026 BR GOLF.</small>
+          <small>© 2026 BFGOLF.</small>
         </div>
       </footer>
       <PhotoDialog />

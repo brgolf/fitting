@@ -3,7 +3,7 @@ import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
-  title: "사이트 이용 안내 | BR GOLF",
+  title: "사이트 이용 안내 | BFGOLF",
   description: "바른골프피팅센터 동래점의 방문 상담 준비와 예약 신청 절차를 안내합니다.",
   alternates: { canonical: "/site-guide" },
 };
@@ -14,7 +14,7 @@ export default function Page() {
       <PageStyles />
       <header>
         <a className="logo" href={sitePath("index.html")}>
-          BR GOLF
+          BFGOLF
         </a>
         <a href={sitePath("index.html")}>홈으로 ↗</a>
       </header>
@@ -60,7 +60,7 @@ export default function Page() {
       </main>
       <footer className="business-footer">
         <a className="logo" href={sitePath("index.html")}>
-          BR<span>GOLF</span>
+          BF<span>GOLF</span>
           <small>FITTING STUDIO</small>
         </a>
         <div className="business-details">
@@ -89,7 +89,7 @@ export default function Page() {
             <a href={sitePath("site-guide.html")}>사이트 이용 안내</a>
             <a href={sitePath("index.html#visit")}>오시는 길</a>
           </div>
-          <small>© 2026 BR GOLF.</small>
+          <small>© 2026 BFGOLF.</small>
         </div>
       </footer>
     </>

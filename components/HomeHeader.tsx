@@ -48,7 +48,7 @@ export function HomeHeader() {
 
         aria-label="홈페이지 새로고침"
       >
-        BR<span>GOLF</span>
+        BF<span>GOLF</span>
         <small>FITTING STUDIO</small>
       </a>
       <button

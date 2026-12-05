@@ -4,7 +4,7 @@ import { sitePath } from "@/lib/site-path";
 
 export const metadata: Metadata = {
   title:
-    "이토보리 여성 골퍼를 위한 아이언, 나만의 컬러로 완성하는 피팅 | BR GOLF",
+    "이토보리 여성 골퍼를 위한 아이언, 나만의 컬러로 완성하는 피팅 | BFGOLF",
   description:
     "컬러 헤드와 그립이 돋보이는 이토보리 아이언 사진과 여성 골퍼를 위한 피팅 체크 포인트를 소개합니다.",
   alternates: { canonical: "/itobori-women-irons" },
@@ -16,7 +16,7 @@ export default function Page() {
       <PageStyles />
       <header>
         <a className="logo" href={sitePath("index.html")}>
-          BR<span>GOLF</span>
+          BF<span>GOLF</span>
           <small>FITTING STUDIO</small>
         </a>
         <a className="nav-button" href={sitePath("index.html#journal")}>
@@ -25,7 +25,7 @@ export default function Page() {
       </header>
       <main>
         <article className="journal">
-          <p className="eyebrow">BR GOLF JOURNAL / IRON FITTING</p>
+          <p className="eyebrow">BFGOLF JOURNAL / IRON FITTING</p>
           <h1>이토보리 여성 골퍼를 위한 아이언, 나만의 컬러로 완성하는 피팅</h1>
           <p className="intro">
             반짝이는 헤드와 산뜻한 컬러 그립.
@@ -217,7 +217,7 @@ export default function Page() {
                 <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
                 <circle cx="12" cy="10" r="3"></circle>
               </svg>
-              VISIT BR GOLF
+              VISIT BFGOLF
             </p>
             <h2 id="visit-title">바른골프피팅센터 동래점 오시는 길</h2>
             <div className="visit-grid">
@@ -425,7 +425,7 @@ export default function Page() {
       </main>
       <footer className="business-footer">
         <a className="logo" href={sitePath("index.html")}>
-          BR<span>GOLF</span>
+          BF<span>GOLF</span>
           <small>FITTING STUDIO</small>
         </a>
         <div className="business-details">
@@ -453,7 +453,7 @@ export default function Page() {
             <a href={sitePath("site-guide.html")}>사이트 이용 안내</a>
             <a href={sitePath("index.html#visit")}>오시는 길</a>
           </div>
-          <small>© 2026 BR GOLF.</small>
+          <small>© 2026 BFGOLF.</small>
         </div>
       </footer>
     </>
