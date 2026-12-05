@@ -155,7 +155,7 @@ export default function Page() {
           </aside></ReservationBooking>
         </section>
         <div className="service-strip">
-          <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>첫 방문 · 준비물 안내</small></span><span aria-hidden="true">↗</span></a>
+          <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>초보자도 피팅을 하는 이유</small></span><span aria-hidden="true">↗</span></a>
           <a href="#programs">
             <span>
               맞춤 클럽 피팅<small>드라이버 · 아이언 · 풀백</small>
@@ -1103,7 +1103,7 @@ export default function Page() {
           </div>
           <div className="faq-list">
             <details open>
-              <summary>초보자도 피팅 상담을 받을 수 있나요?</summary>
+              <summary>초보자도 피팅이 필요한가요?</summary>
               <p>
                 네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
                 키와 체격, 근력 등 신체 조건에 맞는 길이·무게·강도의 클럽으로
