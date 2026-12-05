@@ -155,6 +155,7 @@ export default function Page() {
           </aside></ReservationBooking>
         </section>
         <div className="service-strip">
+          <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>첫 방문 · 준비물 안내</small></span><span aria-hidden="true">↗</span></a>
           <a href="#programs">
             <span>
               맞춤 클럽 피팅<small>드라이버 · 아이언 · 풀백</small>

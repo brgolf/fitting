@@ -975,3 +975,36 @@ body .service-contact-actions>.mobile-hero-call { display:none; }
  body .consultation-process>.fitter-swing img { width:100%; height:100%; object-fit:contain; }
 }
 @media(max-width:700px){body .hero{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Keep the introductory navigation inside the opening viewport. */
+body .service-strip { grid-template-columns:repeat(4,minmax(0,1fr)) auto; }
+body .service-strip>.first-visit-link { background:#f2f6ef; }
+body .service-strip>.first-visit-link>span:first-child { font-weight:700; }
+body #faq { scroll-margin-top:90px; }
+@media(min-width:1101px){
+ body .hero { min-height:calc(100svh - 166px); padding-block:clamp(18px,3svh,30px); row-gap:16px; }
+ body .hero-storefront { height:clamp(190px,33svh,360px); }
+ body .service-strip>a { padding-inline:10px; }
+}
+@media(min-width:701px) and (max-width:1100px){
+ body .hero { min-height:calc(100svh - 218px); padding-block:20px; row-gap:14px; }
+ body .hero-storefront { height:clamp(170px,29svh,290px); }
+ body .service-strip { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media(max-width:700px){
+ body .hero { min-height:calc(100svh - 284px - env(safe-area-inset-bottom)); padding-block:10px; gap:8px 12px; align-content:center; }
+ body .hero .booking-preview { padding:10px 12px; }
+ body .hero .booking-preview h2 { display:none; }
+ body .hero .booking-preview>.eyebrow { font-size:12px; margin:0; }
+ body .hero .booking-preview>.button { margin-top:6px; }
+ body .hero-storefront { height:clamp(140px,19svh,170px); }
+ body .service-strip { grid-template-columns:repeat(4,minmax(0,1fr)); min-height:0; }
+ body .service-strip>a { min-height:48px; padding:6px 5px; gap:2px; border-right:1px solid #cbd5c7; }
+ body .service-strip>a:nth-child(3) { border-right:1px solid #cbd5c7; }
+ body .service-strip>a:nth-child(4) { border-right:0; }
+ body .service-strip>a>span:first-of-type { font-size:13px; line-height:1.4; word-break:keep-all; }
+ body .service-strip>a>span:last-child { display:none; }
+ body .service-contact-actions { padding-block:8px; }
+}
+@media(max-width:700px){body .hero{min-height:calc(100svh - 304px - env(safe-area-inset-bottom))}}
+@media(min-width:701px){body .sticky-booking{bottom:94px}}
