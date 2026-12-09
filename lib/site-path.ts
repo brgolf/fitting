@@ -1,8 +1,10 @@
+import { primarySiteUrl } from "./seo";
+
 export const githubPagesBasePath = "/fitting";
 const onVercel = process.env.SITE_ON_VERCEL === "1";
 const basePath = onVercel ? "" : githubPagesBasePath;
 const siteOrigin = onVercel
-  ? "https://fitting-cyan.vercel.app"
+  ? primarySiteUrl
   : "https://brgolf.github.io";
 
 export function sitePath(path: string): string {
@@ -12,6 +14,8 @@ export function sitePath(path: string): string {
       : path;
   return basePath + "/" + route;
 }
+
+export const reservationFormUrl = siteOrigin + sitePath("index.html");
 
 export const reservationReturnUrl =
   siteOrigin + sitePath("reservation-sent.html");

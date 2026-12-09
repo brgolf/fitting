@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { availableTimes, bookingHours, seoulDate } from "@/lib/booking";
-import { reservationReturnUrl, sitePath } from "@/lib/site-path";
+import { reservationFormUrl, reservationReturnUrl, sitePath } from "@/lib/site-path";
 const programItems: Record<string, string> = {
   "드라이버 피팅": "스윙분석",
   "아이언 피팅": "스윙분석",
@@ -90,6 +90,7 @@ export function ReservationForm() {
         }
       />
       <input type="hidden" name="_template" defaultValue="table" />
+      <input type="hidden" name="_url" defaultValue={reservationFormUrl} />
       <input
         type="hidden"
         name="_next"
