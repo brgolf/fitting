@@ -1008,3 +1008,15 @@ body #faq { scroll-margin-top:90px; }
 }
 @media(max-width:700px){body .hero{min-height:calc(100svh - 304px - env(safe-area-inset-bottom))}}
 @media(min-width:701px){body .sticky-booking{bottom:94px}}
+
+.reservation-result { width:min(480px,calc(100vw - 32px)); max-height:calc(100svh - 32px); box-sizing:border-box; overflow:auto; border:1px solid #d7ded3; border-radius:18px; padding:28px; background:#f7f9f4; color:#243c33; box-shadow:0 24px 80px #102c3033; }
+.reservation-result::backdrop { background:#102c3066; backdrop-filter:blur(4px); }
+.receipt-check { display:flex; align-items:center; justify-content:center; width:48px; height:48px; margin:0 auto 16px; border-radius:50%; background:#294e40; color:white; font-size:28px; }
+body .reservation-result h2 { font-size:26px; line-height:1.4; margin:0 0 20px; text-align:center; }
+.receipt-details { margin:0 0 20px; padding:12px 16px; background:white; border:1px solid #dce5d5; border-radius:10px; }
+.receipt-details>div { display:grid; grid-template-columns:95px minmax(0,1fr); gap:10px; padding:8px 0; font-size:16px; line-height:1.5; }
+.receipt-details dt { color:#617068; }.receipt-details dd { margin:0; font-weight:650; overflow-wrap:anywhere; }
+.reservation-result p { font-size:15px; line-height:1.7; margin:0 0 20px; text-align:center; }
+body .reservation-result>.button { display:flex; justify-content:center; width:100%; min-height:48px; padding:12px; border-radius:8px; font-size:16px; }
+.receipt-close { display:block; margin:14px auto 0; padding:8px; border:0; background:transparent; color:#435e50; text-decoration:underline; font:inherit; cursor:pointer; }
+@media(max-width:400px){.reservation-result{padding:22px 18px}body .reservation-result h2{font-size:23px}.receipt-details{padding:10px}.receipt-details>div{grid-template-columns:80px minmax(0,1fr);font-size:15px}}

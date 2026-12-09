@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { availableTimes, bookingHours, seoulDate } from "@/lib/booking";
 import { reservationFormUrl, reservationReturnUrl, sitePath } from "@/lib/site-path";
+import { reservationReceiptKey } from "@/lib/reservation-receipt";
 const programItems: Record<string, string> = {
   "드라이버 피팅": "스윙분석",
   "아이언 피팅": "스윙분석",
@@ -12,6 +13,7 @@ const programItems: Record<string, string> = {
 export function ReservationForm() {
   const form = useRef<HTMLFormElement>(null);
   const summary = useRef<HTMLInputElement>(null);
+  const nextUrl = useRef<HTMLInputElement>(null);
   const [date, setDate] = useState("");
   const [time, setTime] = useState("");
   const [now, setNow] = useState<Date>();
@@ -68,6 +70,14 @@ export function ReservationForm() {
           (String(data.get("message") ?? "").trim() || "없음"),
       ].join("\n");
     }
+    if (nextUrl.current) nextUrl.current.value = reservationReturnUrl;
+    try {
+      const id = crypto.randomUUID();
+      sessionStorage.setItem(reservationReceiptKey, JSON.stringify({ id, phone: String(data.get("phone")), date: String(data.get("date")), time: String(data.get("time")), createdAt: current.getTime() }));
+      const destination = new URL(reservationReturnUrl);
+      destination.searchParams.set("request", id);
+      if (nextUrl.current) nextUrl.current.value = destination.href;
+    } catch { /* Submission must still work when session storage is unavailable. */ }
     setStatus(
       "메일 접수 서비스로 이동합니다. 다음 화면의 보안 확인을 완료해 주세요.",
     );
@@ -94,6 +104,7 @@ export function ReservationForm() {
       <input
         type="hidden"
         name="_next"
+        ref={nextUrl}
         defaultValue={reservationReturnUrl}
       />
       <input

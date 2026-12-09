@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 
+import { ReservationReceiptDialog } from "@/components/ReservationReceiptDialog";
+
 export const metadata: Metadata = {
   title: "예약 신청 안내 | 바른골프피팅 동래점",
   robots: { index: false, follow: true },
@@ -11,6 +13,7 @@ export default function Page() {
   return (
     <>
       <PageStyles planning />
+      <ReservationReceiptDialog />
       <main className="journal">
         <p className="eyebrow">RESERVATION REQUEST</p>
         <h1>예약 신청을 보내주셔서 감사합니다.</h1>
