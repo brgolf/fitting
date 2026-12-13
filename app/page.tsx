@@ -81,9 +81,7 @@ export default function Page() {
               </h1>
             </div>
             <p className="lead">FlightScope · QED로 찾는 나에게 맞는 클럽</p>
-            <a className="button hero-booking-action" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">
-              네이버예약 <span aria-hidden="true">↗</span>
-            </a>
+
             <p className="hero-location">사직야구장 맞은편 · 지하 2·3층 무료주차</p>
             <p className="hero-hours">
               <span className="hours-range">평일 11:00–20:00</span>{" / "}
@@ -711,26 +709,7 @@ export default function Page() {
                   피팅 상담과 방문 문의는 전화로 연락해 주세요.
                 </p>
                 <div className="visit-actions">
-                  <a className="button" href="tel:050713905980">
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path
-                        d={
-                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
-                        }
-                      ></path>
-                    </svg>
-                    전화 문의 <span>↗</span>
-                  </a>
+
                   <a
                     className="direction-button kakao-direction"
                     href={
@@ -1094,7 +1073,7 @@ export default function Page() {
         </div>
         <section className="section menu-note booking-summary" id="booking" aria-labelledby="booking-guide-title">
           <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>네이버에서 희망 방문 일정을 선택해 예약해 주세요.</p></div>
-          <a className="button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
+
         </section>
         <section className="section news-section" id="news">
           <h2>매장의 새로운 이야기.</h2>
