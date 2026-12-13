@@ -501,3 +501,44 @@ body .female-swing-hero h1 { color:#283646; }
  .female-swing-hero .static-golf-background img { top:19%; height:57%; width:100%; object-fit:cover; object-position:70% center; mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 91%,transparent 100%); }
  .mobile-swing-readout { opacity:.4; text-shadow:none; }
 }
+
+/* Mobile brand marks sit in their own lower row, away from the portrait and copy. */
+@media(max-width:700px){
+ body .hero.editorial-hero.female-swing-hero { min-height:640px; }
+ .female-swing-hero .cinematic-content { padding-bottom:105px; }
+ .female-swing-hero .static-golf-background img { top:32%; height:43%; object-position:70% center; }
+ .female-swing-hero .cinematic-brands { position:absolute; left:6%; bottom:57px; margin:0; gap:7px; height:16px; }
+ .female-swing-hero .cinematic-brand-fs { width:59px; height:16px; border-radius:8px; }
+ .female-swing-hero .cinematic-brand-fs img { width:52px; height:10.5px; }
+ .female-swing-hero .cinematic-brand-qed { width:39px; height:16px; border-radius:8px; }
+ .female-swing-hero .cinematic-brand-qed img { width:34px; height:34px; }
+ body .female-swing-hero .cinematic-description { font-size:12px; line-height:1.75; margin:12px 0 0; max-width:100%; }
+}
+
+/* Both equipment marks use the same visible height and baseline on mobile. */
+@media(max-width:700px){
+ .female-swing-hero .cinematic-brands { height:32px; align-items:center; gap:12px; }
+ .female-swing-hero .cinematic-brand-fs { width:118px; height:32px; border-radius:8px; }
+ .female-swing-hero .cinematic-brand-fs img { width:104px; height:21px; }
+ .female-swing-hero .cinematic-brand-qed { width:78px; height:32px; border-radius:8px; }
+ .female-swing-hero .cinematic-brand-qed img { width:68px; height:68px; }
+}
+
+/* Fill the FlightScope mark vertically to match the QED mark's visual weight. */
+@media(max-width:700px){
+ .female-swing-hero .cinematic-brand-fs { background:#d20c12; }
+ .female-swing-hero .cinematic-brand-fs img { width:112px; height:30px; object-fit:cover; object-position:center 0%; }
+}
+
+/* Remove the contrasting pill backgrounds around the equipment logos. */
+@media(max-width:700px){
+ .female-swing-hero .cinematic-brands>span { background:transparent; border:0; box-shadow:none; border-radius:0; }
+ .female-swing-hero .cinematic-brand-fs { width:112px; }
+ .female-swing-hero .cinematic-brand-qed { width:68px; }
+}
+
+/* Crop out the NEWS subtitle and retain only the FlightScope brand mark. */
+@media(max-width:700px){
+ .female-swing-hero .cinematic-brand-fs { height:32px; overflow:hidden; align-items:flex-start; }
+ .female-swing-hero .cinematic-brand-fs img { display:block; width:112px; height:52px; max-width:none; object-fit:fill; object-position:top; flex-shrink:0; }
+}
