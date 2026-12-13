@@ -566,7 +566,7 @@ export default function Page() {
               <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>
               <p>
                 피팅 및 시타는 보통 <strong>30분~1시간 정도</strong> 소요되며,
-                소정의 측정비가 발생합니다. 희망 프로그램, 점검 범위 및 작업 내용에
+                스윙 분석비는 30,000원이며 샤프트·클럽 구매 시 차감됩니다. 희망 프로그램, 점검 범위 및 작업 내용에
                 따라 비용과 소요 시간은 달라질 수 있습니다.
                 방문 전 전화로 상담하시고, 진행 중인 이벤트와 혜택도 함께 확인해 주세요.
               </p>
@@ -816,23 +816,43 @@ export default function Page() {
         <section className="section menu-note" id="fitting-price">
           <details className="price-details"><summary>시간·비용 안내 <span>자세히 보기 +</span></summary>
 
-          <h2>소요 시간 · 비용 안내</h2>
-          <div className="info-columns">
-            <article>
-              <h3>소요 시간</h3>
-              <p>
-                상담, 시타 범위와 작업 내용에 따라 달라집니다. 원하는 프로그램과
-                방문 일정을 알려주시면 필요한 시간을 확인해 드립니다.
-              </p>
-            </article>
-            <article>
-              <h3>비용 안내</h3>
-              <p>
-                피팅 범위, 교체 부품 및 작업 내용에 따라 견적을 안내합니다.
-                작업을 진행하기 전에 구성과 비용을 확인해 주세요.
-              </p>
-            </article>
+          <div className="price-list-intro">
+            <h3>피팅·수리 작업 요금 안내</h3>
+            <p>스윙 분석 30,000원 · 피팅 및 시타 약 30분~1시간. 샤프트·클럽 구매 시 분석비가 차감됩니다.</p>
+            <p>부품·그립 포함 여부와 작업별 요금은 아래 안내표를 확인해 주세요.</p>
           </div>
+          <div className="repair-price-table-wrap">
+            <table className="repair-price-table">
+              <caption>피팅·수리 작업별 요금 및 포함·별도 안내</caption>
+              <thead><tr><th scope="col">구분</th><th scope="col">세부 작업 항목</th><th scope="col">요금(원)</th><th scope="col">비고 (포함·별도 안내)</th></tr></thead>
+              <tbody>
+                <tr><td data-label="구분">스윙분석</td><th scope="row">정밀 스윙·데이터 분석</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">QED·FlightScope 계측 / 샤프트·클럽 구매 시 분석비 차감</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">슬리브 교체 (부품 포함)</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">슬리브 부품 포함 (개당, 탈거·장착 공임 포함)</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">헤드(슬리브) 분리 후 재조립</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 분리·클리닝 및 재조립 공임 (부품·그립 별도)</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">샤프트 + 헤드 단순 접착</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 단순 접착 공임 (스윙웨이트·그립 별도)</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">드라이버 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">50,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 피팅 조립 공임 (샤프트 구매 시 별도 안내)</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">아이언 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">40,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 피팅 조립 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 (단순)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 단순 길이 절단 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 + 스윙웨이트 재세팅</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 커팅 및 웨이트 보정 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 길이 연장</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 연장 부품 포함, 개당 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 내부 이물질·소리 제거</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 / 그립 탈거·재장착 발생 시 별도</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">일반 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">7,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임 (그립 구매 시 별도 안내)</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">리그립 (미파손 탈착 + 재장착)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">기존 그립 재사용 탈·장착 공임 (개당, 상태에 따라 상이)</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">퍼터 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">15,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임</td></tr>
+                <tr><td data-label="구분">기타</td><th scope="row">스윙웨이트 조정 (무게추·납)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 조정 공임 (추가 무게추·부품 발생 시 별도)</td></tr>
+                <tr><td data-label="구분">기타</td><th scope="row">라이 &amp; 로프트 각도 조정 (벤딩)</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 벤딩 조정 공임 (아이언·웨지 기준, 헤드 상태에 따라 상이)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <aside className="repair-work-notices" aria-labelledby="repair-work-notices-title">
+            <h3 id="repair-work-notices-title">현장 안내 및 샤프트 커팅 고지 사항</h3>
+            <ul>
+              <li><strong>현장 안내:</strong> 클럽 파손 상태나 특수 모델 여부에 따라 작업 가능 여부 및 최종 견적이 달라질 수 있습니다. 방문 전 예약을 권장합니다.</li>
+              <li><strong>샤프트 커팅 원상복구 불가 고지:</strong> 고객 요청 스펙에 따라 절단(커팅)된 샤프트는 물리적 원상복구가 불가하며, 작업 동의 후 진행된 커팅 건은 단순 변심에 의한 교환·환불 및 원복 청구가 제한됩니다. (전자상거래법·민법상 주문 제작·가공 특례 기준)</li>
+              <li><strong>공인 규칙 및 제조사 보증(A/S):</strong> 임의 길이 변경(퍼터 제외 최대 48인치 초과 등) 시 USGA·R&amp;A 공인 클럽 규격에 저촉될 수 있으며, 브랜드 공식 제조사의 무상 보증(A/S) 대상에서 제외될 수 있습니다.</li>
+            </ul>
+          </aside>
+          <p className="price-list-note">클럽 상태, 특수 모델 및 부품 재고에 따라 작업 가능 여부와 최종 견적이 달라질 수 있습니다. 방문 전 작업 내용과 진행 중인 이벤트를 확인해 주세요.</p>
           <a href="tel:050713905980">시간과 비용 전화 문의 ↗</a>
           </details>
         </section>
