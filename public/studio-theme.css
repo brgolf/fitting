@@ -1,0 +1,61 @@
+/* Shared pearl-grey / navy visual system, aligned with the editorial hero. */
+:root { --paper:#f3f5f8; --ink:#25394e; --muted:#637286; --green:#2b4058; --lime:#718398; }
+body { background:#f3f5f8; color:#25394e; }
+body main :is(h2,h3,h4) { color:#25394e; letter-spacing:-.6px; }
+body main :is(.eyebrow,.service-concern) { color:#65788e; letter-spacing:.4px; }
+body main .section p:not(.eyebrow) { color:#607185; }
+body .about,body #studio,body #products,body #journal,body .studio-products,body .consultation-process { background:#f3f5f8; }
+body .about h2 span { color:#73859b; }
+body .service-strip { background:#f3f5f8; }
+body .service-strip>a,body .service-strip>a.first-visit-link { background:linear-gradient(140deg,#fff,#e9eef4); border-color:#cdd7e2; color:#2b4058; box-shadow:0 4px 14px #263d5507; }
+body .service-strip>a:nth-child(n) { border-right-color:#cdd7e2; }
+body .service-strip>a::before { background:#8c9fb4; }
+body .service-strip small { color:#728196; }
+body .service-strip>a>span:last-child { color:#536c88; border-color:#b4c1d2; }
+body .measurement-card,body .fitting-services :is(.card,.care-grid article),body #products .product-guide-grid article { background:#ffffffd9; border-color:#d2dce7; box-shadow:0 6px 20px #273e5505; border-radius:10px; }
+body .about .measurement-card { border-top-color:#8d9fb4; }
+body .about .measurement-benefit h3 { color:#3e566f; }
+body main .about.section .measurement-card p:not(.method-brand) { color:#607185; }
+body .consultation-process #process { background:#e8edf4; border-color:#ccd7e4; border-radius:10px; }
+body .consultation-process #process li { border-color:#c9d4e1; }
+body .consultation-process>.fitter-swing { border-color:#c4d0df; box-shadow:0 10px 28px #2a405b12; }
+body .fitting-services>#programs { background:#eaf0f6; border-color:#d0dbe7; border-top-color:#8096b0; }
+body .fitting-services>#care { background:#edf1f6; border-color:#d0dbe7; border-top-color:#9eafc3; }
+body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#e8edf3; }
+body .fitting-services .tag { background:#e8eef5; color:#4c6580; }
+body #care.fitting-care .care-grid article>div:last-child>a { color:#3f5975; }
+body .service-guidance-call { background:#2b4058; border-color:#2b4058; color:#fff; }
+body .service-guidance-call h3 { color:#fff; }
+body main .service-guidance-call p { color:#dae3ee; }
+body .service-guidance-call:hover { background:#1e3045; }
+body #faq { background:#e9eef5; border-color:#d0dae6; }
+body .faq-list details { border-color:#cad5e3; }
+body .faq-list details[open] { background:#ffffffd9; border-color:#b9c9dc; }
+body .faq-list details>summary { color:#2b4058; }
+body .faq-parking-highlight { background:#e4ebf4; border-left-color:#8199b4; }
+body #journal .blog-post { border-color:#d2dbe6; }
+body #journal .blog-post h3 { color:#2b4058; }
+body #journal .blog-post time,body .blog-count { color:#728196; }
+body #journal .blog-more { background:#2b4058; border-color:#2b4058; color:#fff; box-shadow:0 5px 14px #2b405821; }
+body #journal .blog-more:hover { background:#1e3045; }
+body #fitting-price { background:#e8edf4; }
+body .price-details>summary { color:#2b4058; }
+body #fitting-price .repair-price-table-wrap { border-color:#c7d4e3; background:#fff; }
+body .repair-price-table thead { background:#2b4058; }
+body .repair-price-table caption,body .repair-work-notices { background:#f0f3f8; color:#607185; }
+body .repair-price-table tbody tr:nth-child(even) { background:#edf2f7; }
+body .repair-price-table th,body .repair-price-table td { border-color:#d1dce8; }
+body .repair-price-table tbody td:first-child,body .repair-price-table .repair-price-amount { color:#2b4058; }
+body .repair-work-notices { border-color:#cad6e5; }
+body .visit-info,body .visit-map,body .map-shell { background:#edf2f7; border-color:#cfdae7; }
+body .visit-info dt,body .visit-info h2,body .visit-info a { color:#2b4058; }
+body .booking-contact { background:#e7edf5; }
+body .business-footer { background:#e9eef4; color:#54677f; border-top:1px solid #d0dbe7; }
+body .business-footer .logo,body .business-footer .logo span,body .business-footer strong { color:#2b4058; }
+body .business-footer .business-details p,body .business-footer small { color:#63758b; }
+body .button:not(.naver-reservation-button),body a.cinematic-phone { background:#2b4058; border-color:#2b4058; color:#fff; }
+body .button:not(.naver-reservation-button):hover,body a.cinematic-phone:hover { background:#1e3045; }
+body a.naver-reservation-button { background:#03c75a; border-color:#03c75a; color:#fff; }
+body a.naver-reservation-button:hover { background:#02ad4e; border-color:#02ad4e; }
+body a:focus-visible,body button:focus-visible { outline-color:#708da9; }
+@media(hover:hover){body .service-strip>a:hover,body .service-strip>a.first-visit-link:hover{background:#2b4058;border-color:#2b4058;color:white}body .service-strip>a:hover small,body .service-strip>a:hover>span:last-child{color:#dce5ef}body .fitting-services :is(.card,.care-grid article):hover{border-color:#8ca2bc;box-shadow:0 10px 25px #2b405815}}

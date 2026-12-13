@@ -47,6 +47,7 @@ export function PageStyles({
         precedence="site"
       />
       {winter && <link rel="stylesheet" href={sitePath("winter.css")} precedence="site" />}
+      <link rel="stylesheet" href={sitePath("studio-theme.css")} precedence="site" />
     </>
   );
 }

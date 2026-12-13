@@ -35,7 +35,7 @@ export function BlogPosts() {
         </a>
       ))}
     </div>
-    {posts.length > 4 && <><p className="blog-count" role="status">전체 {posts.length}개 글 중 {Math.min(visible, posts.length)}개</p><button type="button" className="blog-more" aria-controls="journal-posts" aria-expanded={visible >= posts.length} onClick={() => setVisible(count => count >= posts.length ? 4 : Math.min(posts.length, count + 12))}>{visible >= posts.length ? '접기 −' : `글 ${Math.min(12, posts.length - visible)}개 더 보기 +`}</button></>}
+    {posts.length > 4 && <><button type="button" className="blog-more" aria-controls="journal-posts" aria-expanded={visible >= posts.length} onClick={() => setVisible(count => count >= posts.length ? 4 : posts.length)}>{visible >= posts.length ? '접기 −' : `전체 ${posts.length}개 글 보기 +`}</button></>}
     </>
   );
 }

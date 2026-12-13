@@ -365,3 +365,86 @@ body .cinematic-actions>a { min-height:50px; padding:13px 24px; border-radius:7p
 
 /* No bottom clearance is needed after removing the fixed mobile contact bar. */
 @media(max-width:700px){body:has(.cinematic-hero){padding-bottom:0}}
+
+/* Static equipment photograph; retain half-image framing on mobile. */
+.static-golf-background { overflow:hidden; }
+.static-golf-background img { animation:none; transform:none; }
+@media(max-width:700px){.static-golf-background img{position:absolute;width:200%;height:auto;max-width:none;top:18%;right:0;object-fit:contain;object-position:center}}
+
+/* Light editorial golfer image with real, readable HTML copy. */
+body:has(.editorial-hero) header { background:#f2f4f7; color:#26394d; border-color:#d7dee6; }
+body:has(.editorial-hero) header .logo,body:has(.editorial-hero) header .logo span,body:has(.editorial-hero) header .logo small { color:#26394d; }
+body:has(.editorial-hero) header .main-navigation>.nav-blog-direct,body:has(.editorial-hero) header .nav-group>summary,body:has(.editorial-hero) header .menu-toggle { color:#26394d; border-color:#ccd5df; background:transparent; }
+body:has(.editorial-hero) header .nav-submenu,body:has(.editorial-hero) header .main-navigation.is-open { background:#f2f4f7; border-color:#d7dee6; }
+body:has(.editorial-hero) header .nav-submenu a { color:#26394d; }
+body .hero.editorial-hero { background:#dfe4eb; }
+.editorial-hero::before { background:linear-gradient(90deg,#e6eaf088,transparent 46%); }
+.editorial-hero .cinematic-content { max-width:39%; color:#22364b; }
+.editorial-hero .cinematic-eyebrow { color:#68788a; font-size:11px; }
+.editorial-hero .cinematic-studio { color:#34485e; font-size:18px; }
+body .editorial-hero h1 { color:#22364b; font-size:clamp(35px,4vw,60px); letter-spacing:-2px; }
+.editorial-hero .cinematic-brands { display:none; }
+.editorial-hero .cinematic-description { color:#536477; font-size:15px; margin:24px 0; }
+.editorial-hero .cinematic-phone { color:#26394d; background:#f8faffcc; border-color:#99a9ba; }
+.editorial-hero .cinematic-hours { color:#536477; border-color:#657e6540; }
+.editorial-hero .cinematic-parking,.editorial-hero .cinematic-domain { color:#536477; }
+.editorial-hero .cinematic-bottom { background:#f2f4f7dd; color:#536477; border-color:#657e6526; }
+@media(max-width:700px){
+ body .hero.editorial-hero { flex-direction:column; padding:0 6%; min-height:0; gap:0; }
+ .editorial-hero::before { display:none; }
+ .editorial-hero .static-golf-background { position:relative; inset:auto; width:calc(100% / .88); margin:0 calc(-100% * .06 / .88); z-index:0; }
+ .editorial-hero .static-golf-background img { position:static; display:block; width:100%; height:auto; max-width:100%; object-fit:contain; }
+ .editorial-hero .cinematic-content { width:100%; max-width:none; padding:25px 0 22px; }
+ .editorial-hero .cinematic-eyebrow { font-size:10px; margin-bottom:12px; }
+ .editorial-hero .cinematic-studio { font-size:16px; margin-bottom:14px; }
+ body .editorial-hero h1 { font-size:36px; letter-spacing:-1.2px; }
+ .editorial-hero .cinematic-description { font-size:13px; max-width:none; margin:16px 0 20px; }
+ .editorial-hero .cinematic-bottom { position:relative; width:calc(100% / .88); margin:0 calc(-100% * .06 / .88); }
+}
+
+
+/* Mobile hero fills the first screen with a full-bleed photograph. */
+@media(max-width:700px){
+ body .hero.editorial-hero { display:block; height:calc(100svh - 72px); min-height:600px; padding:0; isolation:isolate; }
+ .editorial-hero .static-golf-background { position:absolute; inset:0; width:100%; height:100%; margin:0; z-index:-2; }
+ .editorial-hero .static-golf-background img { position:static; width:100%; height:100%; max-width:none; object-fit:cover; object-position:78% center; }
+ .editorial-hero::before { display:block; background:linear-gradient(180deg,#e9edf1ee 0%,#e9edf1b8 25%,#e9edf100 51%,#e9edf1d9 77%,#e9edf1fa 100%); }
+ .editorial-hero .cinematic-content { display:flex; flex-direction:column; position:relative; width:100%; max-width:none; height:100%; box-sizing:border-box; padding:24px 6% 60px; }
+ .editorial-hero .cinematic-eyebrow { font-size:9px; margin:0 0 10px; }
+ .editorial-hero .cinematic-studio { font-size:15px; margin:0 0 14px; }
+ body .editorial-hero h1 { font-size:34px; line-height:1.2; }
+ .editorial-hero .cinematic-description { font-size:12px; line-height:1.6; margin:12px 0 0; }
+ .editorial-hero .cinematic-actions { margin-top:auto; padding-top:24px; }
+ .editorial-hero .cinematic-hours { margin-top:14px; padding-top:10px; }
+ .editorial-hero .cinematic-parking,.editorial-hero .cinematic-domain { font-size:11px; }
+ .editorial-hero .cinematic-bottom { position:absolute; bottom:0; left:0; width:100%; margin:0; box-sizing:border-box; }
+}
+@media(max-width:700px) and (max-height:730px){
+ body .hero.editorial-hero { min-height:540px; }
+ .editorial-hero .cinematic-content { padding-top:18px; }
+ body .editorial-hero h1 { font-size:30px; }
+ .editorial-hero .cinematic-description { font-size:11px; }
+}
+
+/* Pull back the existing mobile photograph without generating a new image. */
+@media(max-width:700px){
+ .editorial-hero .static-golf-background { background:#b7bdc8; }
+ .editorial-hero .static-golf-background img { position:absolute; left:0; top:10%; width:100%; height:80%; object-fit:cover; object-position:78% center; mask-image:linear-gradient(to bottom,transparent 0%,#000 8%,#000 90%,transparent 100%); }
+}
+
+/* A little more breathing room, with brand marks independent of image cropping. */
+@media(max-width:700px){
+ .editorial-hero .static-golf-background img { top:14%; height:72%; }
+ .editorial-hero .cinematic-brands { display:flex; gap:10px; margin:14px 0 0; }
+ .editorial-hero .cinematic-brands>span { background:#ffffff45; border:1px solid #65758b30; }
+ .editorial-hero .cinematic-brand-fs { width:118px; height:32px; }
+ .editorial-hero .cinematic-brand-fs img { width:104px; height:21px; object-fit:cover; object-position:center 10%; }
+ .editorial-hero .cinematic-brand-qed { width:78px; height:32px; }
+ .editorial-hero .cinematic-brand-qed img { width:68px; height:68px; }
+ .editorial-hero .cinematic-description { margin-top:12px; }
+}
+
+/* Reduce the whole photograph so more of the embedded swing-data panel appears. */
+@media(max-width:700px){
+ .editorial-hero .static-golf-background img { top:19%; height:64%; object-position:68% center; }
+}
