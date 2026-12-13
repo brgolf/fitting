@@ -80,7 +80,7 @@ export default function Page() {
                 <em>골프피팅</em>
               </h1>
             </div>
-            <p className="lead">FlightScope · QED로 찾는 나에게 맞는 클럽</p>
+            <p className="lead">레이더와 초고속 카메라로 찾는 나에게 맞는 클럽</p>
 
             <p className="hero-location">사직야구장 맞은편 · 지하 2·3층 무료주차</p>
             <p className="hero-hours">
