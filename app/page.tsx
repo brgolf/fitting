@@ -819,6 +819,8 @@ export default function Page() {
           <div className="price-list-intro">
             <h3>피팅·수리 작업 요금 안내</h3>
             <p>스윙 분석 30,000원 · 피팅 및 시타 약 30분~1시간. 샤프트·클럽 구매 시 분석비가 차감됩니다.</p>
+            <p><strong>그립 교체는 10개 기준 30분 내외</strong>, <strong>샤프트 교체·수리는 30분 내외</strong> 소요됩니다.</p>
+            <p>클럽 상태, 부품 재고 및 당일 작업 일정에 따라 대기 시간과 실제 소요 시간은 달라질 수 있습니다.</p>
             <p>부품·그립 포함 여부와 작업별 요금은 아래 안내표를 확인해 주세요.</p>
           </div>
           <div className="repair-price-table-wrap">

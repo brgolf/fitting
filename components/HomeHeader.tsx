@@ -67,6 +67,11 @@ export function HomeHeader() {
         ref={navigation}
         onClick={(event) => {
           if (event.target instanceof Element && event.target.closest("a")) {
+            const link = event.target.closest("a");
+            if (link?.getAttribute("href") === "#fitting-price") {
+              const panel = document.querySelector<HTMLDetailsElement>("#fitting-price > details");
+              if (panel) panel.open = true;
+            }
             closeGroups();
             setOpen(false);
           }
@@ -82,7 +87,6 @@ export function HomeHeader() {
             <a href="#about">피팅 철학</a>
             <a href="#fitter">피팅 상담 소개</a>
             <a href="#studio">시설 및 장비</a>
-            <a href="#visit">오시는 길</a>
           </div>
         </details>
         <details className="nav-group" name="main-navigation-group">
@@ -97,26 +101,20 @@ export function HomeHeader() {
         <details className="nav-group" name="main-navigation-group">
           <summary>제품 안내</summary>
           <div className="nav-submenu">
-            <a href="#products">취급 제품 안내</a>
             <a href="#product-clubs">클럽</a>
             <a href="#product-shafts">샤프트</a>
             <a href="#product-grips">그립</a>
           </div>
         </details>
+        <a className="nav-blog-direct" href="#fitting-price">시간·비용 안내</a>
         <a className="nav-blog-direct" href="#journal">
-          피팅 사례
+          피팅사례 · 블로그
         </a>
         <details className="nav-group" name="main-navigation-group">
           <summary>예약·상담</summary>
           <div className="nav-submenu">
             <a href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
             <a href="tel:050713905980">전화 상담</a>
-          </div>
-        </details>
-        <details className="nav-group" name="main-navigation-group">
-          <summary>소식</summary>
-          <div className="nav-submenu">
-            <a href="#journal">센터 이야기</a>
           </div>
         </details>
       </nav>
