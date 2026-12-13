@@ -60,3 +60,8 @@ test('new posts accept Naver relative dates and prefer exact RSS Korean dates',(
  }
  pages[0].postList[0].addDate='unexpected response';assert.throws(()=>normalizeCatalog(pages),/Invalid/);
 });
+
+test('blog titles decode numeric and named HTML entities as plain text',()=>{
+ const [p]=normalizeCatalog([{resultCode:'S',totalCount:1,postList:[post('123','&#39;50S&#39; &amp; &#x27;고탄도&#x27; &quot;피팅&quot;')]}]);
+ assert.equal(p.title, "'50S' & '고탄도' \"피팅\"");
+});

@@ -5,6 +5,12 @@ import { fileURLToPath } from 'node:url';
 const BLOG = 'https://blog.naver.com/yhjo0720';
 const MAX_BYTES = 6 * 1024 * 1024;
 const decodeXml = value => value.replace(/&(?:amp|lt|gt|quot|apos);/g, x => ({'&amp;':'&','&lt;':'<','&gt;':'>','&quot;':'"','&apos;':"'"}[x]));
+export function decodeTitle(value) {
+  return decodeXml(value).replace(/&#(x[0-9a-f]+|[0-9]+);/gi, (entity, digits) => {
+    const code = digits[0].toLowerCase() === 'x' ? parseInt(digits.slice(1), 16) : Number(digits);
+    return code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : entity;
+  });
+}
 export function parseRss(xml) {
   if (!xml.includes('<rss')) throw new Error('Invalid RSS response');
   const result = new Map();
@@ -47,7 +53,7 @@ export function normalizeCatalog(pages, dates = new Map()) {
     for (const item of page.postList) {
       const id = String(item.logNo);
       if (!/^\d+$/.test(id) || seen.has(id)) throw new Error('Invalid or duplicate post ID');
-      const title = decodeURIComponent(item.title.replace(/\+/g, ' '));
+      const title = decodeTitle(decodeURIComponent(item.title.replace(/\+/g, ' ')));
       const rawDate = String(item.addDate || '').trim();
       const parts = rawDate.replace(/\s/g, '').replace(/\.$/, '').split('.');
       const absolute = parts.length === 3 && parts.every(p => /^\d+$/.test(p));
