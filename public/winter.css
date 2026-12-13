@@ -448,3 +448,56 @@ body .editorial-hero h1 { color:#22364b; font-size:clamp(35px,4vw,60px); letter-
 @media(max-width:700px){
  .editorial-hero .static-golf-background img { top:19%; height:64%; object-position:68% center; }
 }
+
+/* Separate the introductory text from the photograph without a text backdrop. */
+body .editorial-hero .cinematic-description { background:transparent; border:0; box-shadow:none; padding:0; color:#26394d; font-weight:500; line-height:1.75; }
+@media(max-width:700px){
+ .editorial-hero .static-golf-background img { top:34%; height:48%; object-position:68% center; }
+ body .editorial-hero .cinematic-description { font-size:13px; margin:12px 0 0; }
+}
+
+/* Stronger photographic sports direction, with copy separated from the athlete. */
+body .hero.editorial-hero.dynamic-hero { background:#081525; }
+.dynamic-hero .static-golf-background { background:#081525; }
+.dynamic-hero::before { background:linear-gradient(90deg,#081525dd,transparent 50%); }
+body .dynamic-hero h1,.dynamic-hero .cinematic-studio { color:#f6f8fc; }
+.dynamic-hero .cinematic-eyebrow,body .dynamic-hero .cinematic-description,.dynamic-hero .cinematic-hours,.dynamic-hero .cinematic-parking,.dynamic-hero .cinematic-domain { color:#c6d2e2; }
+.dynamic-hero .cinematic-hours { border-color:#b1c4da35; }
+.dynamic-hero .cinematic-bottom { background:#081525dc; border-color:#b1c4da25; color:#b5c7dc; }
+@media(max-width:700px){
+ .dynamic-hero .static-golf-background { background:#081525; }
+ .dynamic-hero::before { background:linear-gradient(180deg,#081525 0%,#081525ef 30%,transparent 48%,#08152599 72%,#081525 86%); }
+ .dynamic-hero .static-golf-background img { top:32%; height:50%; object-position:66% center; }
+}
+
+/* User-selected black / burgundy golfer photograph. */
+body .hero.editorial-hero.female-swing-hero,.female-swing-hero .static-golf-background { background:#c3b9b8; }
+.female-swing-hero::before { background:linear-gradient(90deg,#e7e0dd99,transparent 48%); }
+body .female-swing-hero h1 { color:#283646; }
+.female-swing-hero .cinematic-studio,body .female-swing-hero .cinematic-description { color:#354253; }
+.female-swing-hero .cinematic-bottom { background:#e6e1dfdd; color:#526171; }
+@media(max-width:700px){
+ .female-swing-hero .static-golf-background img { top:30%; height:52%; object-position:73% center; }
+ .female-swing-hero::before { background:linear-gradient(180deg,#e0dada 0%,#e0dadae8 28%,#e0dada00 47%,#e0dada80 72%,#e0dada 88%); }
+}
+
+.mobile-swing-readout { display:none; }
+@media(max-width:700px){
+ .female-swing-hero .static-golf-background img { top:0; left:0; height:100%; width:100%; object-fit:cover; object-position:77% center; mask-image:none; }
+ .female-swing-hero::before { background:linear-gradient(180deg,#e0dadad9 0%,#e0dadaa0 25%,#e0dada00 44%,#e0dada33 65%,#e0dadaee 85%,#e0dada 100%); }
+ .mobile-swing-readout { display:block; position:absolute; z-index:1; left:6%; top:49%; width:42%; max-width:190px; color:#334251; pointer-events:none; text-shadow:0 1px 3px #ffffffa0; }
+ .mobile-swing-readout .readout-heading { display:block; font-size:11px; font-weight:600; letter-spacing:1px; padding-bottom:8px; border-bottom:1px solid #4b5c6b50; }
+ .mobile-swing-readout dl { margin:0; }
+ .mobile-swing-readout dl>div { display:flex; align-items:baseline; justify-content:space-between; gap:6px; padding:8px 0; border-bottom:1px solid #4b5c6b25; }
+ .mobile-swing-readout dt { font-size:11px; }
+ .mobile-swing-readout dd { margin:0; font-size:20px; font-weight:600; font-variant-numeric:tabular-nums; }
+ .mobile-swing-readout dd small { font-size:10px; font-weight:400; }
+ .mobile-swing-readout .readout-disclaimer { display:block; margin-top:6px; font-size:9px; }
+}
+@media(max-width:700px) and (max-height:730px){.mobile-swing-readout{top:47%}.mobile-swing-readout dl>div{padding:4px 0}.mobile-swing-readout dd{font-size:17px}}
+
+/* Open the mobile framing to show the club, with a softer data overlay. */
+@media(max-width:700px){
+ .female-swing-hero .static-golf-background img { top:19%; height:57%; width:100%; object-fit:cover; object-position:70% center; mask-image:linear-gradient(to bottom,transparent 0%,#000 7%,#000 91%,transparent 100%); }
+ .mobile-swing-readout { opacity:.4; text-shadow:none; }
+}

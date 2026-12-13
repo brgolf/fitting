@@ -68,8 +68,8 @@ export default function Page() {
       <PageStyles navigation planning winter />
       <HomeHeader />
       <main>
-        <section className="hero cinematic-hero editorial-hero" id="home">
-          <div className="cinematic-background static-golf-background" aria-hidden="true"><img src={sitePath("assets/male-golfer-swing-data-hero.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
+        <section className="hero cinematic-hero editorial-hero female-swing-hero" id="home">
+          <div className="cinematic-background static-golf-background" aria-hidden="true"><img src={sitePath("assets/female-golfer-precision-hero.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
           <div className="cinematic-content">
             <p className="cinematic-eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
             <p className="cinematic-studio">부산 동래 바른골프피팅센터</p>
