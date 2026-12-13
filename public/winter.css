@@ -116,3 +116,20 @@ body .hero { min-height:calc(100svh - 152px); }
  body .mobile-contact>.mobile-phone { background:#e8f0f4; color:#214b49; }
 }
 @media(prefers-reduced-motion:reduce){.hero-storefront img{animation:none;transform:none}}
+
+/* Give the real storefront more visual weight than the introductory copy. */
+@media(min-width:701px){
+ body .hero { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); column-gap:clamp(24px,4vw,60px); }
+ body .hero-storefront { height:clamp(240px,40svh,420px); }
+ body .hero-copy h1 { font-size:clamp(32px,3.5vw,42px); line-height:1.16; letter-spacing:-1.4px; }
+ body .hero-copy .lead { font-size:15px; }
+}
+@media(max-width:700px){
+ body .hero { grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:12px; }
+ body .hero-storefront { height:clamp(190px,25svh,220px); }
+ body .hero-copy h1 { font-size:clamp(19px,5.2vw,23px); line-height:1.24; letter-spacing:-.7px; }
+ body .hero .hero-intro>.eyebrow { font-size:11px; line-height:1.45; margin-bottom:6px; }
+ body .hero .hero-intro>.studio-name { font-size:11px; }
+ body .hero .hero-intro>.hero-domain { font-size:10px; overflow-wrap:anywhere; }
+ body .hero-copy .lead { font-size:14px; }
+}
