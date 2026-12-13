@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { StorefrontPhoto } from "@/components/StorefrontPhoto";
 import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 import { HomeHeader } from "@/components/HomeHeader";
@@ -69,31 +68,26 @@ export default function Page() {
       <PageStyles navigation planning winter />
       <HomeHeader />
       <main>
-        <section className="hero" id="home">
-          <StorefrontPhoto />
-          <div className="hero-copy">
-            <div className="hero-intro">
-              <p className="studio-name">부산 동래 바른골프피팅센터</p>
-              <h1>
-                데이터로 증명하는
-                <br />
-                <em>골프피팅</em>
-              </h1>
+        <section className="hero cinematic-hero" id="home">
+          <div className="cinematic-background" aria-hidden="true"><img src={sitePath("assets/cinematic-golf-hero-v3.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
+          <div className="cinematic-content">
+            <p className="cinematic-eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
+            <p className="cinematic-studio">부산 동래 바른골프피팅센터</p>
+            <h1>데이터로 증명하는<br />골프피팅</h1>
+            <div className="cinematic-brands" aria-label="FlightScope와 QED 정밀 측정 장비">
+              <span className="cinematic-brand-fs"><img src={sitePath("assets/flightscope-official-brand.png")} alt="FlightScope" width={600} height={200} /></span>
+              <span className="cinematic-brand-qed"><img src={sitePath("assets/qed-brand-supplied.png")} alt="QED" width={447} height={447} /></span>
             </div>
-            <p className="lead">레이더와 초고속 카메라로 찾는 나에게 맞는 클럽</p>
-
-            <p className="hero-location">사직야구장 맞은편 · 지하 2·3층 무료주차</p>
-            <p className="hero-hours">
-              <span className="hours-range">평일 11:00–20:00</span>{" / "}
-              <span className="hours-range">토·일 11:00–18:00</span>
-            </p>
-            <p className="hero-domain">www.busanfitting.com</p>
-          <a className="hero-map" href="https://map.naver.com/p/entry/place/1759569518" target="_blank" rel="noopener noreferrer" aria-label="매장 약도 보기 · 네이버 지도 열기">
-            <img src={sitePath("assets/store-location-map.png")} width={764} height={557} alt="사직야구장 맞은편 삼정자이언츠파크 매장 위치 약도" decoding="async" />
-            <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
-          </a>
+            <p className="cinematic-description">스윙 분석부터 샤프트·헤드 최적 조합까지.<br />레이더와 초고속 카메라로 나에게 맞는 클럽을 찾습니다.</p>
+            <div className="cinematic-actions">
+              <a className="naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
+              <a className="cinematic-phone" href="tel:050713905980">전화 상담 <span aria-hidden="true">↗</span></a>
+            </div>
+            <p className="cinematic-hours">평일 11:00–20:00 / 토·일 11:00–18:00</p>
+            <p className="cinematic-parking">사직야구장 맞은편 · 지하 2·3층 무료주차 (삼정자이언츠파크)</p>
+            <p className="cinematic-domain">www.busanfitting.com</p>
           </div>
-
+          <div className="cinematic-bottom"><span>100% 예약제</span><span>FlightScope &amp; QED 정밀 데이터 분석</span><span>삼정자이언츠파크 2층 210호</span></div>
         </section>
         <nav className="service-strip" aria-label="피팅 및 방문 안내">
           <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>시작 전 궁금한 점</small></span><span aria-hidden="true">↗</span></a>
