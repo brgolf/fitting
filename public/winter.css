@@ -280,3 +280,26 @@ body #fitting-price .repair-work-notices h3 { font-size:18px; margin:0 0 12px; }
  .repair-work-notices { padding:15px; }
  .repair-work-notices li { font-size:12px; }
 }
+
+body .consultation-process .process-content>div { display:block; }
+body .consultation-process .process-content ol { margin-top:20px; }
+body .service-guidance-call { background:#214b49; color:#fff; border-color:#214b49; text-decoration:none; transition:background .2s ease; }
+body .service-guidance-call h3 { color:#fff; }
+body .service-guidance-call p { color:#dae5e2; }
+.guidance-call-label { font-size:15px; font-weight:600; white-space:nowrap; }
+body .service-guidance-call:hover { background:#173c3a; }
+body .service-guidance-call:focus-visible { outline:3px solid #b3a181; outline-offset:4px; }
+@media(max-width:700px){.guidance-call-label{font-size:14px}}
+
+body .booking-contact { background:#edf3f6; text-align:center; }
+body .booking-contact h2 { margin:0 0 12px; }
+body .booking-contact p { font-size:15px; line-height:1.7; }
+.booking-contact-actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:20px; }
+@media(max-width:700px){.booking-contact-actions{flex-direction:column}.booking-contact-actions .button{justify-content:center}}
+
+/* Consistent Naver reservation actions, excluding full service cards. */
+body a.naver-reservation-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; background:#03c75a; color:#fff; border:1px solid #03c75a; text-decoration:none; font-weight:650; border-radius:8px; padding:12px 20px; line-height:1.4; }
+body a.naver-reservation-button:hover { background:#02ad4e; border-color:#02ad4e; color:#fff; }
+body a.naver-reservation-button:focus-visible { outline:3px solid #176e40; outline-offset:3px; }
+body .faq-list a.naver-reservation-button { padding:6px 12px; margin:3px 4px 3px 0; font-size:14px; }
+@media(max-width:700px){body .mobile-contact>a.naver-reservation-button{display:flex;border:0;border-radius:0;padding:8px 2px;min-height:60px;height:60px;font-size:14px}}

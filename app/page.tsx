@@ -101,6 +101,95 @@ export default function Page() {
           <a href="#care"><span>그립 교체·클럽 케어<small>교체와 수리 안내</small></span><span aria-hidden="true">↗</span></a>
           <a href="#visit"><span>방문 안내<small>위치·무료주차 확인</small></span><span aria-hidden="true">↗</span></a>
         </nav>
+        <section className="about section" id="about">
+          <div className="philosophy-visual">
+            <p className="eyebrow">
+              <svg
+                className="ui-icon "
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M20 3C9 2 3 7 4 14c1 6 7 8 12 3 4-4 4-9 4-14ZM5 20 16 8"></path>
+              </svg>
+              피팅 철학
+            </p>
+            <figure className="philosophy-model-kit">
+              <div className="philosophy-artwork">
+                <img
+                  src={sitePath("assets/philosophy-thinking.png")}
+                  alt="턱에 손을 대고 생각하는 골퍼와 골프 장비 모델 키트"
+                  fetchPriority="high"
+                  decoding="async"
+                />
+                <span
+                  className="philosophy-head-cover"
+                  aria-hidden="true"
+                ></span>
+                <img
+                  className="philosophy-head-motion"
+                  aria-hidden="true"
+                  src={sitePath("assets/philosophy-thinking.png")}
+                  alt=""
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+          </div>
+          <div>
+            <h2>
+              클럽을 바꾸기 전에,
+              <br />
+              <span>당신을 먼저 이해합니다.</span>
+            </h2>
+            <div className="measurement-benefit">
+              <h3>서로 다른 방식으로, 한 단계 더 세밀하게.</h3>
+              <p>FlightScope와 QED. 서로 다른 두 시선으로 스윙을 분석합니다.</p>
+            </div>
+            <div className="measurement-methods" aria-label="장비 측정 방식">
+              <article className="measurement-card">
+                <div
+                  className={
+                    "method-logo equipment-brand equipment-brand-flightscope"
+                  }
+                >
+                  <span className="flightscope-logo-window">
+                    <img
+                      src={sitePath("assets/flightscope-official-brand.png")}
+                      alt="FlightScope"
+                      width={600}
+                      height={200}
+                    />
+                  </span>
+                </div>
+                <h3>도플러 레이더 기반</h3>
+                <p>
+                  도플러 레이더로 공을 추적해 속도와 탄도를 분석합니다.
+                </p>
+              </article>
+              <article className="measurement-card">
+                <div className="method-logo equipment-brand equipment-brand-qed">
+                  <img
+                    src={sitePath("assets/qed-brand-supplied.png")}
+                    alt="QED"
+                    width={447}
+                    height={447}
+                  />
+                </div>
+                <h3>초고속 카메라 기반</h3>
+                <p>
+                  두 대의 고속 카메라로 타격 순간의 공과 클럽을 분석합니다.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
         <div className="consultation-process">
         <div className="section menu-note" id="fitter">
           <div className="fitter-copy">
@@ -114,7 +203,7 @@ export default function Page() {
 
         </div>
         <section className="process section" id="process">
-          <details className="process-details"><summary>피팅 과정 <span>자세히 보기 +</span></summary>
+          <div className="process-content">
           <div>
             <p className="eyebrow">
               <svg
@@ -240,7 +329,7 @@ export default function Page() {
               </div>
             </li>
           </ol>
-          </details>
+          </div>
         </section>
           <figure className="fitter-swing">
             <img
@@ -252,95 +341,6 @@ export default function Page() {
             />
           </figure>
         </div>
-        <section className="about section" id="about">
-          <div className="philosophy-visual">
-            <p className="eyebrow">
-              <svg
-                className="ui-icon "
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M20 3C9 2 3 7 4 14c1 6 7 8 12 3 4-4 4-9 4-14ZM5 20 16 8"></path>
-              </svg>
-              피팅 철학
-            </p>
-            <figure className="philosophy-model-kit">
-              <div className="philosophy-artwork">
-                <img
-                  src={sitePath("assets/philosophy-thinking.png")}
-                  alt="턱에 손을 대고 생각하는 골퍼와 골프 장비 모델 키트"
-                  fetchPriority="high"
-                  decoding="async"
-                />
-                <span
-                  className="philosophy-head-cover"
-                  aria-hidden="true"
-                ></span>
-                <img
-                  className="philosophy-head-motion"
-                  aria-hidden="true"
-                  src={sitePath("assets/philosophy-thinking.png")}
-                  alt=""
-                  fetchPriority="high"
-                  decoding="async"
-                />
-              </div>
-            </figure>
-          </div>
-          <div>
-            <h2>
-              클럽을 바꾸기 전에,
-              <br />
-              <span>당신을 먼저 이해합니다.</span>
-            </h2>
-            <div className="measurement-benefit">
-              <h3>서로 다른 방식으로, 한 단계 더 세밀하게.</h3>
-              <p>FlightScope와 QED. 서로 다른 두 시선으로 스윙을 분석합니다.</p>
-            </div>
-            <div className="measurement-methods" aria-label="장비 측정 방식">
-              <article className="measurement-card">
-                <div
-                  className={
-                    "method-logo equipment-brand equipment-brand-flightscope"
-                  }
-                >
-                  <span className="flightscope-logo-window">
-                    <img
-                      src={sitePath("assets/flightscope-official-brand.png")}
-                      alt="FlightScope"
-                      width={600}
-                      height={200}
-                    />
-                  </span>
-                </div>
-                <h3>도플러 레이더 기반</h3>
-                <p>
-                  도플러 레이더로 공을 추적해 속도와 탄도를 분석합니다.
-                </p>
-              </article>
-              <article className="measurement-card">
-                <div className="method-logo equipment-brand equipment-brand-qed">
-                  <img
-                    src={sitePath("assets/qed-brand-supplied.png")}
-                    alt="QED"
-                    width={447}
-                    height={447}
-                  />
-                </div>
-                <h3>초고속 카메라 기반</h3>
-                <p>
-                  두 대의 고속 카메라로 타격 순간의 공과 클럽을 분석합니다.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
         <div className="fitting-services">
           <section className="section" id="programs" aria-labelledby="programs-title">
             <div className="section-top">
@@ -520,344 +520,12 @@ export default function Page() {
               후 안내합니다.
             </p>
           </section>
-          <aside className="service-guidance" aria-labelledby="service-guidance-title">
-            <div><h3 id="service-guidance-title">무엇부터 할지 고민이라면.</h3><p>클럽과 고민만 알려 주세요. 함께 방향을 찾겠습니다.</p></div>
-          </aside>
+          <a className="service-guidance service-guidance-call" href="tel:050713905980" aria-label="무엇부터 할지 고민이라면 전화 상담 0507-1390-5980">
+            <div><h3>무엇부터 할지 고민이라면.</h3><p>클럽과 고민만 알려 주세요. 함께 방향을 찾겠습니다.</p></div>
+            <span className="guidance-call-label">전화 상담 · 0507-1390-5980 ↗</span>
+          </a>
         </div>
 
-        <section className="section fitting-faq" id="faq">
-          <div>
-
-            <h2>피팅이 처음이라면.</h2>
-            <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
-          </div>
-          <div className="faq-list">
-            <details>
-              <summary>초보자도 피팅이 필요한가요?</summary>
-              <p>
-                네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
-                키와 체격, 근력 등 신체 조건에 맞는 길이·무게·강도의 클럽으로
-                시작하면 편안하게 기본 동작을 익히는 데 도움이 됩니다.
-              </p>
-              <p>
-                몸에 맞지 않는 클럽을 사용하면 클럽의 문제를 자신의 스윙 탓으로
-                생각하기 쉽습니다. 클럽에 억지로 몸을 맞추다 보면 불필요한 보상
-                동작이 습관이 되거나, 연습한 만큼 실력이 늘지 않아 배우는 데
-                더 많은 시간이 걸릴 수 있습니다.
-              </p>
-              <p>
-                그래서 입문 단계에서도 클럽이 내 몸에 맞는지 먼저 확인하는 것이
-                중요합니다. 피팅은 숙련된 골퍼만을 위한 과정이 아닙니다.
-                처음부터 나에게 맞는 클럽으로 올바른 스윙을 배울 수 있도록,
-                사용 중이거나 구매를 고민하는 클럽을 함께 점검해 보세요.
-              </p>
-            </details>
-            <details>
-              <summary>방문할 때 무엇을 가져가면 좋나요?</summary>
-              <p className="visit-preparation-title"><strong>상담받을 클럽을 꼭 가져와 주세요.</strong></p>
-              <dl className="visit-preparation">
-                <div><dt>클럽</dt><dd>드라이버 피팅은 <strong>사용 중인 드라이버</strong>, 아이언 피팅은 <strong>사용 중인 아이언</strong>을 준비해 주세요. 전체 클럽 구성을 점검받으실 경우 <strong>골프백 전체</strong>를 가져오시면 됩니다.</dd></div>
-                <div><dt>장갑</dt><dd>평소 사용하는 골프 장갑을 준비해 주세요.</dd></div>
-                <div><dt>골프화</dt><dd>평소 착용하는 골프화를 준비해 주세요.</dd></div>
-              </dl>
-              <p>아직 클럽이 없는 입문자는 예약 시 말씀해 주세요.</p>
-            </details>
-            <details>
-              <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>
-              <p>
-                피팅 및 시타는 보통 <strong>30분~1시간 정도</strong> 소요되며,
-                스윙 분석비는 30,000원이며 샤프트·클럽 구매 시 차감됩니다. 희망 프로그램, 점검 범위 및 작업 내용에
-                따라 비용과 소요 시간은 달라질 수 있습니다.
-                방문 전 전화로 상담하시고, 진행 중인 이벤트와 혜택도 함께 확인해 주세요.
-              </p>
-            </details>
-            <details>
-              <summary>그립 교체와 수리는 바로 가능한가요?</summary>
-              <p>
-                <strong>당일 출고를 기본으로 합니다.</strong> 재고가 있는 제품의 교체 작업은
-                보통 10~30분 정도 소요됩니다.
-              </p>
-              <p>
-                <strong>그립 교체는 10개 기준 약 30분</strong>, <strong>샤프트 수리는 약 30분</strong>이
-                소요됩니다. 부품 재고, 클럽 상태 및 당일 작업 일정에 따라 대기 시간과
-                출고 일정은 달라질 수 있습니다.
-              </p>
-              <p>
-                방문 전 필요한 작업과 클럽 모델을 알려주시면 재고와 당일 작업 가능 여부를
-                확인해 드립니다.
-              </p>
-            </details>
-            <details>
-              <summary>주차와 방문 예약은 어떻게 하나요?</summary>
-              <div className="faq-parking-highlight">
-                <strong>지하 2층·3층 무료주차</strong>
-                <p>삼정자이언츠파크 건물 지하 주차장을 이용해 주세요.</p>
-              </div>
-              <dl className="visit-preparation">
-                <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
-                <div><dt>예약</dt><dd><a href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
-              </dl>
-            </details>
-          </div>
-        </section>
-        <section className="section" id="journal" aria-labelledby="journal-title">
-          <div className="blog-list-heading" id="cases">
-            <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
-            <a href="https://blog.naver.com/yhjo0720" target="_blank" rel="noopener noreferrer">블로그 전체 글 보기 ↗</a>
-          </div>
-          <BlogPosts />
-        </section>
-        <div className="section store-location" id="visit">
-          <section className="visit-info" aria-labelledby="visit-title">
-            <p className="eyebrow">
-              <svg
-                className="ui-icon "
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              오시는 길
-            </p>
-            <h2 id="visit-title">부산 동래 바른골프피팅센터 오시는 길</h2>
-            <div className="visit-grid">
-              <div className="visit-details">
-                <dl>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                      <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                    주소
-                  </dt>
-                  <dd>
-                    부산 동래구 사직북로 4, 자이언츠파크 2층 210호 (사직야구장
-                    맞은편)
-                  </dd>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path
-                        d={
-                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
-                        }
-                      ></path>
-                    </svg>
-                    문의 전화
-                  </dt>
-                  <dd>
-                    <a className="visit-phone" href="tel:050713905980">
-                      0507-1390-5980 ↗
-                    </a>
-                  </dd>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <rect x="3" y="3" width={18} height={18} rx="4"></rect>
-                      <path d="M9 18V6h4a4 4 0 0 1 0 8H9"></path>
-                    </svg>
-                    주차 안내
-                  </dt>
-                  <dd>지하 2층 · 지하 3층 무료 주차</dd>
-                  <dt>영업시간</dt>
-                  <dd>
-                    평일 11:00 ~ 20:00
-                    <br />
-                    토·일요일 11:00 ~ 18:00
-                    <br />
-                    100% 예약제 · 상시 상담
-                  </dd>
-                </dl>
-                <p>
-                  건물 2층 210호로 방문해 주세요.
-                  <br />
-                  피팅 상담과 방문 문의는 전화로 연락해 주세요.
-                </p>
-                <div className="visit-actions">
-
-                  <a
-                    className="direction-button kakao-direction"
-                    href={
-                      "https://map.kakao.com/link/to/%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90,35.1962645950225,129.06135929353"
-                    }
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <circle cx="5" cy="5" r="2"></circle>
-                      <circle cx="19" cy="19" r="2"></circle>
-                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
-                    </svg>
-                    카카오맵 길찾기 ↗
-                  </a>
-                  <a
-                    className="direction-button naver-direction"
-                    href={
-                      "https://m.map.naver.com/route.nhn?menu=route&ename=%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90&ex=129.06135929353&ey=35.1962645950225&pathType=0"
-                    }
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <circle cx="5" cy="5" r="2"></circle>
-                      <circle cx="19" cy="19" r="2"></circle>
-                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
-                    </svg>
-                    네이버지도 길찾기 ↗
-                  </a>
-                </div>
-              </div>
-              <div className="visit-map">
-                <div className="map-store-label">
-                  <span className="map-pin">
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                      <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>부산 동래 바른골프피팅센터</strong>
-                    <small>삼정자이언츠파크 2층 210호</small>
-                  </div>
-                </div>
-                <a
-                  className="static-store-map"
-                  href="https://map.naver.com/p/entry/place/1759569518"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="부산 동래 바른골프피팅센터 네이버 지도 열기"
-                >
-                  <img
-                    src={sitePath("assets/store-location-map.png")}
-                    width={764}
-                    height={557}
-                    loading="lazy"
-                    decoding="async"
-                    alt={
-                      "사직야구장 맞은편 자이언츠파크의 부산 동래 바른골프피팅센터 위치 약도"
-                    }
-                  />
-                  <span>이미지를 누르면 네이버 지도가 열립니다 ↗</span>
-                </a>
-                <p>
-                  삼정자이언츠파크 · 2층 210호
-                  <br />
-                  약도 이미지를 눌러 네이버 지도에서 위치와 길찾기를 확인하세요.
-                </p>
-              </div>
-            </div>
-          </section>
-        </div>
-        <section className="section menu-note" id="fitting-price">
-          <details className="price-details"><summary>시간·비용 안내 <span>자세히 보기 +</span></summary>
-
-          <div className="price-list-intro">
-            <h3>피팅·수리 작업 요금 안내</h3>
-            <p>스윙 분석 30,000원 · 피팅 및 시타 약 30분~1시간. 샤프트·클럽 구매 시 분석비가 차감됩니다.</p>
-            <p><strong>그립 교체는 10개 기준 30분 내외</strong>, <strong>샤프트 교체·수리는 30분 내외</strong> 소요됩니다.</p>
-            <p>클럽 상태, 부품 재고 및 당일 작업 일정에 따라 대기 시간과 실제 소요 시간은 달라질 수 있습니다.</p>
-            <p>부품·그립 포함 여부와 작업별 요금은 아래 안내표를 확인해 주세요.</p>
-          </div>
-          <div className="repair-price-table-wrap">
-            <table className="repair-price-table">
-              <caption>피팅·수리 작업별 요금 및 포함·별도 안내</caption>
-              <thead><tr><th scope="col">구분</th><th scope="col">세부 작업 항목</th><th scope="col">요금(원)</th><th scope="col">비고 (포함·별도 안내)</th></tr></thead>
-              <tbody>
-                <tr><td data-label="구분">스윙분석</td><th scope="row">정밀 스윙·데이터 분석</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">QED·FlightScope 계측 / 샤프트·클럽 구매 시 분석비 차감</td></tr>
-                <tr><td data-label="구분">헤드</td><th scope="row">슬리브 교체 (부품 포함)</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">슬리브 부품 포함 (개당, 탈거·장착 공임 포함)</td></tr>
-                <tr><td data-label="구분">헤드</td><th scope="row">헤드(슬리브) 분리 후 재조립</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 분리·클리닝 및 재조립 공임 (부품·그립 별도)</td></tr>
-                <tr><td data-label="구분">헤드</td><th scope="row">샤프트 + 헤드 단순 접착</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 단순 접착 공임 (스윙웨이트·그립 별도)</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">드라이버 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">50,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 피팅 조립 공임 (샤프트 구매 시 별도 안내)</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">아이언 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">40,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 피팅 조립 공임</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 (단순)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 단순 길이 절단 공임</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 + 스윙웨이트 재세팅</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 커팅 및 웨이트 보정 공임</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 길이 연장</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 연장 부품 포함, 개당 공임</td></tr>
-                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 내부 이물질·소리 제거</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 / 그립 탈거·재장착 발생 시 별도</td></tr>
-                <tr><td data-label="구분">그립</td><th scope="row">일반 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">7,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임 (그립 구매 시 별도 안내)</td></tr>
-                <tr><td data-label="구분">그립</td><th scope="row">리그립 (미파손 탈착 + 재장착)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">기존 그립 재사용 탈·장착 공임 (개당, 상태에 따라 상이)</td></tr>
-                <tr><td data-label="구분">그립</td><th scope="row">퍼터 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">15,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임</td></tr>
-                <tr><td data-label="구분">기타</td><th scope="row">스윙웨이트 조정 (무게추·납)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 조정 공임 (추가 무게추·부품 발생 시 별도)</td></tr>
-                <tr><td data-label="구분">기타</td><th scope="row">라이 &amp; 로프트 각도 조정 (벤딩)</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 벤딩 조정 공임 (아이언·웨지 기준, 헤드 상태에 따라 상이)</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <aside className="repair-work-notices" aria-labelledby="repair-work-notices-title">
-            <h3 id="repair-work-notices-title">현장 안내 및 샤프트 커팅 고지 사항</h3>
-            <ul>
-              <li><strong>현장 안내:</strong> 클럽 파손 상태나 특수 모델 여부에 따라 작업 가능 여부 및 최종 견적이 달라질 수 있습니다. 방문 전 예약을 권장합니다.</li>
-              <li><strong>샤프트 커팅 원상복구 불가 고지:</strong> 고객 요청 스펙에 따라 절단(커팅)된 샤프트는 물리적 원상복구가 불가하며, 작업 동의 후 진행된 커팅 건은 단순 변심에 의한 교환·환불 및 원복 청구가 제한됩니다. (전자상거래법·민법상 주문 제작·가공 특례 기준)</li>
-              <li><strong>공인 규칙 및 제조사 보증(A/S):</strong> 임의 길이 변경(퍼터 제외 최대 48인치 초과 등) 시 USGA·R&amp;A 공인 클럽 규격에 저촉될 수 있으며, 브랜드 공식 제조사의 무상 보증(A/S) 대상에서 제외될 수 있습니다.</li>
-            </ul>
-          </aside>
-          <p className="price-list-note">클럽 상태, 특수 모델 및 부품 재고에 따라 작업 가능 여부와 최종 견적이 달라질 수 있습니다. 방문 전 작업 내용과 진행 중인 이벤트를 확인해 주세요.</p>
-          <a href="tel:050713905980">시간과 비용 전화 문의 ↗</a>
-          </details>
-        </section>
         <div className="studio-products">
         <section
           className="studio section compact-showcase"
@@ -1093,6 +761,347 @@ export default function Page() {
           </div>
         </section>
         </div>
+        <section className="section fitting-faq" id="faq">
+          <div>
+
+            <h2>피팅이 처음이라면.</h2>
+            <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
+          </div>
+          <div className="faq-list">
+            <details>
+              <summary>초보자도 피팅이 필요한가요?</summary>
+              <p>
+                네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
+                키와 체격, 근력 등 신체 조건에 맞는 길이·무게·강도의 클럽으로
+                시작하면 편안하게 기본 동작을 익히는 데 도움이 됩니다.
+              </p>
+              <p>
+                몸에 맞지 않는 클럽을 사용하면 클럽의 문제를 자신의 스윙 탓으로
+                생각하기 쉽습니다. 클럽에 억지로 몸을 맞추다 보면 불필요한 보상
+                동작이 습관이 되거나, 연습한 만큼 실력이 늘지 않아 배우는 데
+                더 많은 시간이 걸릴 수 있습니다.
+              </p>
+              <p>
+                그래서 입문 단계에서도 클럽이 내 몸에 맞는지 먼저 확인하는 것이
+                중요합니다. 피팅은 숙련된 골퍼만을 위한 과정이 아닙니다.
+                처음부터 나에게 맞는 클럽으로 올바른 스윙을 배울 수 있도록,
+                사용 중이거나 구매를 고민하는 클럽을 함께 점검해 보세요.
+              </p>
+            </details>
+            <details>
+              <summary>방문할 때 무엇을 가져가면 좋나요?</summary>
+              <p className="visit-preparation-title"><strong>상담받을 클럽을 꼭 가져와 주세요.</strong></p>
+              <dl className="visit-preparation">
+                <div><dt>클럽</dt><dd>드라이버 피팅은 <strong>사용 중인 드라이버</strong>, 아이언 피팅은 <strong>사용 중인 아이언</strong>을 준비해 주세요. 전체 클럽 구성을 점검받으실 경우 <strong>골프백 전체</strong>를 가져오시면 됩니다.</dd></div>
+                <div><dt>장갑</dt><dd>평소 사용하는 골프 장갑을 준비해 주세요.</dd></div>
+                <div><dt>골프화</dt><dd>평소 착용하는 골프화를 준비해 주세요.</dd></div>
+              </dl>
+              <p>아직 클럽이 없는 입문자는 예약 시 말씀해 주세요.</p>
+            </details>
+            <details>
+              <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>
+              <p>
+                피팅 및 시타는 보통 <strong>30분~1시간 정도</strong> 소요되며,
+                스윙 분석비는 30,000원이며 샤프트·클럽 구매 시 차감됩니다. 희망 프로그램, 점검 범위 및 작업 내용에
+                따라 비용과 소요 시간은 달라질 수 있습니다.
+                방문 전 전화로 상담하시고, 진행 중인 이벤트와 혜택도 함께 확인해 주세요.
+              </p>
+            </details>
+            <details>
+              <summary>그립 교체와 수리는 바로 가능한가요?</summary>
+              <p>
+                <strong>당일 출고를 기본으로 합니다.</strong> 재고가 있는 제품의 교체 작업은
+                보통 10~30분 정도 소요됩니다.
+              </p>
+              <p>
+                <strong>그립 교체는 10개 기준 약 30분</strong>, <strong>샤프트 수리는 약 30분</strong>이
+                소요됩니다. 부품 재고, 클럽 상태 및 당일 작업 일정에 따라 대기 시간과
+                출고 일정은 달라질 수 있습니다.
+              </p>
+              <p>
+                방문 전 필요한 작업과 클럽 모델을 알려주시면 재고와 당일 작업 가능 여부를
+                확인해 드립니다.
+              </p>
+            </details>
+            <details>
+              <summary>주차와 방문 예약은 어떻게 하나요?</summary>
+              <div className="faq-parking-highlight">
+                <strong>지하 2층·3층 무료주차</strong>
+                <p>삼정자이언츠파크 건물 지하 주차장을 이용해 주세요.</p>
+              </div>
+              <dl className="visit-preparation">
+                <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
+                <div><dt>예약</dt><dd><a className="naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
+              </dl>
+            </details>
+          </div>
+        </section>
+        <section className="section" id="journal" aria-labelledby="journal-title">
+          <div className="blog-list-heading" id="cases">
+            <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
+            <a href="https://blog.naver.com/yhjo0720" target="_blank" rel="noopener noreferrer">블로그 전체 글 보기 ↗</a>
+          </div>
+          <BlogPosts />
+        </section>
+        <section className="section menu-note" id="fitting-price">
+          <details className="price-details"><summary>시간·비용 안내 <span>자세히 보기 +</span></summary>
+
+          <div className="price-list-intro">
+            <h3>피팅·수리 작업 요금 안내</h3>
+            <p>스윙 분석 30,000원 · 피팅 및 시타 약 30분~1시간. 샤프트·클럽 구매 시 분석비가 차감됩니다.</p>
+            <p><strong>그립 교체는 10개 기준 30분 내외</strong>, <strong>샤프트 교체·수리는 30분 내외</strong> 소요됩니다.</p>
+            <p>클럽 상태, 부품 재고 및 당일 작업 일정에 따라 대기 시간과 실제 소요 시간은 달라질 수 있습니다.</p>
+            <p>부품·그립 포함 여부와 작업별 요금은 아래 안내표를 확인해 주세요.</p>
+          </div>
+          <div className="repair-price-table-wrap">
+            <table className="repair-price-table">
+              <caption>피팅·수리 작업별 요금 및 포함·별도 안내</caption>
+              <thead><tr><th scope="col">구분</th><th scope="col">세부 작업 항목</th><th scope="col">요금(원)</th><th scope="col">비고 (포함·별도 안내)</th></tr></thead>
+              <tbody>
+                <tr><td data-label="구분">스윙분석</td><th scope="row">정밀 스윙·데이터 분석</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">QED·FlightScope 계측 / 샤프트·클럽 구매 시 분석비 차감</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">슬리브 교체 (부품 포함)</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">슬리브 부품 포함 (개당, 탈거·장착 공임 포함)</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">헤드(슬리브) 분리 후 재조립</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 분리·클리닝 및 재조립 공임 (부품·그립 별도)</td></tr>
+                <tr><td data-label="구분">헤드</td><th scope="row">샤프트 + 헤드 단순 접착</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 / 단순 접착 공임 (스윙웨이트·그립 별도)</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">드라이버 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">50,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 피팅 조립 공임 (샤프트 구매 시 별도 안내)</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">아이언 샤프트 피팅 조립</th><td data-label="요금(원)" className="repair-price-amount">40,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 피팅 조립 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 (단순)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 단순 길이 절단 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 커팅 + 스윙웨이트 재세팅</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 커팅 및 웨이트 보정 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 길이 연장</th><td data-label="요금(원)" className="repair-price-amount">30,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 연장 부품 포함, 개당 공임</td></tr>
+                <tr><td data-label="구분">샤프트</td><th scope="row">샤프트 내부 이물질·소리 제거</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 / 그립 탈거·재장착 발생 시 별도</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">일반 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">7,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임 (그립 구매 시 별도 안내)</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">리그립 (미파손 탈착 + 재장착)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">기존 그립 재사용 탈·장착 공임 (개당, 상태에 따라 상이)</td></tr>
+                <tr><td data-label="구분">그립</td><th scope="row">퍼터 그립 교체 (신규 장착)</th><td data-label="요금(원)" className="repair-price-amount">15,000</td><td data-label="비고" className="repair-price-note">그립 별도 / 개당 장착 공임</td></tr>
+                <tr><td data-label="구분">기타</td><th scope="row">스윙웨이트 조정 (무게추·납)</th><td data-label="요금(원)" className="repair-price-amount">10,000</td><td data-label="비고" className="repair-price-note">개당 조정 공임 (추가 무게추·부품 발생 시 별도)</td></tr>
+                <tr><td data-label="구분">기타</td><th scope="row">라이 &amp; 로프트 각도 조정 (벤딩)</th><td data-label="요금(원)" className="repair-price-amount">20,000</td><td data-label="비고" className="repair-price-note">개당 벤딩 조정 공임 (아이언·웨지 기준, 헤드 상태에 따라 상이)</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <aside className="repair-work-notices" aria-labelledby="repair-work-notices-title">
+            <h3 id="repair-work-notices-title">현장 안내 및 샤프트 커팅 고지 사항</h3>
+            <ul>
+              <li><strong>현장 안내:</strong> 클럽 파손 상태나 특수 모델 여부에 따라 작업 가능 여부 및 최종 견적이 달라질 수 있습니다. 방문 전 예약을 권장합니다.</li>
+              <li><strong>샤프트 커팅 원상복구 불가 고지:</strong> 고객 요청 스펙에 따라 절단(커팅)된 샤프트는 물리적 원상복구가 불가하며, 작업 동의 후 진행된 커팅 건은 단순 변심에 의한 교환·환불 및 원복 청구가 제한됩니다. (전자상거래법·민법상 주문 제작·가공 특례 기준)</li>
+              <li><strong>공인 규칙 및 제조사 보증(A/S):</strong> 임의 길이 변경(퍼터 제외 최대 48인치 초과 등) 시 USGA·R&amp;A 공인 클럽 규격에 저촉될 수 있으며, 브랜드 공식 제조사의 무상 보증(A/S) 대상에서 제외될 수 있습니다.</li>
+            </ul>
+          </aside>
+          <p className="price-list-note">클럽 상태, 특수 모델 및 부품 재고에 따라 작업 가능 여부와 최종 견적이 달라질 수 있습니다. 방문 전 작업 내용과 진행 중인 이벤트를 확인해 주세요.</p>
+          <a href="tel:050713905980">시간과 비용 전화 문의 ↗</a>
+          </details>
+        </section>
+        <div className="section store-location" id="visit">
+          <section className="visit-info" aria-labelledby="visit-title">
+            <p className="eyebrow">
+              <svg
+                className="ui-icon "
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              오시는 길
+            </p>
+            <h2 id="visit-title">부산 동래 바른골프피팅센터 오시는 길</h2>
+            <div className="visit-grid">
+              <div className="visit-details">
+                <dl>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    주소
+                  </dt>
+                  <dd>
+                    부산 동래구 사직북로 4, 자이언츠파크 2층 210호 (사직야구장
+                    맞은편)
+                  </dd>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path
+                        d={
+                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
+                        }
+                      ></path>
+                    </svg>
+                    문의 전화
+                  </dt>
+                  <dd>
+                    <a className="visit-phone" href="tel:050713905980">
+                      0507-1390-5980 ↗
+                    </a>
+                  </dd>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <rect x="3" y="3" width={18} height={18} rx="4"></rect>
+                      <path d="M9 18V6h4a4 4 0 0 1 0 8H9"></path>
+                    </svg>
+                    주차 안내
+                  </dt>
+                  <dd>지하 2층 · 지하 3층 무료 주차</dd>
+                  <dt>영업시간</dt>
+                  <dd>
+                    평일 11:00 ~ 20:00
+                    <br />
+                    토·일요일 11:00 ~ 18:00
+                    <br />
+                    100% 예약제 · 상시 상담
+                  </dd>
+                </dl>
+                <p>
+                  건물 2층 210호로 방문해 주세요.
+                  <br />
+                  피팅 상담과 방문 문의는 전화로 연락해 주세요.
+                </p>
+                <div className="visit-actions">
+
+                  <a
+                    className="direction-button kakao-direction"
+                    href={
+                      "https://map.kakao.com/link/to/%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90,35.1962645950225,129.06135929353"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <circle cx="5" cy="5" r="2"></circle>
+                      <circle cx="19" cy="19" r="2"></circle>
+                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
+                    </svg>
+                    카카오맵 길찾기 ↗
+                  </a>
+                  <a
+                    className="direction-button naver-direction"
+                    href={
+                      "https://m.map.naver.com/route.nhn?menu=route&ename=%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90&ex=129.06135929353&ey=35.1962645950225&pathType=0"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <circle cx="5" cy="5" r="2"></circle>
+                      <circle cx="19" cy="19" r="2"></circle>
+                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
+                    </svg>
+                    네이버지도 길찾기 ↗
+                  </a>
+                </div>
+              </div>
+              <div className="visit-map">
+                <div className="map-store-label">
+                  <span className="map-pin">
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>부산 동래 바른골프피팅센터</strong>
+                    <small>삼정자이언츠파크 2층 210호</small>
+                  </div>
+                </div>
+                <a
+                  className="static-store-map"
+                  href="https://map.naver.com/p/entry/place/1759569518"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="부산 동래 바른골프피팅센터 네이버 지도 열기"
+                >
+                  <img
+                    src={sitePath("assets/store-location-map.png")}
+                    width={764}
+                    height={557}
+                    loading="lazy"
+                    decoding="async"
+                    alt={
+                      "사직야구장 맞은편 자이언츠파크의 부산 동래 바른골프피팅센터 위치 약도"
+                    }
+                  />
+                  <span>이미지를 누르면 네이버 지도가 열립니다 ↗</span>
+                </a>
+                <p>
+                  삼정자이언츠파크 · 2층 210호
+                  <br />
+                  약도 이미지를 눌러 네이버 지도에서 위치와 길찾기를 확인하세요.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+        <section className="section booking-contact" id="booking" aria-labelledby="booking-contact-title">
+          <h2 id="booking-contact-title">예약·상담</h2>
+          <p>방문 일정은 네이버예약에서, 클럽과 작업 관련 문의는 전화로 상담해 주세요.</p>
+          <div className="booking-contact-actions">
+            <a className="button naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
+            <a className="button" href="tel:050713905980">전화 상담 · 0507-1390-5980 ↗</a>
+          </div>
+        </section>
       </main>
       <footer className="business-footer">
         <a className="logo" href={sitePath("index.html")}>
@@ -1128,9 +1137,9 @@ export default function Page() {
         </div>
       </footer>
       <PhotoDialog />
-      <a className="sticky-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
+      <a className="sticky-booking naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
       <nav className="mobile-contact" aria-label="빠른 예약 및 상담">
-        <a className="mobile-naver" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
+        <a className="mobile-naver naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
         <a className="mobile-phone" href="tel:050713905980">전화 상담</a>
         <a className="mobile-kakao" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
       </nav>

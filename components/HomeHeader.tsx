@@ -78,45 +78,20 @@ export function HomeHeader() {
         }}
         aria-label="주 메뉴"
       >
-        <a className="nav-blog-direct nav-visit-direct" href="#visit">
-          오시는 길
-        </a>
-        <details className="nav-group" name="main-navigation-group">
-          <summary>센터 소개</summary>
-          <div className="nav-submenu">
-            <a href="#about">피팅 철학</a>
-            <a href="#fitter">피팅 상담 소개</a>
-            <a href="#studio">시설 및 장비</a>
-          </div>
-        </details>
+        <a className="nav-blog-direct nav-visit-direct" href="#visit">오시는 길</a>
         <details className="nav-group" name="main-navigation-group">
           <summary>피팅 안내</summary>
           <div className="nav-submenu">
-            <a href="#programs">피팅 종류</a>
-            <a href="#process">피팅 과정</a>
-            <a href="#fitting-price">소요 시간 · 비용 안내</a>
+            <a href="#about">피팅 철학</a>
+            <a href="#fitter">상담·피팅 과정</a>
+            <a href="#programs">피팅·클럽 케어</a>
+            <a href="#studio">시설·제품 안내</a>
             <a href="#faq">자주 묻는 질문</a>
           </div>
         </details>
-        <details className="nav-group" name="main-navigation-group">
-          <summary>제품 안내</summary>
-          <div className="nav-submenu">
-            <a href="#product-clubs">클럽</a>
-            <a href="#product-shafts">샤프트</a>
-            <a href="#product-grips">그립</a>
-          </div>
-        </details>
+        <a className="nav-blog-direct" href="#journal">피팅사례 · 블로그</a>
         <a className="nav-blog-direct" href="#fitting-price">시간·비용 안내</a>
-        <a className="nav-blog-direct" href="#journal">
-          피팅사례 · 블로그
-        </a>
-        <details className="nav-group" name="main-navigation-group">
-          <summary>예약·상담</summary>
-          <div className="nav-submenu">
-            <a href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
-            <a href="tel:050713905980">전화 상담</a>
-          </div>
-        </details>
+        <a className="nav-blog-direct" href="#booking">예약·상담</a>
       </nav>
     </header>
   );
