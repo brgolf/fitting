@@ -1132,11 +1132,6 @@ export default function Page() {
       </footer>
       <PhotoDialog />
       <a className="sticky-booking naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
-      <nav className="mobile-contact" aria-label="빠른 예약 및 상담">
-        <a className="mobile-naver naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
-        <a className="mobile-phone" href="tel:050713905980">전화 상담</a>
-        <a className="mobile-kakao" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
-      </nav>
     </>
   );
 }

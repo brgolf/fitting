@@ -362,3 +362,6 @@ body .cinematic-actions>a { min-height:50px; padding:13px 24px; border-radius:7p
 
 .cinematic-brand-fs img { height:26px; object-fit:cover; object-position:center 12%; }
 @media(max-width:700px){.cinematic-brand-fs img{height:22px}}
+
+/* No bottom clearance is needed after removing the fixed mobile contact bar. */
+@media(max-width:700px){body:has(.cinematic-hero){padding-bottom:0}}
