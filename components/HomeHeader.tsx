@@ -116,7 +116,6 @@ export function HomeHeader() {
         <details className="nav-group" name="main-navigation-group">
           <summary>소식</summary>
           <div className="nav-submenu">
-            <a href="#news">공지사항</a>
             <a href="#journal">센터 이야기</a>
           </div>
         </details>

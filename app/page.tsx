@@ -1071,14 +1071,6 @@ export default function Page() {
           </div>
         </section>
         </div>
-        <section className="section menu-note booking-summary" id="booking" aria-labelledby="booking-guide-title">
-          <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>네이버에서 희망 방문 일정을 선택해 예약해 주세요.</p></div>
-
-        </section>
-        <section className="section news-section" id="news">
-          <h2>매장의 새로운 이야기.</h2>
-          <a href="#journal">피팅 사례와 블로그 보기 ↗</a>
-        </section>
       </main>
       <footer className="business-footer">
         <a className="logo" href={sitePath("index.html")}>
