@@ -542,3 +542,12 @@ body .female-swing-hero h1 { color:#283646; }
  .female-swing-hero .cinematic-brand-fs { height:32px; overflow:hidden; align-items:flex-start; }
  .female-swing-hero .cinematic-brand-fs img { display:block; width:112px; height:52px; max-width:none; object-fit:fill; object-position:top; flex-shrink:0; }
 }
+
+/* Reduce both mobile brand marks by one third while keeping equal visible heights. */
+@media(max-width:700px){
+ .female-swing-hero .cinematic-brands { height:21.33px; gap:8px; }
+ .female-swing-hero .cinematic-brand-fs { width:74.67px; height:21.33px; }
+ .female-swing-hero .cinematic-brand-fs img { width:74.67px; height:34.67px; }
+ .female-swing-hero .cinematic-brand-qed { width:45.33px; height:21.33px; }
+ .female-swing-hero .cinematic-brand-qed img { width:45.33px; height:45.33px; }
+}
