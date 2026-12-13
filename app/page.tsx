@@ -1131,7 +1131,6 @@ export default function Page() {
         </div>
       </footer>
       <PhotoDialog />
-      <a className="sticky-booking naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
     </>
   );
 }
