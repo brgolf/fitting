@@ -236,3 +236,11 @@ body .service-strip>a:active { transform:translateY(0); }
 }
 @media(max-width:360px){body .service-strip>a,body .service-strip>a.first-visit-link{padding:17px 10px;gap:5px}body .service-strip>a>span:first-of-type{font-size:14px}body .service-strip>a>span:last-child{width:20px;height:20px;font-size:13px}}
 @media(prefers-reduced-motion:reduce){body .service-strip>a,body .service-strip>a>span:last-child{transition:none}body .service-strip>a:hover,body .service-strip>a:hover>span:last-child{transform:none}}
+
+/* Compact mobile action bar with a 36px content height. */
+@media(max-width:700px){
+ body .mobile-contact>a { box-sizing:border-box; min-height:36px; height:36px; padding:0 2px; font-size:12px; line-height:1.2; gap:2px; }
+ body { padding-bottom:calc(36px + env(safe-area-inset-bottom)); }
+}
+
+@media(max-width:700px){body .mobile-contact{grid-template-columns:repeat(3,minmax(0,1fr))}}

@@ -109,9 +109,8 @@ export function HomeHeader() {
         <details className="nav-group" name="main-navigation-group">
           <summary>예약·상담</summary>
           <div className="nav-submenu">
-            <a href="#booking">방문 예약 안내</a>
+            <a href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
             <a href="tel:050713905980">전화 상담</a>
-            <a href="#contact">예약 신청</a>
           </div>
         </details>
         <details className="nav-group" name="main-navigation-group">

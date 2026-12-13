@@ -3,8 +3,6 @@ import { StorefrontPhoto } from "@/components/StorefrontPhoto";
 import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 import { HomeHeader } from "@/components/HomeHeader";
-import { ReservationBooking } from "@/components/ReservationBooking";
-import { ReservationForm } from "@/components/ReservationForm";
 import { PhotoDialog } from "@/components/PhotoDialog";
 import { BlogPosts } from "@/components/BlogPosts";
 import { primarySiteUrl } from "@/lib/seo";
@@ -83,8 +81,8 @@ export default function Page() {
               </h1>
             </div>
             <p className="lead">FlightScope · QED로 찾는 나에게 맞는 클럽</p>
-            <a className="button hero-booking-action" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">
-              시타·피팅 예약 <span aria-hidden="true">↗</span>
+            <a className="button hero-booking-action" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">
+              네이버예약 <span aria-hidden="true">↗</span>
             </a>
             <p className="hero-location">사직야구장 맞은편 · 지하 2·3층 무료주차</p>
             <p className="hero-hours">
@@ -97,25 +95,7 @@ export default function Page() {
             <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
           </a>
           </div>
-          <ReservationBooking><aside className="quick-booking" aria-labelledby="booking-title">
-            <p className="eyebrow">RESERVATION / 100% 예약제</p>
-            <h2 id="booking-title">시타 및 피팅 예약</h2>
-            <p className="booking-intro">
-              희망 일정을 작성하면 매장에 예약 신청 메일이 전송됩니다.
-            </p>
-            <ReservationForm />
-            <a
-              className="naver-booking"
-              href="https://pcmap.place.naver.com/place/1759569518/booking"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <strong aria-hidden="true">N</strong> 네이버예약 ↗
-            </a>
-            <a className="booking-phone" href="tel:050713905980">
-              전화로 예약하기 · 0507-1390-5980 ↗
-            </a>
-          </aside></ReservationBooking>
+
         </section>
         <nav className="service-strip" aria-label="피팅 및 방문 안내">
           <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>시작 전 궁금한 점</small></span><span aria-hidden="true">↗</span></a>
@@ -388,7 +368,7 @@ export default function Page() {
               <p>스윙 데이터를 바탕으로 새로운 클럽 조합을 찾습니다.</p>
             </div>
             <div className="cards">
-              <a className="card" href="#consult" data-program="드라이버 피팅">
+              <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="드라이버 피팅">
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/driver-fitting-itobori.png")}
@@ -420,7 +400,7 @@ export default function Page() {
                   탄도·스핀·방향성의 균형을 찾습니다.
                 </p>
               </a>
-              <a className="card" href="#consult" data-program="아이언 피팅">
+              <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="아이언 피팅">
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/itobori-5.jpg")}
@@ -453,7 +433,7 @@ export default function Page() {
                   거리 간격과 라이각을 세밀하게 조정합니다.
                 </p>
               </a>
-              <a className="card" href="#consult" data-program="풀백 피팅">
+              <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="풀백 피팅">
                 <div className="program-photo">
                   <img
                     src={sitePath("assets/fullbag-fitting.jpg")}
@@ -617,7 +597,7 @@ export default function Page() {
               </div>
               <dl className="visit-preparation">
                 <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
-                <div><dt>예약</dt><dd><a href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 예약 신청</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
+                <div><dt>예약</dt><dd><a href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
               </dl>
             </details>
           </div>
@@ -1113,8 +1093,8 @@ export default function Page() {
         </section>
         </div>
         <section className="section menu-note booking-summary" id="booking" aria-labelledby="booking-guide-title">
-          <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>희망 일시와 품목을 남겨 주세요. 매장 확인 후 방문 일정이 확정됩니다.</p></div>
-          <a className="button" href="#consult">예약 신청하기 ↗</a>
+          <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>네이버에서 희망 방문 일정을 선택해 예약해 주세요.</p></div>
+          <a className="button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
         </section>
         <section className="section news-section" id="news">
           <h2>매장의 새로운 이야기.</h2>
@@ -1141,8 +1121,7 @@ export default function Page() {
           </p>
           <p>
             본 홈페이지는 매장·제품 소개 및 상담 준비를 위한 안내 사이트입니다.
-            사이트 내 주문·결제 기능은 없습니다. 온라인 예약 신청은 이메일로
-            전달되며 매장 확인 후 확정됩니다.
+            사이트 내 주문·결제 기능은 없습니다. 방문 예약은 네이버예약에서 진행합니다.
           </p>
           <p>
             이메일: <a href="mailto:yhjo0720@naver.com">yhjo0720@naver.com</a>
@@ -1156,11 +1135,10 @@ export default function Page() {
         </div>
       </footer>
       <PhotoDialog />
-      <a className="sticky-booking" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">시타·피팅 예약 신청 <span aria-hidden="true">↗</span></a>
+      <a className="sticky-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
       <nav className="mobile-contact" aria-label="빠른 예약 및 상담">
-        <a className="mobile-reservation" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">예약 신청</a>
-        <a className="mobile-phone" href="tel:050713905980">전화 상담</a>
         <a className="mobile-naver" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약</a>
+        <a className="mobile-phone" href="tel:050713905980">전화 상담</a>
         <a className="mobile-kakao" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
       </nav>
     </>
