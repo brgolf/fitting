@@ -178,7 +178,7 @@ body .about .philosophy-model-kit { width:100%; max-width:630px; margin:18px 0 0
 body .about>div:last-child>h2 { font-size:clamp(28px,2.6vw,38px); line-height:1.35; }
 body .about .measurement-benefit h3 { font-size:21px; }
 body .about .measurement-methods { max-width:500px; margin-top:22px; gap:14px; }
-body .about .measurement-card { padding:16px; gap:10px; aspect-ratio:auto; min-height:0; justify-content:flex-start; align-self:start; }
+body .about .measurement-card { padding:16px; gap:10px; aspect-ratio:auto; min-height:0; justify-content:flex-start; align-self:stretch; }
 body .about .measurement-card h3 { font-size:18px; }
 body main .about.section .measurement-card p:not(.method-brand) { font-size:15px; line-height:1.65; }
 @media(max-width:700px){
