@@ -133,3 +133,102 @@ body .hero { min-height:calc(100svh - 152px); }
  body .hero .hero-intro>.hero-domain { font-size:10px; overflow-wrap:anywhere; }
  body .hero-copy .lead { font-size:14px; }
 }
+
+/* Local preview: a calm full-width photograph and a clear reservation path. */
+body .hero { grid-template-columns:minmax(0,1fr); grid-template-areas:"storefront" "copy"; min-height:0; row-gap:26px; }
+body .hero-storefront { width:100%; height:clamp(320px,54svh,580px); aspect-ratio:auto; }
+body .hero-storefront img { object-fit:cover; object-position:50% 22%; transform-origin:50% 35%; animation:storefront-calm-approach 22s ease-out 1 both; }
+@keyframes storefront-calm-approach { from { transform:scale(1); } to { transform:scale(1.035); } }
+body .hero .booking-preview { display:none; }
+body .hero-copy { display:flex; flex-direction:column; align-items:center; width:100%; max-width:760px; margin:0 auto; text-align:center; gap:0; }
+body .hero .hero-intro { margin:0; }
+body .hero .hero-intro>.studio-name { margin:0 0 10px; color:#607780; font-size:15px; font-weight:500; }
+body .hero-copy h1 { margin:0; font-size:clamp(28px,3.2vw,40px); line-height:1.25; letter-spacing:-1px; }
+body .hero-copy h1 br { display:none; }
+body .hero-copy h1 em::before { content:" "; }
+body .hero-copy .lead { margin:14px 0 20px; font-size:16px; line-height:1.6; }
+body .hero-copy>.hero-booking-action { display:flex; align-items:center; justify-content:center; gap:28px; min-height:48px; padding:13px 28px; background:#214b49; color:white; border-radius:9px; }
+body .hero-copy>.hero-booking-action:hover { background:#173c3a; }
+body .hero-location { margin:18px 0 5px; font-size:14px; color:#425f66; line-height:1.6; }
+body .hero-copy .hero-hours { margin:0; font-size:12px; color:#647b83; line-height:1.6; }
+body .hero-copy>.hero-domain { margin:6px 0 0; font-size:12px; color:#647b83; }
+body .hero-copy>.hero-map { align-self:center; max-width:370px; margin:18px 0 0; text-align:left; }
+@media(max-width:700px){
+ body .hero { grid-template-columns:minmax(0,1fr); grid-template-areas:"storefront" "copy"; padding-top:0; gap:20px; }
+ body .hero-storefront { width:calc(100% / .9); max-width:none; margin-left:calc(-100% / 18); height:auto; aspect-ratio:4 / 3; border-radius:0; border-inline:0; box-shadow:none; }
+ body .hero-copy { display:flex; grid-area:copy; }
+ body .hero .hero-intro>.studio-name { font-size:13px; margin-bottom:8px; }
+ body .hero-copy h1 { font-size:clamp(23px,6.3vw,28px); letter-spacing:-.8px; }
+ body .hero-copy .lead { font-size:13px; margin:10px 0 16px; }
+ body .hero-copy>.hero-booking-action { width:100%; max-width:300px; font-size:16px; }
+ body .hero-location { font-size:12px; margin-top:14px; }
+ body .hero-copy .hero-hours,body .hero-copy>.hero-domain { font-size:11px; }
+ body .hero-copy>.hero-map { width:100%; margin-top:14px; }
+}
+@media(prefers-reduced-motion:reduce){body .hero-storefront img{animation:none;transform:none;will-change:auto}}
+
+/* Desktop pointer movement stays small enough to keep the photograph covered. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) {
+ body .hero-storefront img { animation:none; transform:translate3d(var(--storefront-x,0px),var(--storefront-y,0px),0) scale(1.06); transition:transform 650ms cubic-bezier(.2,.65,.3,1); pointer-events:none; }
+}
+
+/* Give the philosophy artwork 1.5 times its previous visual width. */
+body .about { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:clamp(24px,4vw,60px); align-items:center; }
+body .about .philosophy-model-kit { width:100%; max-width:630px; margin:18px 0 0; }
+body .about>div:last-child>h2 { font-size:clamp(28px,2.6vw,38px); line-height:1.35; }
+body .about .measurement-benefit h3 { font-size:21px; }
+body .about .measurement-methods { max-width:500px; margin-top:22px; gap:14px; }
+body .about .measurement-card { padding:16px; gap:10px; aspect-ratio:auto; min-height:0; justify-content:flex-start; align-self:start; }
+body .about .measurement-card h3 { font-size:18px; }
+body main .about.section .measurement-card p:not(.method-brand) { font-size:15px; line-height:1.65; }
+@media(max-width:700px){
+ body .about { grid-template-columns:minmax(0,1fr); gap:20px; }
+ body .about .philosophy-visual { grid-row:auto; width:100%; margin:0; }
+ body .about .philosophy-model-kit { width:75%; max-width:420px; margin:12px auto 0; padding:5px; }
+ body .about>div:last-child { display:block; min-width:0; }
+ body .about>div:last-child>h2 { font-size:26px; margin:0; }
+ body .about .measurement-benefit { margin-top:16px; }
+ body .about .measurement-benefit h3 { font-size:19px; }
+ body main .about.section .measurement-benefit p { font-size:14px; line-height:1.65; }
+ body .about .measurement-methods { margin-top:18px; gap:10px; }
+ body .about .measurement-card { padding:12px; gap:10px; min-height:0; }
+ body .about .measurement-card h3 { font-size:15px; }
+ body main .about.section .measurement-card p:not(.method-brand) { font-size:13px; line-height:1.55; }
+ body .about .measurement-card .method-logo.equipment-brand-flightscope { width:min(100%,120px); height:40px; }
+ body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-window { width:calc(100% - 8px); height:auto; aspect-ratio:4.6; }
+ body .about .measurement-card .equipment-brand-flightscope .flightscope-logo-window>img { width:100%; }
+ body .about .measurement-card .method-logo.equipment-brand-qed { width:86px; max-width:100%; height:34px; }
+ body .about .measurement-card .equipment-brand-qed>img { width:78px; height:78px; }
+}
+
+/* Mobile club-care cards: copy on the left, photograph on the right. */
+@media(max-width:700px){
+ body #care.fitting-care .care-grid article { grid-template-columns:minmax(0,1fr) 100px; }
+ body #care.fitting-care .care-grid article>.care-photo-crop { grid-column:2; grid-row:1; }
+ body #care.fitting-care .care-grid article>div:last-child { grid-column:1; grid-row:1; min-width:0; }
+}
+@media(max-width:360px){
+ body #care.fitting-care .care-grid article { grid-template-columns:minmax(0,1fr) 82px; }
+}
+
+/* Independent pearl-grey navigation cards with a clear interactive state. */
+body .service-strip { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); align-items:stretch; gap:14px; min-height:0; padding:22px max(4%,calc((100% - 1310px)/2)); background:#f7f9fb; border:0; }
+body .service-strip>a,body .service-strip>a.first-visit-link { display:flex; align-items:center; justify-content:space-between; gap:12px; min-width:0; min-height:104px; padding:22px 20px; background:#edf1f3; color:#214b49; border:1px solid #c5b591; border-radius:12px; box-shadow:0 4px 14px #244b4910; text-decoration:none; transition:background .22s ease,color .22s ease,transform .22s ease,box-shadow .22s ease; }
+body .service-strip>a:nth-child(n) { border-right:1px solid #c5b591; }
+body .service-strip>a>span:first-of-type { font-size:18px; font-weight:650; line-height:1.4; letter-spacing:-.5px; word-break:keep-all; }
+body .service-strip small { display:block; margin-top:8px; font-size:13px; font-weight:400; line-height:1.5; color:#63767c; letter-spacing:0; }
+body .service-strip>a>span:last-child { display:block; flex-shrink:0; font-size:22px; color:#8c7852; }
+body .service-strip>a:focus-visible { outline:3px solid #9c8659; outline-offset:4px; background:#214b49; color:#fff; }
+body .service-strip>a:focus-visible small,body .service-strip>a:focus-visible>span:last-child { color:#eee4cf; }
+@media(hover:hover){
+ body .service-strip>a:hover { background:#214b49; color:#fff; transform:translateY(-4px); box-shadow:0 10px 24px #244b4926; }
+ body .service-strip>a:hover small,body .service-strip>a:hover>span:last-child { color:#eee4cf; }
+}
+@media(max-width:700px){
+ body .service-strip { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; padding:16px 5%; }
+ body .service-strip>a,body .service-strip>a.first-visit-link { min-height:94px; padding:16px 12px; gap:6px; }
+ body .service-strip>a>span:first-of-type { font-size:15px; letter-spacing:-.5px; }
+ body .service-strip small { display:block; font-size:11px; margin-top:6px; }
+ body .service-strip>a>span:last-child { display:block; font-size:18px; }
+}
+@media(prefers-reduced-motion:reduce){body .service-strip>a{transition:none}body .service-strip>a:hover{transform:none}}

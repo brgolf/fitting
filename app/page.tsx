@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { StorefrontPhoto } from "@/components/StorefrontPhoto";
 import { PageStyles } from "@/components/PageStyles";
 import { sitePath } from "@/lib/site-path";
 import { HomeHeader } from "@/components/HomeHeader";
@@ -71,62 +72,26 @@ export default function Page() {
       <HomeHeader />
       <main>
         <section className="hero" id="home">
-          <div className="hero-storefront">
-            <img
-              src={sitePath("assets/storefront-hero.webp")}
-              alt="바른골프피팅센터 동래점 매장 입구"
-              width={1280}
-              height={960}
-              fetchPriority="high"
-            />
-          </div>
+          <StorefrontPhoto />
           <div className="hero-copy">
             <div className="hero-intro">
-              <p className="eyebrow">겨울, 다음 라운드를 준비할 시간</p>
               <p className="studio-name">부산 동래 바른골프피팅센터</p>
-              <p className="hero-domain">www.busanfitting.com</p>
               <h1>
                 데이터로 증명하는
                 <br />
                 <em>골프피팅</em>
               </h1>
             </div>
-            <div
-              className="equipment-logos"
-              role="group"
-              aria-label="분석 장비 브랜드 FlightScope와 QED"
-            >
-              <div className="equipment-brand equipment-brand-flightscope">
-                <span className="flightscope-logo-window">
-                  <img
-                    src={sitePath("assets/flightscope-official-brand.png")}
-                    alt="FlightScope"
-                    width={600}
-                    height={200}
-                  />
-                </span>
-              </div>
-              <div className="equipment-brand equipment-brand-qed">
-                <img
-                  src={sitePath("assets/qed-brand-supplied.png")}
-                  alt="QED"
-                  width={447}
-                  height={447}
-                />
-              </div>
-            </div>
-            <p className="lead">
-              내 스윙에 맞는 클럽을, 데이터로 찾습니다.
-            </p>
-            <a className="button" href="tel:050713905980">
-              전화 상담 연결하기 <span>↗</span>
+            <p className="lead">FlightScope · QED로 찾는 나에게 맞는 클럽</p>
+            <a className="button hero-booking-action" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">
+              시타·피팅 예약 <span aria-hidden="true">↗</span>
             </a>
+            <p className="hero-location">사직야구장 맞은편 · 지하 2·3층 무료주차</p>
             <p className="hero-hours">
               <span className="hours-range">평일 11:00–20:00</span>{" / "}
               <span className="hours-range">토·일 11:00–18:00</span>
-              <br />
-              사직야구장 맞은편 · 지하 2~3층 무료주차 (삼정자이언츠파크)
             </p>
+            <p className="hero-domain">www.busanfitting.com</p>
           <a className="hero-map" href="https://map.naver.com/p/entry/place/1759569518" target="_blank" rel="noopener noreferrer" aria-label="매장 약도 보기 · 네이버 지도 열기">
             <img src={sitePath("assets/store-location-map.png")} width={764} height={557} alt="사직야구장 맞은편 삼정자이언츠파크 매장 위치 약도" decoding="async" />
             <div><strong>사직야구장 맞은편</strong><span>삼정자이언츠파크 2층 210호</span><small>지하 2·3층 무료주차 · 네이버 지도 ↗</small></div>
@@ -152,28 +117,12 @@ export default function Page() {
             </a>
           </aside></ReservationBooking>
         </section>
-        <div className="service-strip">
-          <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>초보자도 피팅을 하는 이유</small></span><span aria-hidden="true">↗</span></a>
-          <a href="#programs">
-            <span>
-              맞춤 클럽 피팅<small>드라이버 · 아이언 · 풀백</small>
-            </span>
-            <span>↗</span>
-          </a>
-          <a href="#care">
-            <span>
-              그립 교체 &amp; 클럽 케어<small>손에 맞는 감각과 세팅</small>
-            </span>
-            <span>↗</span>
-          </a>
-          <a href="#visit">
-            <span>
-              방문안내<small>지하 2·3층 무료 주차</small>
-            </span>
-            <span>↗</span>
-          </a>
-
-        </div>
+        <nav className="service-strip" aria-label="피팅 및 방문 안내">
+          <a className="first-visit-link" href="#faq"><span>피팅이 처음이라면<small>시작 전 궁금한 점</small></span><span aria-hidden="true">↗</span></a>
+          <a href="#programs"><span>맞춤 클럽 피팅<small>나에게 맞는 피팅 찾기</small></span><span aria-hidden="true">↗</span></a>
+          <a href="#care"><span>그립 교체·클럽 케어<small>교체와 수리 안내</small></span><span aria-hidden="true">↗</span></a>
+          <a href="#visit"><span>방문 안내<small>위치·무료주차 확인</small></span><span aria-hidden="true">↗</span></a>
+        </nav>
         <div className="consultation-process">
         <div className="section menu-note" id="fitter">
           <div className="fitter-copy">
@@ -595,13 +544,306 @@ export default function Page() {
           </section>
           <aside className="service-guidance" aria-labelledby="service-guidance-title">
             <div><h3 id="service-guidance-title">무엇부터 할지 고민이라면.</h3><p>클럽과 고민만 알려 주세요. 함께 방향을 찾겠습니다.</p></div>
-            <div className="service-guidance-actions">
-              <a className="button guidance-phone" href="tel:050713905980">내 클럽 전화 상담 ↗</a>
-              <a className="button" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 상담 예약 ↗</a>
-            </div>
           </aside>
         </div>
 
+        <section className="section fitting-faq" id="faq">
+          <div>
+
+            <h2>피팅이 처음이라면.</h2>
+            <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
+          </div>
+          <div className="faq-list">
+            <details>
+              <summary>초보자도 피팅이 필요한가요?</summary>
+              <p>
+                네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
+                키와 체격, 근력 등 신체 조건에 맞는 길이·무게·강도의 클럽으로
+                시작하면 편안하게 기본 동작을 익히는 데 도움이 됩니다.
+              </p>
+              <p>
+                몸에 맞지 않는 클럽을 사용하면 클럽의 문제를 자신의 스윙 탓으로
+                생각하기 쉽습니다. 클럽에 억지로 몸을 맞추다 보면 불필요한 보상
+                동작이 습관이 되거나, 연습한 만큼 실력이 늘지 않아 배우는 데
+                더 많은 시간이 걸릴 수 있습니다.
+              </p>
+              <p>
+                그래서 입문 단계에서도 클럽이 내 몸에 맞는지 먼저 확인하는 것이
+                중요합니다. 피팅은 숙련된 골퍼만을 위한 과정이 아닙니다.
+                처음부터 나에게 맞는 클럽으로 올바른 스윙을 배울 수 있도록,
+                사용 중이거나 구매를 고민하는 클럽을 함께 점검해 보세요.
+              </p>
+            </details>
+            <details>
+              <summary>방문할 때 무엇을 가져가면 좋나요?</summary>
+              <p className="visit-preparation-title"><strong>상담받을 클럽을 꼭 가져와 주세요.</strong></p>
+              <dl className="visit-preparation">
+                <div><dt>클럽</dt><dd>드라이버 피팅은 <strong>사용 중인 드라이버</strong>, 아이언 피팅은 <strong>사용 중인 아이언</strong>을 준비해 주세요. 전체 클럽 구성을 점검받으실 경우 <strong>골프백 전체</strong>를 가져오시면 됩니다.</dd></div>
+                <div><dt>장갑</dt><dd>평소 사용하는 골프 장갑을 준비해 주세요.</dd></div>
+                <div><dt>골프화</dt><dd>평소 착용하는 골프화를 준비해 주세요.</dd></div>
+              </dl>
+              <p>아직 클럽이 없는 입문자는 예약 시 말씀해 주세요.</p>
+            </details>
+            <details>
+              <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>
+              <p>
+                희망 프로그램, 점검 범위 및 작업 내용에 따라 달라집니다. 방문 전
+                전화로 상담해 주세요. 확인되지 않은 일괄 가격이나 소요 시간을
+                안내하지 않습니다.
+              </p>
+            </details>
+            <details>
+              <summary>그립 교체와 수리는 바로 가능한가요?</summary>
+              <p>
+                부품 재고와 클럽 상태, 당일 작업 일정에 따라 달라집니다. 필요한
+                작업과 클럽 모델을 알려주시면 가능 여부를 확인해 드립니다.
+              </p>
+            </details>
+            <details>
+              <summary>주차와 방문 예약은 어떻게 하나요?</summary>
+              <div className="faq-parking-highlight">
+                <strong>지하 2층·3층 무료주차</strong>
+                <p>삼정자이언츠파크 건물 지하 주차장을 이용해 주세요.</p>
+              </div>
+              <dl className="visit-preparation">
+                <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
+                <div><dt>예약</dt><dd><a href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 예약 신청</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
+              </dl>
+            </details>
+          </div>
+        </section>
+        <section className="section" id="journal" aria-labelledby="journal-title">
+          <div className="blog-list-heading" id="cases">
+            <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
+            <a href="https://blog.naver.com/yhjo0720" target="_blank" rel="noopener noreferrer">블로그 전체 글 보기 ↗</a>
+          </div>
+          <BlogPosts />
+        </section>
+        <div className="section store-location" id="visit">
+          <section className="visit-info" aria-labelledby="visit-title">
+            <p className="eyebrow">
+              <svg
+                className="ui-icon "
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              오시는 길
+            </p>
+            <h2 id="visit-title">부산 동래 바른골프피팅센터 오시는 길</h2>
+            <div className="visit-grid">
+              <div className="visit-details">
+                <dl>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    주소
+                  </dt>
+                  <dd>
+                    부산 동래구 사직북로 4, 자이언츠파크 2층 210호 (사직야구장
+                    맞은편)
+                  </dd>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path
+                        d={
+                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
+                        }
+                      ></path>
+                    </svg>
+                    문의 전화
+                  </dt>
+                  <dd>
+                    <a className="visit-phone" href="tel:050713905980">
+                      0507-1390-5980 ↗
+                    </a>
+                  </dd>
+                  <dt>
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <rect x="3" y="3" width={18} height={18} rx="4"></rect>
+                      <path d="M9 18V6h4a4 4 0 0 1 0 8H9"></path>
+                    </svg>
+                    주차 안내
+                  </dt>
+                  <dd>지하 2층 · 지하 3층 무료 주차</dd>
+                  <dt>영업시간</dt>
+                  <dd>
+                    평일 11:00 ~ 20:00
+                    <br />
+                    토·일요일 11:00 ~ 18:00
+                    <br />
+                    100% 예약제 · 상시 상담
+                  </dd>
+                </dl>
+                <p>
+                  건물 2층 210호로 방문해 주세요.
+                  <br />
+                  피팅 상담과 방문 문의는 전화로 연락해 주세요.
+                </p>
+                <div className="visit-actions">
+                  <a className="button" href="tel:050713905980">
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path
+                        d={
+                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
+                        }
+                      ></path>
+                    </svg>
+                    전화 문의 <span>↗</span>
+                  </a>
+                  <a
+                    className="direction-button kakao-direction"
+                    href={
+                      "https://map.kakao.com/link/to/%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90,35.1962645950225,129.06135929353"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <circle cx="5" cy="5" r="2"></circle>
+                      <circle cx="19" cy="19" r="2"></circle>
+                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
+                    </svg>
+                    카카오맵 길찾기 ↗
+                  </a>
+                  <a
+                    className="direction-button naver-direction"
+                    href={
+                      "https://m.map.naver.com/route.nhn?menu=route&ename=%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90&ex=129.06135929353&ey=35.1962645950225&pathType=0"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <circle cx="5" cy="5" r="2"></circle>
+                      <circle cx="19" cy="19" r="2"></circle>
+                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
+                    </svg>
+                    네이버지도 길찾기 ↗
+                  </a>
+                </div>
+              </div>
+              <div className="visit-map">
+                <div className="map-store-label">
+                  <span className="map-pin">
+                    <svg
+                      className="ui-icon "
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.6"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </span>
+                  <div>
+                    <strong>부산 동래 바른골프피팅센터</strong>
+                    <small>삼정자이언츠파크 2층 210호</small>
+                  </div>
+                </div>
+                <a
+                  className="static-store-map"
+                  href="https://map.naver.com/p/entry/place/1759569518"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="부산 동래 바른골프피팅센터 네이버 지도 열기"
+                >
+                  <img
+                    src={sitePath("assets/store-location-map.png")}
+                    width={764}
+                    height={557}
+                    loading="lazy"
+                    decoding="async"
+                    alt={
+                      "사직야구장 맞은편 자이언츠파크의 부산 동래 바른골프피팅센터 위치 약도"
+                    }
+                  />
+                  <span>이미지를 누르면 네이버 지도가 열립니다 ↗</span>
+                </a>
+                <p>
+                  삼정자이언츠파크 · 2층 210호
+                  <br />
+                  약도 이미지를 눌러 네이버 지도에서 위치와 길찾기를 확인하세요.
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
         <section className="section menu-note" id="fitting-price">
           <details className="price-details"><summary>시간·비용 안내 <span>자세히 보기 +</span></summary>
 
@@ -860,303 +1102,6 @@ export default function Page() {
           </div>
         </section>
         </div>
-        <section className="section" id="journal" aria-labelledby="journal-title">
-          <div className="blog-list-heading" id="cases">
-            <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
-            <a href="https://blog.naver.com/yhjo0720" target="_blank" rel="noopener noreferrer">블로그 전체 글 보기 ↗</a>
-          </div>
-          <BlogPosts />
-        </section>
-        <div className="section store-location" id="visit">
-          <section className="visit-info" aria-labelledby="visit-title">
-            <p className="eyebrow">
-              <svg
-                className="ui-icon "
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                <circle cx="12" cy="10" r="3"></circle>
-              </svg>
-              오시는 길
-            </p>
-            <h2 id="visit-title">부산 동래 바른골프피팅센터 오시는 길</h2>
-            <div className="visit-grid">
-              <div className="visit-details">
-                <dl>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                      <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                    주소
-                  </dt>
-                  <dd>
-                    부산 동래구 사직북로 4, 자이언츠파크 2층 210호 (사직야구장
-                    맞은편)
-                  </dd>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path
-                        d={
-                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
-                        }
-                      ></path>
-                    </svg>
-                    문의 전화
-                  </dt>
-                  <dd>
-                    <a className="visit-phone" href="tel:050713905980">
-                      0507-1390-5980 ↗
-                    </a>
-                  </dd>
-                  <dt>
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <rect x="3" y="3" width={18} height={18} rx="4"></rect>
-                      <path d="M9 18V6h4a4 4 0 0 1 0 8H9"></path>
-                    </svg>
-                    주차 안내
-                  </dt>
-                  <dd>지하 2층 · 지하 3층 무료 주차</dd>
-                  <dt>영업시간</dt>
-                  <dd>
-                    평일 11:00 ~ 20:00
-                    <br />
-                    토·일요일 11:00 ~ 18:00
-                    <br />
-                    100% 예약제 · 상시 상담
-                  </dd>
-                </dl>
-                <p>
-                  건물 2층 210호로 방문해 주세요.
-                  <br />
-                  피팅 상담과 방문 문의는 전화로 연락해 주세요.
-                </p>
-                <div className="visit-actions">
-                  <a className="button" href="tel:050713905980">
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path
-                        d={
-                          "M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 2-2 3-4 2C9 19 5 15 3 7c-1-2 0-4 2-4Z"
-                        }
-                      ></path>
-                    </svg>
-                    전화 문의 <span>↗</span>
-                  </a>
-                  <a
-                    className="direction-button kakao-direction"
-                    href={
-                      "https://map.kakao.com/link/to/%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90,35.1962645950225,129.06135929353"
-                    }
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <circle cx="5" cy="5" r="2"></circle>
-                      <circle cx="19" cy="19" r="2"></circle>
-                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
-                    </svg>
-                    카카오맵 길찾기 ↗
-                  </a>
-                  <a
-                    className="direction-button naver-direction"
-                    href={
-                      "https://m.map.naver.com/route.nhn?menu=route&ename=%EB%B0%94%EB%A5%B8%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%84%BC%ED%84%B0%20%EB%8F%99%EB%9E%98%EC%A0%90&ex=129.06135929353&ey=35.1962645950225&pathType=0"
-                    }
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <circle cx="5" cy="5" r="2"></circle>
-                      <circle cx="19" cy="19" r="2"></circle>
-                      <path d="M7 5h9a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h9"></path>
-                    </svg>
-                    네이버지도 길찾기 ↗
-                  </a>
-                </div>
-              </div>
-              <div className="visit-map">
-                <div className="map-store-label">
-                  <span className="map-pin">
-                    <svg
-                      className="ui-icon "
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      strokeWidth="1.6"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      aria-hidden="true"
-                      focusable="false"
-                    >
-                      <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"></path>
-                      <circle cx="12" cy="10" r="3"></circle>
-                    </svg>
-                  </span>
-                  <div>
-                    <strong>부산 동래 바른골프피팅센터</strong>
-                    <small>삼정자이언츠파크 2층 210호</small>
-                  </div>
-                </div>
-                <a
-                  className="static-store-map"
-                  href="https://map.naver.com/p/entry/place/1759569518"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label="부산 동래 바른골프피팅센터 네이버 지도 열기"
-                >
-                  <img
-                    src={sitePath("assets/store-location-map.png")}
-                    width={764}
-                    height={557}
-                    loading="lazy"
-                    decoding="async"
-                    alt={
-                      "사직야구장 맞은편 자이언츠파크의 부산 동래 바른골프피팅센터 위치 약도"
-                    }
-                  />
-                  <span>이미지를 누르면 네이버 지도가 열립니다 ↗</span>
-                </a>
-                <p>
-                  삼정자이언츠파크 · 2층 210호
-                  <br />
-                  약도 이미지를 눌러 네이버 지도에서 위치와 길찾기를 확인하세요.
-                </p>
-              </div>
-            </div>
-          </section>
-        </div>
-        <section className="section fitting-faq" id="faq">
-          <div>
-
-            <h2>피팅이 처음이라면.</h2>
-            <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
-          </div>
-          <div className="faq-list">
-            <details>
-              <summary>초보자도 피팅이 필요한가요?</summary>
-              <p>
-                네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
-                키와 체격, 근력 등 신체 조건에 맞는 길이·무게·강도의 클럽으로
-                시작하면 편안하게 기본 동작을 익히는 데 도움이 됩니다.
-              </p>
-              <p>
-                몸에 맞지 않는 클럽을 사용하면 클럽의 문제를 자신의 스윙 탓으로
-                생각하기 쉽습니다. 클럽에 억지로 몸을 맞추다 보면 불필요한 보상
-                동작이 습관이 되거나, 연습한 만큼 실력이 늘지 않아 배우는 데
-                더 많은 시간이 걸릴 수 있습니다.
-              </p>
-              <p>
-                그래서 입문 단계에서도 클럽이 내 몸에 맞는지 먼저 확인하는 것이
-                중요합니다. 피팅은 숙련된 골퍼만을 위한 과정이 아닙니다.
-                처음부터 나에게 맞는 클럽으로 올바른 스윙을 배울 수 있도록,
-                사용 중이거나 구매를 고민하는 클럽을 함께 점검해 보세요.
-              </p>
-            </details>
-            <details>
-              <summary>방문할 때 무엇을 가져가면 좋나요?</summary>
-              <p className="visit-preparation-title"><strong>상담받을 클럽을 꼭 가져와 주세요.</strong></p>
-              <dl className="visit-preparation">
-                <div><dt>클럽</dt><dd>드라이버 피팅은 <strong>사용 중인 드라이버</strong>, 아이언 피팅은 <strong>사용 중인 아이언</strong>을 준비해 주세요. 전체 클럽 구성을 점검받으실 경우 <strong>골프백 전체</strong>를 가져오시면 됩니다.</dd></div>
-                <div><dt>장갑</dt><dd>평소 사용하는 골프 장갑을 준비해 주세요.</dd></div>
-                <div><dt>골프화</dt><dd>평소 착용하는 골프화를 준비해 주세요.</dd></div>
-              </dl>
-              <p>아직 클럽이 없는 입문자는 예약 시 말씀해 주세요.</p>
-            </details>
-            <details>
-              <summary>피팅 비용과 시간은 얼마나 걸리나요?</summary>
-              <p>
-                희망 프로그램, 점검 범위 및 작업 내용에 따라 달라집니다. 방문 전
-                전화로 상담해 주세요. 확인되지 않은 일괄 가격이나 소요 시간을
-                안내하지 않습니다.
-              </p>
-            </details>
-            <details>
-              <summary>그립 교체와 수리는 바로 가능한가요?</summary>
-              <p>
-                부품 재고와 클럽 상태, 당일 작업 일정에 따라 달라집니다. 필요한
-                작업과 클럽 모델을 알려주시면 가능 여부를 확인해 드립니다.
-              </p>
-            </details>
-            <details>
-              <summary>주차와 방문 예약은 어떻게 하나요?</summary>
-              <div className="faq-parking-highlight">
-                <strong>지하 2층·3층 무료주차</strong>
-                <p>삼정자이언츠파크 건물 지하 주차장을 이용해 주세요.</p>
-              </div>
-              <dl className="visit-preparation">
-                <div><dt>매장</dt><dd>사직야구장 맞은편, <strong>삼정자이언츠파크 2층 210호</strong>입니다.</dd></div>
-                <div><dt>예약</dt><dd><a href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 예약 신청</a> 또는 <a href="tel:050713905980">0507-1390-5980</a>으로 희망 일정을 알려 주세요. 매장 확인 후 방문 일정이 확정됩니다.</dd></div>
-              </dl>
-            </details>
-          </div>
-        </section>
         <section className="section menu-note booking-summary" id="booking" aria-labelledby="booking-guide-title">
           <div id="contact"><h2 id="booking-guide-title">시타 및 피팅 예약</h2><p>희망 일시와 품목을 남겨 주세요. 매장 확인 후 방문 일정이 확정됩니다.</p></div>
           <a className="button" href="#consult">예약 신청하기 ↗</a>
