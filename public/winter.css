@@ -303,3 +303,8 @@ body a.naver-reservation-button:hover { background:#02ad4e; border-color:#02ad4e
 body a.naver-reservation-button:focus-visible { outline:3px solid #176e40; outline-offset:3px; }
 body .faq-list a.naver-reservation-button { padding:6px 12px; margin:3px 4px 3px 0; font-size:14px; }
 @media(max-width:700px){body .mobile-contact>a.naver-reservation-button{display:flex;border:0;border-radius:0;padding:8px 2px;min-height:60px;height:60px;font-size:14px}}
+
+/* A clearly visible action for loading more blog posts. */
+body #journal .blog-more { display:block; width:260px; max-width:100%; min-height:54px; margin:18px auto 0; padding:14px 28px; border:1px solid #214b49; border-radius:10px; background:#214b49; color:#fff; font-size:17px; font-weight:700; line-height:1.4; box-shadow:0 5px 14px #214b4926; cursor:pointer; transition:background .2s ease,box-shadow .2s ease; }
+body #journal .blog-more:hover { background:#173c3a; box-shadow:0 7px 18px #214b4933; }
+body #journal .blog-more:focus-visible { outline:3px solid #b3a181; outline-offset:4px; }
