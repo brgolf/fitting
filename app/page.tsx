@@ -67,7 +67,7 @@ export default function Page() {
       <script type="application/ld+json">
         {JSON.stringify(business).replace(/</g, "\\u003c")}
       </script>
-      <PageStyles navigation planning />
+      <PageStyles navigation planning winter />
       <HomeHeader />
       <main>
         <section className="hero" id="home">
@@ -82,7 +82,7 @@ export default function Page() {
           </div>
           <div className="hero-copy">
             <div className="hero-intro">
-              <p className="eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
+              <p className="eyebrow">겨울, 다음 라운드를 준비할 시간</p>
               <p className="studio-name">부산 동래 바른골프피팅센터</p>
               <p className="hero-domain">www.busanfitting.com</p>
               <h1>
@@ -116,9 +116,7 @@ export default function Page() {
               </div>
             </div>
             <p className="lead">
-              스윙 분석부터 샤프트·헤드 최적 조합까지.
-              <br />
-              정밀한 데이터로 당신에게 맞는 클럽을 찾습니다.
+              내 스윙에 맞는 클럽을, 데이터로 찾습니다.
             </p>
             <a className="button" href="tel:050713905980">
               전화 상담 연결하기 <span>↗</span>
@@ -174,115 +172,22 @@ export default function Page() {
             </span>
             <span>↗</span>
           </a>
-          <div className="service-contact-actions">
-            <a className="button mobile-hero-call" href="tel:050713905980">전화 상담 연결하기 <span aria-hidden="true">↗</span></a>
-            <a className="naver-booking" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
-            <a className="kakao-chat" id="floating-contact" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
-          </div>
+
         </div>
-        <section className="about section" id="about">
-          <div className="philosophy-visual">
-            <p className="eyebrow">
-              <svg
-                className="ui-icon "
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.6"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M20 3C9 2 3 7 4 14c1 6 7 8 12 3 4-4 4-9 4-14ZM5 20 16 8"></path>
-              </svg>
-              피팅 철학
-            </p>
-            <figure className="philosophy-model-kit">
-              <div className="philosophy-artwork">
-                <img
-                  src={sitePath("assets/philosophy-thinking.png")}
-                  alt="턱에 손을 대고 생각하는 골퍼와 골프 장비 모델 키트"
-                  fetchPriority="high"
-                  decoding="async"
-                />
-                <span
-                  className="philosophy-head-cover"
-                  aria-hidden="true"
-                ></span>
-                <img
-                  className="philosophy-head-motion"
-                  aria-hidden="true"
-                  src={sitePath("assets/philosophy-thinking.png")}
-                  alt=""
-                  fetchPriority="high"
-                  decoding="async"
-                />
-              </div>
-            </figure>
-          </div>
-          <div>
-            <h2>
-              클럽을 바꾸기 전에,
-              <br />
-              <span>당신을 먼저 이해합니다.</span>
-            </h2>
-            <p>같은 클럽도 누구의 손에 쥐어지느냐에 따라 달라집니다.</p>
-            <div className="measurement-benefit">
-              <h3>서로 다른 방식으로, 한 단계 더 세밀하게.</h3>
-              <p>FlightScope와 QED의 측정 데이터를 함께 살펴 스윙과 샷의 특성을 분석하고, 고객님께 맞는 클럽 조합을 찾아드립니다.</p>
-            </div>
-            <div className="measurement-methods" aria-label="장비 측정 방식">
-              <article className="measurement-card">
-                <div
-                  className={
-                    "method-logo equipment-brand equipment-brand-flightscope"
-                  }
-                >
-                  <span className="flightscope-logo-window">
-                    <img
-                      src={sitePath("assets/flightscope-official-brand.png")}
-                      alt="FlightScope"
-                      width={600}
-                      height={200}
-                    />
-                  </span>
-                </div>
-                <h3>도플러 레이더 기반</h3>
-                <p>
-                  도플러 레이더로 공을 추적해 속도와 탄도를 분석합니다.
-                </p>
-              </article>
-              <article className="measurement-card">
-                <div className="method-logo equipment-brand equipment-brand-qed">
-                  <img
-                    src={sitePath("assets/qed-brand-supplied.png")}
-                    alt="QED"
-                    width={447}
-                    height={447}
-                  />
-                </div>
-                <h3>초고속 카메라 기반</h3>
-                <p>
-                  두 대의 고속 카메라로 타격 순간의 공과 클럽을 분석합니다.
-                </p>
-              </article>
-            </div>
-          </div>
-        </section>
         <div className="consultation-process">
         <div className="section menu-note" id="fitter">
           <div className="fitter-copy">
 
             <h2>클럽의 고민을 함께 살펴봅니다.</h2>
             <p>
-              현재 클럽의 불편함을 알려 주세요. 스윙과 클럽 상태를 확인해 피팅 방향을 안내합니다.
+              스윙을 보고, 데이터를 읽고, 나에게 맞게.
             </p>
             <a href="tel:050713905980">피팅 상담 문의 0507-1390-5980 ↗</a>
           </div>
 
         </div>
         <section className="process section" id="process">
+          <details className="process-details"><summary>피팅 과정 <span>자세히 보기 +</span></summary>
           <div>
             <p className="eyebrow">
               <svg
@@ -408,6 +313,7 @@ export default function Page() {
               </div>
             </li>
           </ol>
+          </details>
         </section>
           <figure className="fitter-swing">
             <img
@@ -419,6 +325,95 @@ export default function Page() {
             />
           </figure>
         </div>
+        <section className="about section" id="about">
+          <div className="philosophy-visual">
+            <p className="eyebrow">
+              <svg
+                className="ui-icon "
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M20 3C9 2 3 7 4 14c1 6 7 8 12 3 4-4 4-9 4-14ZM5 20 16 8"></path>
+              </svg>
+              피팅 철학
+            </p>
+            <figure className="philosophy-model-kit">
+              <div className="philosophy-artwork">
+                <img
+                  src={sitePath("assets/philosophy-thinking.png")}
+                  alt="턱에 손을 대고 생각하는 골퍼와 골프 장비 모델 키트"
+                  fetchPriority="high"
+                  decoding="async"
+                />
+                <span
+                  className="philosophy-head-cover"
+                  aria-hidden="true"
+                ></span>
+                <img
+                  className="philosophy-head-motion"
+                  aria-hidden="true"
+                  src={sitePath("assets/philosophy-thinking.png")}
+                  alt=""
+                  fetchPriority="high"
+                  decoding="async"
+                />
+              </div>
+            </figure>
+          </div>
+          <div>
+            <h2>
+              클럽을 바꾸기 전에,
+              <br />
+              <span>당신을 먼저 이해합니다.</span>
+            </h2>
+            <div className="measurement-benefit">
+              <h3>서로 다른 방식으로, 한 단계 더 세밀하게.</h3>
+              <p>FlightScope와 QED. 서로 다른 두 시선으로 스윙을 분석합니다.</p>
+            </div>
+            <div className="measurement-methods" aria-label="장비 측정 방식">
+              <article className="measurement-card">
+                <div
+                  className={
+                    "method-logo equipment-brand equipment-brand-flightscope"
+                  }
+                >
+                  <span className="flightscope-logo-window">
+                    <img
+                      src={sitePath("assets/flightscope-official-brand.png")}
+                      alt="FlightScope"
+                      width={600}
+                      height={200}
+                    />
+                  </span>
+                </div>
+                <h3>도플러 레이더 기반</h3>
+                <p>
+                  도플러 레이더로 공을 추적해 속도와 탄도를 분석합니다.
+                </p>
+              </article>
+              <article className="measurement-card">
+                <div className="method-logo equipment-brand equipment-brand-qed">
+                  <img
+                    src={sitePath("assets/qed-brand-supplied.png")}
+                    alt="QED"
+                    width={447}
+                    height={447}
+                  />
+                </div>
+                <h3>초고속 카메라 기반</h3>
+                <p>
+                  두 대의 고속 카메라로 타격 순간의 공과 클럽을 분석합니다.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
         <div className="fitting-services">
           <section className="section" id="programs" aria-labelledby="programs-title">
             <div className="section-top">
@@ -473,7 +468,7 @@ export default function Page() {
                   드라이버 피팅
                 </h3>
                 <p>
-                  드라이버·우드·유틸리티의 탄도와 스핀, 방향성의 균형을 찾습니다.
+                  탄도·스핀·방향성의 균형을 찾습니다.
                 </p>
               </a>
               <a className="card" href="#consult" data-program="아이언 피팅">
@@ -587,7 +582,7 @@ export default function Page() {
                   <p className="service-concern">샤프트 교체나 수리가 필요하다면</p>
                   <h3>클럽 점검 &amp; 수리 상담</h3>
                   <p>
-                    클럽 상태를 점검해 샤프트 교체·세팅 조정 등 필요한 작업을 안내합니다.
+                    클럽 상태에 맞는 수리와 세팅을 안내합니다.
                   </p>
                   <a href="tel:050713905980">클럽 상태 상담 ↗</a>
                 </div>
@@ -599,7 +594,7 @@ export default function Page() {
             </p>
           </section>
           <aside className="service-guidance" aria-labelledby="service-guidance-title">
-            <div><h3 id="service-guidance-title">어떤 피팅이 필요한지 모르셔도 괜찮습니다.</h3><p>현재 사용하는 클럽과 불편한 점을 알려주시면 상담 방향을 안내해 드립니다.</p></div>
+            <div><h3 id="service-guidance-title">무엇부터 할지 고민이라면.</h3><p>클럽과 고민만 알려 주세요. 함께 방향을 찾겠습니다.</p></div>
             <div className="service-guidance-actions">
               <a className="button guidance-phone" href="tel:050713905980">내 클럽 전화 상담 ↗</a>
               <a className="button" href="#consult" aria-haspopup="dialog" aria-controls="booking-dialog">방문 상담 예약 ↗</a>
@@ -608,6 +603,7 @@ export default function Page() {
         </div>
 
         <section className="section menu-note" id="fitting-price">
+          <details className="price-details"><summary>시간·비용 안내 <span>자세히 보기 +</span></summary>
 
           <h2>소요 시간 · 비용 안내</h2>
           <div className="info-columns">
@@ -627,6 +623,7 @@ export default function Page() {
             </article>
           </div>
           <a href="tel:050713905980">시간과 비용 전화 문의 ↗</a>
+          </details>
         </section>
         <div className="studio-products">
         <section
@@ -1102,7 +1099,7 @@ export default function Page() {
             <p>방문 전에 궁금한 내용을 확인해 보세요.</p>
           </div>
           <div className="faq-list">
-            <details open>
+            <details>
               <summary>초보자도 피팅이 필요한가요?</summary>
               <p>
                 네, 골프를 처음 시작하시는 분도 피팅 상담을 받으실 수 있습니다.
@@ -1165,19 +1162,8 @@ export default function Page() {
           <a className="button" href="#consult">예약 신청하기 ↗</a>
         </section>
         <section className="section news-section" id="news">
-          <p className="eyebrow">매장 소식</p>
-          <h2>소식</h2>
-          <details>
-            <summary>
-              홈페이지 메뉴 개편 안내 <small>2026.10.30</small>
-            </summary>
-            <p>
-              센터 소개, 피팅 안내, 제품 안내, 피팅 사례, 예약·상담, 소식의 여섯
-              메뉴에서 필요한 정보를 찾아볼 수 있습니다.
-            </p>
-          </details>
-          <p>진행 중인 이벤트는 등록되어 있지 않습니다.</p>
-          <a href="#journal">센터 이야기 보기 ↗</a>
+          <h2>매장의 새로운 이야기.</h2>
+          <a href="#journal">피팅 사례와 블로그 보기 ↗</a>
         </section>
       </main>
       <footer className="business-footer">

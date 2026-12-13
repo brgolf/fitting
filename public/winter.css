@@ -1,0 +1,118 @@
+/* Winter studio: snow white, pearl grey, silver, and deep evergreen. */
+:root { --paper:#f7f9fb; --ink:#193d3c; --muted:#566a73; --green:#214b49; --lime:#54717c; }
+body { background:#f7f9fb; color:#193d3c; }
+body header { background:#f7f9fbf2; border-color:#d7e1e6; }
+body .hero { background:radial-gradient(ellipse at 85% 5%,#dbe7ed80,transparent 60%),linear-gradient(145deg,#fafcfd,#edf3f6); position:relative; }
+body .hero .hero-intro>.eyebrow { color:#54717c; letter-spacing:.6px; font-weight:600; }
+body .hero h1,body .hero h1 em { color:#193d3c; }
+body .hero-storefront { border-color:#c7d6df; border-radius:14px; box-shadow:0 12px 35px #2b4b6020; }
+body .hero .booking-preview { background:#ffffffb8; border-color:#cddbe3; }
+body .hero-copy>.hero-map { background:#ffffff9c; border-color:#d3dfe5; }
+body .service-strip { grid-template-columns:repeat(4,minmax(0,1fr)); background:#edf3f6; border-color:#cddbe3; }
+body .service-strip>.first-visit-link { background:#e2ecef; }
+body .service-strip>a { border-color:#cddbe3; }
+body .service-strip>a:hover { background:#dfe9ee; }
+body .button,body .booking-preview>.button { background:#214b49; color:#fff; border-color:#214b49; }
+body .button:hover { background:#173c3a; }
+body .hero-copy>.button { background:#e1e9ed; color:#193d3c; }
+body .about,body .studio,body #journal,body .product-guide,body .news-section { background:#f7f9fb; }
+body .about h2 span { color:#69818a; }
+body .measurement-card { border-color:#d1dee5; border-top-color:#aabfc9; background:#fff; }
+body .fitting-services>#programs { background:#eff4f6; border-color:#d3dfe5; border-top-color:#78959e; }
+body .fitting-services>#care { background:#f1f4f5; border-color:#d3dfe5; border-top-color:#a0b1bb; }
+body .service-guidance { background:#e8f0f2; border-color:#cbdde1; }
+body .fitting-services :is(.card,.care-grid article),body #products .product-guide-grid article { border-color:#d6e1e7; background:#fff; }
+body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#eef2f4; }
+body .consultation-process { padding-block:36px; }
+body .consultation-process #process { padding:16px 20px; background:#edf3f6; border-color:#cddce3; }
+body .consultation-process .fitter-copy h2 { font-size:clamp(28px,3vw,40px); }
+body .consultation-process>.fitter-swing { overflow:hidden; border:1px solid #cbd9df; border-radius:14px; padding:0; box-shadow:0 14px 35px #2d4e5b12; }
+body .consultation-process>.fitter-swing img { display:block; width:100%; height:auto; }
+.process-details,.price-details { margin:0; }
+.process-details>summary,.price-details>summary { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:10px 0; font-size:18px; font-weight:650; color:#193d3c; list-style:none; cursor:pointer; }
+.process-details>summary::-webkit-details-marker,.price-details>summary::-webkit-details-marker { display:none; }
+.process-details>summary>span,.price-details>summary>span { color:#607d88; font-size:13px; font-weight:400; white-space:nowrap; }
+body .process-details>div { display:none; }
+body .process-details ol { margin-top:18px; }
+body #fitting-price { background:#edf3f6; padding-block:18px; }
+body .price-details>h2 { display:none; }
+body .price-details .info-columns { margin-top:18px; }
+body #faq { background:#eef3f6; border-top:1px solid #d3dfe5; }
+body .faq-list details { border-color:#cfdee5; }
+body .faq-list details[open] { background:#fff; border-color:#c4d7df; }
+body .faq-list details>summary { color:#214b49; }
+body .faq-parking-highlight { background:#edf3f6; border-left-color:#78959e; }
+body .visit-info,body .visit-map { background:#eff4f6; border-color:#d5e0e5; }
+body .booking-summary { background:#e7eff2; border-color:#c8d8df; }
+body .business-footer { background:#e7edf1; border-color:#cbd8df; }
+body .business-details p,body .business-details small,body .legal-links a { color:#526b76; }
+body .philosophy-head-motion { animation:none; }
+body .section h2 { max-width:100%; }
+body .hero { min-height:calc(100svh - 152px); }
+@media(max-width:700px){
+ body .hero { min-height:0; padding:22px 5% 18px; gap:12px; }
+ body .hero .hero-intro>.eyebrow { font-size:12px; line-height:1.5; margin-bottom:8px; }
+ body .hero .hero-intro>.studio-name { font-size:12px; line-height:1.5; }
+ body .hero .hero-intro>.hero-domain { font-size:11px; margin-bottom:8px; color:#607b87; }
+ body .hero-copy h1 { font-size:clamp(24px,6.4vw,31px); line-height:1.2; letter-spacing:-1px; }
+ body .hero-copy .lead { font-size:15px; margin:0; }
+ body .hero-copy .hero-hours { font-size:12px; line-height:1.5; }
+ body .hero .booking-preview { padding:10px 12px; border-radius:9px; }
+ body .hero .booking-preview>.eyebrow { display:none; }
+ body .hero .booking-preview>.button { margin:0; min-height:46px; }
+ body .hero-storefront { height:170px; }
+ body .hero-copy>.hero-map { padding:6px; border-radius:9px; }
+ body .hero-copy>.hero-map img { width:62px; height:44px; }
+ body .hero-copy>.hero-map span { display:none; }
+ body .service-strip { min-height:54px; padding-inline:5%; }
+ body .service-strip>a { min-height:54px; padding:7px 5px; }
+ body .service-strip>a>span:first-of-type { font-size:12px; line-height:1.4; }
+ body .consultation-process { display:grid; grid-template-columns:minmax(0,1fr); grid-template-areas:"intro" "video" "steps"; gap:16px; padding:30px 5%; }
+ body .consultation-process #fitter h2 { font-size:27px; margin:0 0 8px; }
+ body main .consultation-process #fitter p { font-size:15px; line-height:1.6; margin:0 0 10px; }
+ body .consultation-process #fitter a { font-size:14px; }
+ body .consultation-process>.fitter-swing { width:100%; max-width:none; height:auto; aspect-ratio:1; }
+ body .consultation-process>.fitter-swing img { height:100%; object-fit:cover; }
+ body .consultation-process #process { padding:10px 14px; border-radius:9px; }
+ body .consultation-process #process ol { grid-template-columns:1fr; gap:10px; }
+ body .consultation-process #process li { padding:10px 0; }
+ body .about { padding-block:30px; gap:16px 12px; }
+ body .about>div:last-child>h2 { font-size:23px; }
+ body .about .measurement-benefit h3 { font-size:19px; }
+ body .about .measurement-benefit p { font-size:15px; }
+ body .about .measurement-card { min-height:0; padding:12px; }
+ body .about .measurement-methods { margin-top:0; }
+ body .fitting-services { padding-block:24px; gap:16px; }
+ body .fitting-services>.section { padding:14px; }
+ body .fitting-services .section-top h2 { font-size:25px; }
+ body .fitting-services .section-top>p { display:none; }
+ body .fitting-services .card { grid-template-columns:100px minmax(0,1fr); align-content:center; gap:8px 12px; }
+ body .fitting-services .card .program-photo { grid-row:1 / 3; height:124px; }
+ body .fitting-services .card>p:not(.service-concern) { display:none; }
+ body .fitting-services .card h3 { font-size:20px; }
+ body #care.fitting-care .care-grid article>.care-photo-crop { height:124px; }
+ body #care.fitting-care .care-grid article>div:last-child>p:not(.service-concern) { display:none; }
+ body .fitting-services .section p.service-concern { font-size:14px; font-weight:400; color:#637983; }
+ body #care.fitting-care p.care-note { font-size:13px; line-height:1.55; }
+ body .service-guidance { padding:16px; gap:12px; }
+ body .service-guidance h3 { font-size:22px; }
+ body .service-guidance p { font-size:14px; }
+ body .section:not(.hero) { padding-top:30px; padding-bottom:30px; }
+ body .studio-products { padding-block:24px; gap:26px; }
+ body .studio-products>.section { padding-block:0; }
+ body #studio .section-top>p,body #products>p:not(.eyebrow),body #studio .studio-equipment-details { display:none; }
+ body #studio .studio-item h3 { font-size:14px; }
+ body #journal .blog-post h3 { font-size:16px; line-height:1.5; }
+ body #journal .blog-list-heading p { display:none; }
+ body #journal .blog-post { padding:12px 0; }
+ body #journal .blog-post-thumb { width:72px; height:62px; border-radius:6px; }
+ body #journal .blog-post { grid-template-columns:72px minmax(0,1fr) 12px; }
+ body .fitting-faq { padding-inline:5%; }
+ body .faq-list details>summary { font-size:16px; }
+ body .business-details p { font-size:12px; line-height:1.65; }
+ body .news-section { padding-block:24px; }
+ body .mobile-contact { border-color:#becfd8; box-shadow:0 -4px 18px #244e5b12; }
+ body .mobile-contact>.mobile-reservation { background:#214b49; }
+ body .mobile-contact>.mobile-phone { background:#e8f0f4; color:#214b49; }
+}
+@media(prefers-reduced-motion:reduce){.hero-storefront img{animation:none;transform:none}}

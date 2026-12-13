@@ -3,9 +3,11 @@ import { sitePath } from "@/lib/site-path";
 export function PageStyles({
   navigation,
   planning,
+  winter,
 }: {
   navigation?: boolean;
   planning?: boolean;
+  winter?: boolean;
 }) {
   return (
     <>
@@ -44,6 +46,7 @@ export function PageStyles({
         href={sitePath("interactions.css")}
         precedence="site"
       />
+      {winter && <link rel="stylesheet" href={sitePath("winter.css")} precedence="site" />}
     </>
   );
 }
