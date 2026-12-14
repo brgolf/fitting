@@ -1,0 +1,15 @@
+# Naver visitor reviews
+
+Source: https://m.place.naver.com/place/1759569518/review/visitor
+
+The site displays the complete public visitor-review snapshot from `reviews.json` through `components/CustomerReviews.tsx`. It includes the main review list and the separate keyword/rating list. The initial 2026-12-14 snapshot has 85 main entries and 61 keyword entries (146 total). The header's 161 total includes a different review category; do not substitute it for the two visitor-list counts. Customer images, profile images, profile URLs, and merchant replies are excluded. Displayed nicknames are masked. No aggregate rating or star rating is inferred.
+
+A daily 09:00 Asia/Seoul device-only Codex automation was created in this chat, id `b003d96d-4aa1-4750-b390-1b4ed8bcd359`. The computer must be awake and Codex available. This is not a GitHub-hosted scheduled scraper: server requests currently return HTTP 429. Do not bypass restrictions with proxies or hidden APIs. The existing daily blog Actions workflow is independent.
+
+## Refresh workflow
+
+1. Open the source with CUA and inspect the current page. Read the count above the main review list and the count of the separate keyword/rating list. Use normal public UI controls to load all main entries via `펼쳐서 더보기`, expand the keyword/rating group via `펼쳐보기`, and load all of those entries too. After every load, verify the increased DOM item count and reacquire controls if rerendering invalidates them. Stop on CAPTCHA, authentication requirement, or access restriction; preserve the previous snapshot and report failure.
+2. Extract only rendered review data. Verified selectors on 2026-12-14: review item `li.place_apply_pui`, nickname `.pui__NMi-Dp`, first `time` and adjacent accessible full date, customer body `[data-pui-click-code="rvshowmore"]`, keyword list `[data-pui-click-code="keywordmore"] li`. Never inspect hidden application state or fetch private endpoints. Merchant replies must not become customer text. Empty bodies are valid; preserve selected keywords. Verify selectors against visible text if the site changes.
+3. Export `{checkedAt:"YYYY-MM-DD", counts:{text:<main count>,keyword:<keyword count>}, reviews:[{author,date:"YYYY-MM-DD",text,keywords:[],type:"text"|"keyword"}]}`. Preserve the original text, including spelling and line breaks. Keep each source list's newest-first order. Check all item counts. Do not claim a partial import is complete. Do not merge partial data over a complete snapshot or silently drop reviews.
+4. Run `node scripts/import-reviews.mjs <export.json>`. It validates full counts, duplicate records and public-only fields before replacing `reviews.json`. To verify byte-for-byte text transfer, normalize the browser-export date strings and compare JSON hashes against the imported public fields.
+5. If the public fields have not changed, do not commit a date-only update. Otherwise run `node --test tests/*.test.mjs` and `node node_modules/next/dist/bin/next build`, then stage only `reviews.json`, commit and push main. Preserve unrelated user edits. Publishing review updates was authorized by the user. Report only failures or required user action.

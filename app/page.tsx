@@ -4,6 +4,7 @@ import { sitePath } from "@/lib/site-path";
 import { HomeHeader } from "@/components/HomeHeader";
 import { PhotoDialog } from "@/components/PhotoDialog";
 import { BlogPosts } from "@/components/BlogPosts";
+import { CustomerReviews } from "@/components/CustomerReviews";
 import { primarySiteUrl } from "@/lib/seo";
 
 const title = "부산 동래 바른골프피팅센터 | 정밀 골프 피팅·시타 예약";
@@ -832,6 +833,7 @@ export default function Page() {
             </details>
           </div>
         </section>
+        <CustomerReviews />
         <section className="section" id="journal" aria-labelledby="journal-title">
           <div className="blog-list-heading" id="cases">
             <div><h2 id="journal-title">피팅 사례 · 블로그</h2><p>매장의 피팅 이야기와 클럽·샤프트·그립 소식을 만나보세요.</p></div>
