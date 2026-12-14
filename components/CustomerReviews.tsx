@@ -34,7 +34,7 @@ export function CustomerReviews() {
             </div>}
             {review.text.length > 170 ? (
               <details className="review-full-text">
-                <summary><span>{review.text.slice(0, 170)}…</span><small>후기 전문 읽기 +</small></summary>
+                <summary><span>{review.text.slice(0, 170)}…</span><small>더보기</small></summary>
                 <p>{review.text}</p>
               </details>
             ) : review.text ? <p className="review-text">{review.text}</p> : <p className="review-keyword-label">고객이 선택한 방문 키워드</p>}
