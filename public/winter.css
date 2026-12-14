@@ -594,3 +594,9 @@ body .fitting-room-hero h1 { color:#fff; }
  .fitting-room-hero .static-golf-background img { position:absolute; top:23%; right:0; width:165%; height:auto; max-width:none; object-fit:contain; object-position:center; mask-image:linear-gradient(to bottom,transparent,#000 8%,#000 88%,transparent); }
  .fitting-room-hero::before { background:linear-gradient(180deg,#080e0bf2 0%,#080e0bbb 25%,#080e0b15 45%,#080e0b30 62%,#080e0bf0 85%,#080e0b); }
 }
+
+/* Improve mobile description contrast without adding a separate text box. */
+@media(max-width:700px){
+ body .fitting-room-hero .cinematic-description { position:relative; color:#f5f7f2; font-size:14px; font-weight:500; line-height:1.85; text-shadow:0 1px 5px #000,0 2px 12px #000a; background:transparent; padding:0; }
+ .fitting-room-hero::before { background:linear-gradient(180deg,#080e0bfa 0%,#080e0bed 29%,#080e0bbd 43%,#080e0b18 60%,#080e0bf0 85%,#080e0b); }
+}

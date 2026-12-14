@@ -84,3 +84,6 @@ body .fitting-room-hero .cinematic-hours { border-color:#a4b58b35; }
 body .business-footer { background:#1e2a21; color:#c6d0bd; border-color:#71865b40; }
 body .business-footer .logo,body .business-footer .logo span,body .business-footer strong { color:#eff4e9; }
 body .business-footer .business-details p,body .business-footer small,body .business-footer a { color:#bcc9af; }
+
+body .button.kakao-consult-button { background:#fee500; border-color:#fee500; color:#191600; }
+body .button.kakao-consult-button:hover { background:#f0d800; border-color:#f0d800; color:#191600; }

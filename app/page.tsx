@@ -1095,6 +1095,7 @@ export default function Page() {
           <div className="booking-contact-actions">
             <a className="button naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 ↗</a>
             <a className="button" href="tel:050713905980">전화 상담 · 0507-1390-5980 ↗</a>
+            <a className="button kakao-consult-button" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 ↗</a>
           </div>
         </section>
       </main>
