@@ -34,6 +34,17 @@ body .faq-list details[open] { background:#ffffffd9; border-color:#b8c99f; }
 body .faq-list details>summary { color:#344b3d; }
 body .faq-parking-highlight { background:#dfe9d2; border-left-color:#91a675; }
 body #journal .blog-post { border-color:#d0dac5; }
+body #journal { padding-top:22px; padding-bottom:22px; }
+body #journal .blog-post-list { grid-template-columns:minmax(0,1fr); gap:0; }
+body #journal .blog-post { grid-template-columns:88px minmax(0,1fr) 16px; gap:14px; padding:10px 0; }
+body #journal .blog-post-thumb { width:88px; height:66px; }
+body #journal .blog-post h3 { font-size:16px; line-height:1.5; -webkit-line-clamp:2; }
+@media(max-width:600px) {
+ body #journal .blog-post { grid-template-columns:64px minmax(0,1fr) 12px; gap:10px; padding:9px 0; }
+ body #journal .blog-post-thumb { width:64px; height:54px; }
+ body #journal .blog-post h3 { font-size:14px; }
+ body #journal .blog-post time { font-size:11px; margin-bottom:3px; }
+}
 body #journal .blog-post h3 { color:#344b3d; }
 body #journal .blog-post time,body .blog-count { color:#818c78; }
 body #journal .blog-more { background:#344b3d; border-color:#344b3d; color:#fff; box-shadow:0 5px 14px #344b3d21; }

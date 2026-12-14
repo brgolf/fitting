@@ -2,9 +2,10 @@
 import { useState } from "react";
 import posts from "@/blog-posts.json";
 import { sitePath } from "@/lib/site-path";
+const PREVIEW_COUNT = 5;
 
 export function BlogPosts() {
-  const [visible, setVisible] = useState(4);
+  const [visible, setVisible] = useState(PREVIEW_COUNT);
   return (
     <><div className="blog-post-list" id="journal-posts">
       {posts.map(({ title, url, date, image }, index) => (
@@ -35,7 +36,7 @@ export function BlogPosts() {
         </a>
       ))}
     </div>
-    {posts.length > 4 && <><button type="button" className="blog-more" aria-controls="journal-posts" aria-expanded={visible >= posts.length} onClick={() => setVisible(count => count >= posts.length ? 4 : posts.length)}>{visible >= posts.length ? '접기 −' : `전체 ${posts.length}개 글 보기 +`}</button></>}
+    {posts.length > PREVIEW_COUNT && <><button type="button" className="blog-more" aria-controls="journal-posts" aria-expanded={visible >= posts.length} onClick={() => setVisible(count => count >= posts.length ? PREVIEW_COUNT : posts.length)}>{visible >= posts.length ? '접기 −' : `전체 ${posts.length}개 글 보기 +`}</button></>}
     </>
   );
 }
