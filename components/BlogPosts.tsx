@@ -2,7 +2,7 @@
 import { useState } from "react";
 import posts from "@/blog-posts.json";
 import { sitePath } from "@/lib/site-path";
-const PREVIEW_COUNT = 6;
+const PREVIEW_COUNT = 12;
 
 export function BlogPosts() {
   const [visible, setVisible] = useState(PREVIEW_COUNT);
