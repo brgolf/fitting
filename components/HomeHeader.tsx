@@ -89,7 +89,7 @@ export function HomeHeader() {
             <a href="#faq">자주 묻는 질문</a>
           </div>
         </details>
-        <a className="nav-blog-direct" href="#reviews">고객 후기</a>
+        <a className="nav-blog-direct nav-reviews-direct" href="#reviews">고객 후기</a>
         <a className="nav-blog-direct" href="#journal">피팅사례 · 블로그</a>
         <a className="nav-blog-direct" href="#fitting-price">시간·비용 안내</a>
         <a className="nav-blog-direct" href="#booking">예약·상담</a>

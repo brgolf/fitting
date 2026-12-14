@@ -88,6 +88,12 @@ body .business-footer .business-details p,body .business-footer small,body .busi
 body .button.kakao-consult-button { background:#fee500; border-color:#fee500; color:#191600; }
 body .button.kakao-consult-button:hover { background:#f0d800; border-color:#f0d800; color:#191600; }
 /* Storefront photo below the visit map. */
+body:has(.fitting-room-hero) header .main-navigation>.nav-reviews-direct {
+ background:#d5c19b; border-color:#d5c19b; color:#26382d;
+}
+body:has(.fitting-room-hero) header .main-navigation>.nav-reviews-direct:hover {
+ background:#e3d2b2; border-color:#e3d2b2; color:#26382d;
+}
 body .customer-reviews { background:#e9eee3; }
 body .reviews-heading { display:flex; align-items:end; justify-content:space-between; gap:20px; margin-bottom:24px; }
 body .reviews-heading h2 { margin:0 0 12px; }
