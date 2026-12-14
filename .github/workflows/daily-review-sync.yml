@@ -1,0 +1,67 @@
+name: Daily Naver review sync and Pages deploy
+on:
+  schedule:
+    - cron: '0 0 * * *' # 09:00 Asia/Seoul; GitHub may delay scheduled jobs.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/daily-review-sync.yml'
+      - 'scripts/sync-reviews.mjs'
+      - 'scripts/import-reviews.mjs'
+permissions:
+  contents: read
+# Serialize with the existing daily blog job to avoid competing data commits.
+concurrency:
+  group: blog-sync-and-pages
+  cancel-in-progress: false
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - name: Refresh all public visitor reviews and attachment photos
+        run: node scripts/sync-reviews.mjs
+      - name: Validate complete review data and build site
+        run: |
+          npm test
+          npm run build
+      - name: Save verified review changes
+        run: |
+          git add reviews.json public/assets/review-photo-*.webp
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update Naver visitor reviews and photos'
+            git push origin HEAD:main
+          fi
+      - name: Upload refreshed Pages site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: out
+  deploy:
+    needs: sync-and-build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy refreshed site
+        id: deployment
+        uses: actions/deploy-pages@v4
