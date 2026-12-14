@@ -600,3 +600,6 @@ body .fitting-room-hero h1 { color:#fff; }
  body .fitting-room-hero .cinematic-description { position:relative; color:#f5f7f2; font-size:14px; font-weight:500; line-height:1.85; text-shadow:0 1px 5px #000,0 2px 12px #000a; background:transparent; padding:0; }
  .fitting-room-hero::before { background:linear-gradient(180deg,#080e0bfa 0%,#080e0bed 29%,#080e0bbd 43%,#080e0b18 60%,#080e0bf0 85%,#080e0b); }
 }
+
+.fitting-room-hero .cinematic-actions { flex-wrap:wrap; }
+@media(max-width:700px){body .fitting-room-hero .cinematic-actions>a { gap:5px; padding:12px 6px; font-size:12px; min-width:0; white-space:nowrap; }}

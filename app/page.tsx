@@ -82,6 +82,7 @@ export default function Page() {
             <div className="cinematic-actions">
               <a className="naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
               <a className="cinematic-phone" href="tel:050713905980">전화 상담 <span aria-hidden="true">↗</span></a>
+              <a className="button kakao-consult-button" href="https://pf.kakao.com/_BxaZVn/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담 <span aria-hidden="true">↗</span></a>
             </div>
             <p className="cinematic-hours">평일 11:00–20:00 / 토·일 11:00–18:00</p>
             <p className="cinematic-parking">사직야구장 맞은편 삼정자이언츠파크 2층 210호<br />지하 2·3층 무료주차</p>
