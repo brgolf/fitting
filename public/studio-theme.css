@@ -1,74 +1,86 @@
-/* Shared warm-grey, charcoal and burgundy system matched to the current golfer hero. */
-:root { --paper:#f5f2f1; --ink:#343136; --muted:#7a7275; --green:#533440; --lime:#95868d; }
-body { background:#f5f2f1; color:#343136; }
-body main :is(h2,h3,h4) { color:#343136; letter-spacing:-.6px; }
-body main :is(.eyebrow,.service-concern) { color:#947582; letter-spacing:.4px; }
-body main .section p:not(.eyebrow) { color:#796f73; }
-body .about,body #studio,body #products,body #journal,body .studio-products,body .consultation-process { background:#f5f2f1; }
-body .about h2 span { color:#a08f96; }
-body .service-strip { background:#f5f2f1; }
-body .service-strip>a,body .service-strip>a.first-visit-link { background:linear-gradient(140deg,#fff,#eee8e7); border-color:#d9cecf; color:#533440; box-shadow:0 4px 14px #50343e07; }
-body .service-strip>a:nth-child(n) { border-right-color:#d9cecf; }
-body .service-strip>a::before { background:#ad9099; }
-body .service-strip small { color:#8d8085; }
-body .service-strip>a>span:last-child { color:#80636e; border-color:#cbb8be; }
-body .measurement-card,body .fitting-services :is(.card,.care-grid article),body #products .product-guide-grid article { background:#ffffffd9; border-color:#ded4d5; box-shadow:0 6px 20px #50343e05; border-radius:10px; }
-body .about .measurement-card { border-top-color:#b19aa2; }
-body .about .measurement-benefit h3 { color:#73535f; }
-body main .about.section .measurement-card p:not(.method-brand) { color:#796f73; }
-body .consultation-process #process { background:#ece5e5; border-color:#d9cbcf; border-radius:10px; }
-body .consultation-process #process li { border-color:#d4c5ca; }
-body .consultation-process>.fitter-swing { border-color:#d5c4ca; box-shadow:0 10px 28px #53344012; }
-body .fitting-services>#programs { background:#f0e9e9; border-color:#ded0d4; border-top-color:#9e7d8a; }
-body .fitting-services>#care { background:#f0ebea; border-color:#ded0d4; border-top-color:#bca8af; }
-body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#eae4e3; }
-body .fitting-services .tag { background:#ece4e7; color:#7f5e6d; }
-body #care.fitting-care .care-grid article>div:last-child>a { color:#775361; }
-body .service-guidance-call { background:#533440; border-color:#533440; color:#fff; }
+/* Shared charcoal, deep green and warm pearl system matched to the fitting-room hero. */
+:root { --paper:#f2f3ee; --ink:#303a32; --muted:#737b70; --green:#344b3d; --lime:#929d86; }
+body { background:#f2f3ee; color:#303a32; }
+body main :is(h2,h3,h4) { color:#303a32; letter-spacing:-.6px; }
+body main :is(.eyebrow,.service-concern) { color:#78856b; letter-spacing:.4px; }
+body main .section p:not(.eyebrow) { color:#6f796a; }
+body .about,body #studio,body #products,body #journal,body .studio-products,body .consultation-process { background:#f2f3ee; }
+body .about h2 span { color:#8e9d80; }
+body .service-strip { background:#f2f3ee; }
+body .service-strip>a,body .service-strip>a.first-visit-link { background:linear-gradient(140deg,#fff,#e9ede2); border-color:#d0d7c7; color:#344b3d; box-shadow:0 4px 14px #344b3d07; }
+body .service-strip>a:nth-child(n) { border-right-color:#d0d7c7; }
+body .service-strip>a::before { background:#a6ae8c; }
+body .service-strip small { color:#818c78; }
+body .service-strip>a>span:last-child { color:#687b5a; border-color:#bfc9ad; }
+body .measurement-card,body .fitting-services :is(.card,.care-grid article),body #products .product-guide-grid article { background:#ffffffd9; border-color:#d5ddca; box-shadow:0 6px 20px #344b3d05; border-radius:10px; }
+body .about .measurement-card { border-top-color:#a3b18b; }
+body .about .measurement-benefit h3 { color:#526b45; }
+body main .about.section .measurement-card p:not(.method-brand) { color:#6f796a; }
+body .consultation-process #process { background:#e5ebde; border-color:#ccd7bf; border-radius:10px; }
+body .consultation-process #process li { border-color:#c7d2bc; }
+body .consultation-process>.fitter-swing { border-color:#c8d3bb; box-shadow:0 10px 28px #344b3d12; }
+body .fitting-services>#programs { background:#eaf0e2; border-color:#d2ddc5; border-top-color:#8c9e70; }
+body .fitting-services>#care { background:#edf0e6; border-color:#d2ddc5; border-top-color:#aeba96; }
+body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#e4eadc; }
+body .fitting-services .tag { background:#e5ebdc; color:#617b50; }
+body #care.fitting-care .care-grid article>div:last-child>a { color:#597348; }
+body .service-guidance-call { background:#344b3d; border-color:#344b3d; color:#fff; }
 body .service-guidance-call h3 { color:#fff; }
-body main .service-guidance-call p { color:#eee4e8; }
-body .service-guidance-call:hover { background:#3d2530; }
-body #faq { background:#eee7e8; border-color:#dcd0d4; }
-body .faq-list details { border-color:#d8cacf; }
-body .faq-list details[open] { background:#ffffffd9; border-color:#c9adb8; }
-body .faq-list details>summary { color:#533440; }
-body .faq-parking-highlight { background:#e8dce1; border-left-color:#a58190; }
-body #journal .blog-post { border-color:#dcd0d4; }
-body #journal .blog-post h3 { color:#533440; }
-body #journal .blog-post time,body .blog-count { color:#8d8085; }
-body #journal .blog-more { background:#533440; border-color:#533440; color:#fff; box-shadow:0 5px 14px #53344021; }
-body #journal .blog-more:hover { background:#3d2530; }
-body #fitting-price { background:#ece5e5; }
-body .price-details>summary { color:#533440; }
-body #fitting-price .repair-price-table-wrap { border-color:#d4c3cb; background:#fff; }
-body .repair-price-table thead { background:#533440; }
-body .repair-price-table caption,body .repair-work-notices { background:#f4eeee; color:#796f73; }
-body .repair-price-table tbody tr:nth-child(even) { background:#f0e9eb; }
-body .repair-price-table th,body .repair-price-table td { border-color:#dcced3; }
-body .repair-price-table tbody td:first-child,body .repair-price-table .repair-price-amount { color:#533440; }
-body .repair-work-notices { border-color:#d9cbd2; }
-body .visit-info,body .visit-map,body .map-shell { background:#f0e9eb; border-color:#dbccd2; }
-body .visit-info dt,body .visit-info h2,body .visit-info a { color:#533440; }
-body .booking-contact { background:#ece3e7; }
-body .business-footer { background:#eee8e7; color:#7a6470; border-top:1px solid #ded0d4; }
-body .business-footer .logo,body .business-footer .logo span,body .business-footer strong { color:#533440; }
-body .business-footer .business-details p,body .business-footer small { color:#85747d; }
-body .button:not(.naver-reservation-button),body a.cinematic-phone { background:#533440; border-color:#533440; color:#fff; }
-body .button:not(.naver-reservation-button):hover,body a.cinematic-phone:hover { background:#3d2530; }
+body main .service-guidance-call p { color:#e8efde; }
+body .service-guidance-call:hover { background:#23392c; }
+body #faq { background:#e8eee1; border-color:#d0dac5; }
+body .faq-list details { border-color:#cbd6be; }
+body .faq-list details[open] { background:#ffffffd9; border-color:#b8c99f; }
+body .faq-list details>summary { color:#344b3d; }
+body .faq-parking-highlight { background:#dfe9d2; border-left-color:#91a675; }
+body #journal .blog-post { border-color:#d0dac5; }
+body #journal .blog-post h3 { color:#344b3d; }
+body #journal .blog-post time,body .blog-count { color:#818c78; }
+body #journal .blog-more { background:#344b3d; border-color:#344b3d; color:#fff; box-shadow:0 5px 14px #344b3d21; }
+body #journal .blog-more:hover { background:#23392c; }
+body #fitting-price { background:#e5ebde; }
+body .price-details>summary { color:#344b3d; }
+body #fitting-price .repair-price-table-wrap { border-color:#c6d3b8; background:#fff; }
+body .repair-price-table thead { background:#344b3d; }
+body .repair-price-table caption,body .repair-work-notices { background:#f0f3e9; color:#6f796a; }
+body .repair-price-table tbody tr:nth-child(even) { background:#eaf0e1; }
+body .repair-price-table th,body .repair-price-table td { border-color:#cdd9c2; }
+body .repair-price-table tbody td:first-child,body .repair-price-table .repair-price-amount { color:#344b3d; }
+body .repair-work-notices { border-color:#cbd7bd; }
+body .visit-info,body .visit-map,body .map-shell { background:#eaf0e1; border-color:#ced8c0; }
+body .visit-info dt,body .visit-info h2,body .visit-info a { color:#344b3d; }
+body .booking-contact { background:#e2ead8; }
+body .business-footer { background:#e9ede2; color:#6c7c5e; border-top:1px solid #d2ddc5; }
+body .business-footer .logo,body .business-footer .logo span,body .business-footer strong { color:#344b3d; }
+body .business-footer .business-details p,body .business-footer small { color:#79896a; }
+body .button:not(.naver-reservation-button),body a.cinematic-phone { background:#344b3d; border-color:#344b3d; color:#fff; }
+body .button:not(.naver-reservation-button):hover,body a.cinematic-phone:hover { background:#23392c; }
 body a.naver-reservation-button { background:#03c75a; border-color:#03c75a; color:#fff; }
 body a.naver-reservation-button:hover { background:#02ad4e; border-color:#02ad4e; }
-body a:focus-visible,body button:focus-visible { outline-color:#ac8193; }
-@media(hover:hover){body .service-strip>a:hover,body .service-strip>a.first-visit-link:hover{background:#533440;border-color:#533440;color:white}body .service-strip>a:hover small,body .service-strip>a:hover>span:last-child{color:#eee4e8}body .fitting-services :is(.card,.care-grid article):hover{border-color:#ac8193;box-shadow:0 10px 25px #53344015}}
+body a:focus-visible,body button:focus-visible { outline-color:#91a675; }
+@media(hover:hover){body .service-strip>a:hover,body .service-strip>a.first-visit-link:hover{background:#344b3d;border-color:#344b3d;color:white}body .service-strip>a:hover small,body .service-strip>a:hover>span:last-child{color:#e8efde}body .fitting-services :is(.card,.care-grid article):hover{border-color:#91a675;box-shadow:0 10px 25px #344b3d15}}
 
 /* Carry the current hero palette through header, navigation and call-to-action copy. */
 body:has(.female-swing-hero) header { background:#f6f2f0; border-color:#ded3d4; }
 body:has(.female-swing-hero) header .logo,body:has(.female-swing-hero) header .logo span,body:has(.female-swing-hero) header .logo small { color:#3c3439; }
 body:has(.female-swing-hero) header .main-navigation>.nav-blog-direct,body:has(.female-swing-hero) header .nav-group>summary,body:has(.female-swing-hero) header .menu-toggle { color:#4a3740; border-color:#d5c5cb; }
 body:has(.female-swing-hero) header .nav-submenu,body:has(.female-swing-hero) header .main-navigation.is-open { background:#f6f2f0; border-color:#ded3d4; }
-body:has(.female-swing-hero) header .nav-submenu a { color:#533440; }
+body:has(.female-swing-hero) header .nav-submenu a { color:#344b3d; }
 body .female-swing-hero h1 { color:#392e35; }
 body .female-swing-hero .cinematic-studio,body .female-swing-hero .cinematic-description { color:#52444b; }
 body .female-swing-hero .cinematic-eyebrow,body .female-swing-hero .cinematic-hours,body .female-swing-hero .cinematic-parking,body .female-swing-hero .cinematic-domain { color:#73646d; }
 body .female-swing-hero .cinematic-bottom { color:#74646d; border-color:#b49da640; background:#e6dfdfdd; }
 body .service-guidance-call .guidance-call-label { color:#fff; }
-body #fitting-price .repair-work-notices h3 { color:#533440; }
+body #fitting-price .repair-work-notices h3 { color:#344b3d; }
+
+/* Match the top and bottom bands to the fitting room's dark padded walls. */
+body:has(.fitting-room-hero) header { background:linear-gradient(100deg,#111916,#20271f); border-bottom:1px solid #9aaa842c; }
+body:has(.fitting-room-hero) header .logo,body:has(.fitting-room-hero) header .logo span,body:has(.fitting-room-hero) header .logo small { color:#f1f4ec; }
+body:has(.fitting-room-hero) header .main-navigation>.nav-blog-direct,body:has(.fitting-room-hero) header .nav-group>summary,body:has(.fitting-room-hero) header .menu-toggle { color:#dce4d6; border-color:#a5b58b40; }
+body:has(.fitting-room-hero) header .nav-submenu,body:has(.fitting-room-hero) header .main-navigation.is-open { background:#1a251d; border-color:#81956b40; }
+body:has(.fitting-room-hero) header .nav-submenu a { color:#e2e9db; }
+body .fitting-room-hero .cinematic-bottom { background:linear-gradient(100deg,#141d17f2,#293323f2); border-color:#9aaa8430; color:#c5d1b8; }
+body .fitting-room-hero .cinematic-hours { border-color:#a4b58b35; }
+body .business-footer { background:#1e2a21; color:#c6d0bd; border-color:#71865b40; }
+body .business-footer .logo,body .business-footer .logo span,body .business-footer strong { color:#eff4e9; }
+body .business-footer .business-details p,body .business-footer small,body .business-footer a { color:#bcc9af; }

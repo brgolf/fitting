@@ -551,3 +551,46 @@ body .female-swing-hero h1 { color:#283646; }
  .female-swing-hero .cinematic-brand-qed { width:45.33px; height:21.33px; }
  .female-swing-hero .cinematic-brand-qed img { width:45.33px; height:45.33px; }
 }
+
+/* Enlarge the mobile portrait and raise the head/shaft toward the reference marks. */
+@media(max-width:700px){
+ .female-swing-hero .static-golf-background img { top:2%; height:88%; width:100%; object-fit:cover; object-position:58% center; mask-image:linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%); }
+ .female-swing-hero::before { background:linear-gradient(90deg,#e0dadacc 0%,#e0dada80 35%,#e0dada00 70%),linear-gradient(180deg,#e0dada33 0%,transparent 50%,#e0dadaee 81%,#e0dada 100%); }
+}
+
+/* Local fitting-room hero based on the supplied equipment composition. */
+body:has(.fitting-room-hero) header { background:#111514; border-color:#ffffff25; }
+body:has(.fitting-room-hero) header .logo,body:has(.fitting-room-hero) header .logo span,body:has(.fitting-room-hero) header .logo small { color:#fff; }
+body:has(.fitting-room-hero) header .main-navigation>.nav-blog-direct,body:has(.fitting-room-hero) header .nav-group>summary,body:has(.fitting-room-hero) header .menu-toggle { color:#ecefed; background:transparent; border-color:#ffffff35; }
+body:has(.fitting-room-hero) header .nav-submenu,body:has(.fitting-room-hero) header .main-navigation.is-open { background:#19201d; }
+body:has(.fitting-room-hero) header .nav-submenu a { color:#ecefed; }
+body .hero.fitting-room-hero { background:#101713; }
+.fitting-room-hero .static-golf-background img { width:100%; height:100%; position:static; object-fit:cover; object-position:center; mask-image:none; animation:none; }
+.fitting-room-hero::before { background:linear-gradient(90deg,#080e0be8,#080e0bb0 30%,#080e0b20 65%),linear-gradient(0deg,#080e0bc0,transparent 40%); }
+body .fitting-room-hero h1 { color:#fff; }
+.fitting-room-hero .cinematic-studio { color:#f0f3ef; }
+.fitting-room-hero .cinematic-eyebrow,.fitting-room-hero .cinematic-description,.fitting-room-hero .cinematic-hours,.fitting-room-hero .cinematic-parking,.fitting-room-hero .cinematic-domain { color:#c7d1c8; }
+.fitting-room-hero .cinematic-brands { display:flex; }
+.fitting-room-hero .cinematic-brand-fs { height:32px; width:112px; align-items:flex-start; background:transparent; border:0; border-radius:0; }
+.fitting-room-hero .cinematic-brand-fs img { width:112px; height:52px; object-fit:fill; }
+.fitting-room-hero .cinematic-brand-qed { height:32px; width:78px; }
+.fitting-room-hero .cinematic-brand-qed img { width:68px; height:68px; }
+.fitting-room-hero .cinematic-bottom { background:#111914cc; border-color:#ffffff22; color:#c7d1c8; }
+@media(max-width:700px){
+ body .hero.fitting-room-hero { display:flex; min-height:calc(100svh - 72px); height:auto; padding:26px 6% 82px; }
+ .fitting-room-hero .static-golf-background { position:absolute; inset:0; width:100%; height:100%; margin:0; z-index:-2; }
+ .fitting-room-hero .static-golf-background img { object-position:72% center; }
+ .fitting-room-hero::before { background:linear-gradient(180deg,#080e0bd9,#080e0b88 30%,#080e0b10 52%,#080e0bdb 84%,#080e0b); }
+ .fitting-room-hero .cinematic-content { width:100%; padding:0; }
+ body .fitting-room-hero h1 { font-size:36px; }
+ .fitting-room-hero .cinematic-brands { margin:18px 0; }
+ .fitting-room-hero .cinematic-description { font-size:13px; margin:0 0 155px; line-height:1.75; }
+ .fitting-room-hero .cinematic-bottom { position:absolute; margin:0; width:100%; bottom:0; }
+}
+
+/* Show both physical measuring devices together in the mobile hero. */
+@media(max-width:700px){
+ .fitting-room-hero .static-golf-background { background:#101713; }
+ .fitting-room-hero .static-golf-background img { position:absolute; top:23%; right:0; width:165%; height:auto; max-width:none; object-fit:contain; object-position:center; mask-image:linear-gradient(to bottom,transparent,#000 8%,#000 88%,transparent); }
+ .fitting-room-hero::before { background:linear-gradient(180deg,#080e0bf2 0%,#080e0bbb 25%,#080e0b15 45%,#080e0b30 62%,#080e0bf0 85%,#080e0b); }
+}

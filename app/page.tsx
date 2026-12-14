@@ -68,8 +68,8 @@ export default function Page() {
       <PageStyles navigation planning winter />
       <HomeHeader />
       <main>
-        <section className="hero cinematic-hero editorial-hero female-swing-hero" id="home">
-          <div className="cinematic-background static-golf-background" aria-hidden="true"><img src={sitePath("assets/female-golfer-precision-hero.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
+        <section className="hero cinematic-hero fitting-room-hero" id="home">
+          <div className="cinematic-background static-golf-background" aria-hidden="true"><img src={sitePath("assets/fitting-room-hero-local.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
           <div className="cinematic-content">
             <p className="cinematic-eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
             <p className="cinematic-studio">부산 동래 바른골프피팅센터</p>
@@ -86,6 +86,7 @@ export default function Page() {
             <p className="cinematic-hours">평일 11:00–20:00 / 토·일 11:00–18:00</p>
             <p className="cinematic-parking">사직야구장 맞은편 삼정자이언츠파크 2층 210호<br />지하 2·3층 무료주차</p>
             <p className="cinematic-domain">www.busanfitting.com</p>
+
           </div>
           <div className="cinematic-bottom"><span>100% 예약제</span><span>FlightScope &amp; QED 정밀 데이터 분석</span><span>삼정자이언츠파크 2층 210호</span></div>
         </section>
