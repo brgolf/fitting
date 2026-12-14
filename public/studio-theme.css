@@ -97,19 +97,20 @@ body .review-source-link { font-size:13px; white-space:nowrap; text-underline-of
 body .review-filters { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
 body .review-filters button { padding:9px 15px; border:1px solid #bbc7b4; border-radius:6px; background:transparent; color:#344b3d; cursor:pointer; font:inherit; font-size:13px; }
 body .review-filters button[aria-pressed="true"] { background:#344b3d; color:#fff; border-color:#344b3d; }
-body .review-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
-body .review-card { display:flex; flex-direction:column; padding:22px; background:#ffffffd9; border:1px solid #d0d8c8; border-radius:10px; min-width:0; }
+body .review-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:14px; align-items:stretch; }
+body .review-card { display:flex; flex-direction:column; padding:16px; background:#ffffffd9; border:1px solid #d0d8c8; border-radius:10px; min-width:0; }
 body .review-card[hidden] { display:none; }
 body .review-byline { display:flex; justify-content:space-between; gap:12px; font-size:13px; margin-bottom:16px; }
 body .review-byline time { color:#798572; font-size:12px; white-space:nowrap; }
-body .review-photos { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin-bottom:16px; }
-body .review-photos button { display:block; min-width:0; padding:0; background:#e9eee3; border:0; border-radius:6px; overflow:hidden; cursor:zoom-in; }
-body .review-photos button:only-child { grid-column:1 / -1; }
-body .review-photos img { display:block; width:100%; height:86px; object-fit:cover; transition:transform .25s ease; }
-body .review-photos button:only-child img { height:150px; }
+body .review-photos { display:grid; grid-auto-flow:column; grid-auto-columns:100%; gap:6px; margin-bottom:16px; overflow-x:auto; scroll-snap-type:x mandatory; scrollbar-width:none; }
+body .review-photos::-webkit-scrollbar { display:none; }
+body .review-photos button { position:relative; display:block; min-width:0; aspect-ratio:4 / 3; padding:0; background:#e9eee3; border:0; border-radius:6px; overflow:hidden; cursor:zoom-in; scroll-snap-align:start; }
+body .review-photos img { position:absolute; inset:0; display:block; width:100%; height:100%; object-fit:cover; transition:transform .25s ease; }
+body .review-photo-count { position:absolute; right:7px; bottom:7px; padding:3px 6px; border-radius:4px; background:#17251dcc; color:#fff; font-size:11px; line-height:1.4; }
 @media(hover:hover) { body .review-photos button:hover img { transform:scale(1.04); } }
 body .review-card :is(.review-text,.review-full-text) { margin:0 0 16px; font-size:14px; line-height:1.8; white-space:pre-line; overflow-wrap:anywhere; }
-body .review-full-text summary { cursor:pointer; list-style:none; }
+body .review-full-text summary { cursor:pointer; list-style:none; font:inherit; line-height:inherit; padding:0; border:0; }
+body .review-full-text summary>span { display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; }
 body .review-full-text summary::-webkit-details-marker { display:none; }
 body .review-full-text summary small { display:block; color:#526b45; margin-top:10px; font-size:12px; }
 body .review-full-text[open] summary>span { display:none; }
@@ -120,12 +121,13 @@ body .review-keywords li { padding:5px 8px; background:#edf1e8; color:#617354; b
 body .review-original { margin-top:auto; color:#77866a; font-size:11px; text-decoration:none; }
 body .reviews-more { display:block; margin:24px auto 0; padding:14px 26px; background:#344b3d; color:#fff; border:0; border-radius:8px; font:inherit; font-size:15px; font-weight:600; cursor:pointer; }
 body .reviews-updated { margin:14px 0 0; text-align:center; font-size:11px; }
-@media(max-width:900px) { body .review-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:1279px) { body .review-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media(max-width:600px) {
  body .reviews-heading { display:block; margin-bottom:18px; }
  body .review-source-link { display:inline-block; margin-top:14px; }
  body .review-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
  body .review-card { padding:18px; }
+ body .review-photos button { aspect-ratio:auto; height:170px; }
  body .review-filters button { padding:8px 10px; font-size:12px; }
 }
 body .visit-storefront { margin:20px 0 0; }

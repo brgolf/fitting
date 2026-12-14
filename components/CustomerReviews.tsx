@@ -24,26 +24,26 @@ export function CustomerReviews() {
       </div>
       <div className="review-grid" id="customer-review-list">
         {reviews.map((review, index) => (
-          <article className="review-card" key={review.id} hidden={!expanded && index >= 6}>
+          <article className="review-card" key={review.id} hidden={!expanded && index >= 5}>
             <div className="review-byline">
               <strong>{review.author.includes("*") ? review.author : `${review.author.slice(0, 2)}***`}</strong>
               <time dateTime={review.date}>{review.date.replaceAll("-", ".")}</time>
             </div>
             {review.photos.length > 0 && <div className="review-photos" aria-label="리뷰 첨부 사진">
-              {review.photos.map((photo, photoIndex) => <button key={photo.src} type="button" data-photo={sitePath(photo.src)} aria-label={`리뷰 첨부 사진 ${photoIndex + 1} 크게 보기`}><img src={sitePath(photo.src)} alt={`${review.date} 방문 리뷰 첨부 사진 ${photoIndex + 1}`} width={320} height={240} loading="lazy" decoding="async" /></button>)}
+              {review.photos.map((photo, photoIndex) => <button key={photo.src} type="button" data-photo={sitePath(photo.src)} aria-label={`리뷰 첨부 사진 ${photoIndex + 1} 크게 보기`}><img src={sitePath(photo.src)} alt={`${review.date} 방문 리뷰 첨부 사진 ${photoIndex + 1}`} width={320} height={240} loading="lazy" decoding="async" />{review.photos.length > 1 && <span className="review-photo-count" aria-hidden="true">{photoIndex + 1} / {review.photos.length}</span>}</button>)}
             </div>}
-            {review.text.length > 170 ? (
+            {review.text ? (
               <details className="review-full-text">
-                <summary><span>{review.text.slice(0, 170)}…</span><small>더보기</small></summary>
+                <summary><span>{review.text}</span><small>더보기</small></summary>
                 <p>{review.text}</p>
               </details>
-            ) : review.text ? <p className="review-text">{review.text}</p> : <p className="review-keyword-label">고객이 선택한 방문 키워드</p>}
+            ) : <p className="review-keyword-label">고객이 선택한 방문 키워드</p>}
             <ul className="review-keywords" aria-label="선택한 리뷰 키워드">{review.keywords.map(keyword => <li key={keyword}>{keyword}</li>)}</ul>
             <a href={data.source} target="_blank" rel="noopener noreferrer" className="review-original">출처 · 네이버 플레이스 ↗</a>
           </article>
         ))}
       </div>
-      {reviews.length > 6 && <button className="reviews-more" type="button" aria-controls="customer-review-list" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>{expanded ? "리뷰 접기 −" : `전체 ${reviews.length}건 펼쳐 보기 +`}</button>}
+      {reviews.length > 5 && <button className="reviews-more" type="button" aria-controls="customer-review-list" aria-expanded={expanded} onClick={() => setExpanded(value => !value)}>{expanded ? "리뷰 접기 −" : `전체 ${reviews.length}건 펼쳐 보기 +`}</button>}
       <p className="reviews-updated">네이버 공개 방문 리뷰 · {data.checkedAt.replaceAll("-", ".")} 확인</p>
     </section>
   );
