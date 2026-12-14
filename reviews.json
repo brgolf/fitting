@@ -16,7 +16,13 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-bf9dc15b1004136f82b6.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMTJfMTIy/MDAxNzk3MDYxNzA5MjU0.WQBqpbY-4cdE3k1y_WV2tlBwVHlh-jb47Afnnr_o07gg.rFmK77Y2FJLq5CzRlJxC5uIsETf6SItHZbWIlNt0Jpgg.JPEG/15200.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9fa49a712f1f9010d57d",
@@ -28,7 +34,17 @@
         "주차하기 편해요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-4b4f65a4c98c9dda5b4d.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMTJfMjMx/MDAxNzk3MDQyMTY2ODY2.9wYloX1mRgvhG8b7XbfGdGFo94v9lkX1sDs2l-5GQKIg.KZ-o8YaZXXU0juEMagd1hrxjGzlg9M4XZqMeXXaHRycg.JPEG/1797042156920.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-b354d020910af6edca3f.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMTJfOTIg/MDAxNzk3MDQyMTc3Nzgy.QpENO_KQI9biWcapCUqzUBb4b4S_ZG0Gvi_p-Bc_BI8g.eubPJeAbgEHv-e3MnEFMCeAlucMty6E72TA-dzfySEEg.JPEG/1797042170375.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "66fe29fbf2f7568d7f00",
@@ -42,7 +58,13 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-dfd77d8d3099ce2d0294.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMTNfMTQy/MDAxNzk3MTcyMTY1Mjcw.DwVPARIXOw6pTAtRVKoyL7vH5HV59N8jZNJBf4SMLy0g.jdKrrEniqO-6FBP0dj9lbz_3h34Qjp9Kg8194GW_D3Ug.JPEG/18210.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "db079f7e08cc91b86662",
@@ -56,7 +78,17 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-bd0ac4e0d2aa6fc3e54f.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMDhfMTUw/MDAxNzk2NzEzMTcyODAz.h7zKvQiUpVL7qTJE4h-nC5NrpgVZf6SkkeX7Tyi22sgg.BPAsfOxotprvhs8nRI3C7MsRFkfl2qhBmQDbFDQfgQYg.JPEG/20261208_155552.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-e652d3fa8b952c5d670c.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMDhfMTcg/MDAxNzk2NzEzMTcyODEx.bXgDxZxXrUNBiX1VuBjU6LpzPTWd7oTb5IDlwPfKU-og.2gTAwS4jg8yqdj453xg3fmUAjEVY9q_wTINTraeczAsg.JPEG/20261208_155554.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "627199073198e7cbb44b",
@@ -70,7 +102,13 @@
         "추천을 잘해줘요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-c54ac80dfba9dcd62e54.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEyMDNfMTc4/MDAxNzk2MjkwNTMzNzAz.9Rhk_IMryi8pftnX-jVVt5yyAFErW-R6cDkuyWFcUt8g.bNByA4C4sLLs9W3-gam5Thm6Le9zz-kXeCmUnkQr4vkg.JPEG/IMG_1429.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "d86b79af646fd802d8e5",
@@ -84,7 +122,13 @@
         "A/S가 세심해요",
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-96b4287ea3bf1afbe9ba.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjhfNTMg/MDAxNzk1ODQ1Njg1OTAw.OnOXJWm5EbDRAngVdbdWRL2nKqwLfWjEktB4BLdSi5Yg.WsID6bCxcLH08uC26JqGgVRha0ijrMpYn9Ree8qvOCMg.JPEG/1795845675361.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "c7eac0062419c12e88a7",
@@ -96,7 +140,17 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-33d9a5b5de76f99e93bb.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjZfMTIw/MDAxNzk1NjY0NDc2MTIw.6Psv6rNX7pu7OBkvwOB3R5JZsEWVoiUMesycWg3EFKwg.-zgKQDLjVwscUwRsFZUDR3EpSo_HM4Xm0JtHzNQBDZMg.JPEG/IMG_0774.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-72fa8f503dd5b6a5564d.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjZfNjkg/MDAxNzk1NjY0NDc2MTQx.o0K2M5quJWTjcVgCwYpqlOvfkrY-GDwrf90fSHJwkDUg.wNHYJwF_80ildtKJ53IRdVh6vgsXvRMkQisDEGo4Cn4g.JPEG/IMG_0775.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "506f6cc9e08d5bfe7129",
@@ -109,7 +163,17 @@
         "가성비가 좋아요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-8e1fbdcb06aa3228aa59.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfMjEw/MDAxNzk1NTczNzAxNDQy.2y_hDRIJo2ecNduu5czzvHsXNph1qMms4M1rEDFq6lMg.7XCYYZJ8G42ph64Gbpx__2WwGlA4QdQKAYGKZKe2VkAg.JPEG/IMG_6637.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-e79ea51f397b5d1f501c.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjVfNzQg/MDAxNzk1NTczOTA0MDUy.vQJPJfERudDQYpUDOxptEkE1QR_Tvti2dOkd3sNbCDwg.VIWd_JsibTdNgyOgnwvLufAr15eUDEcqoIny7LqVfFog.JPEG/IMG_6638.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "58132e5e1d2603c8809e",
@@ -119,7 +183,13 @@
       "keywords": [
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-c638c5fe1ca5f045acc6.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjExMjBfMTU0/MDAxNzk1MTY5NjEyNTA3.XtMVP0OccMot4yBKhWmNb3jgORa77k6Frj6dXTxqNwwg.zNCKr2rsHK1fMb8XqyorlY7DYb0SdQaSp6dHTuO-y_wg.JPEG/1795169588156.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "7d337f94e965ff858673",
@@ -133,7 +203,8 @@
         "시설이 깔끔해요",
         "A/S가 세심해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "96a1930a345cce140b4d",
@@ -147,7 +218,8 @@
         "품질이 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "42b567d64b6cef452b93",
@@ -160,7 +232,13 @@
         "추천을 잘해줘요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-ff2c3a3c1eccc6102d4e.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjEwMjRfMTQ1/MDAxNzkyODIwNDA2NTgz.hLj2z3mx7qgekMNEWMik_WELl10LbUWA7zYfTHT_DCsg.1yP1_gl96a9Y-XnwQAUS-THzBkieENJP9wiYu8qfA3sg.JPEG/1792820380366.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "859adcf433822ccb8746",
@@ -174,7 +252,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "b9516ad4b409b05ca5b6",
@@ -188,7 +267,8 @@
         "A/S가 세심해요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "c92dd82c27900ed2967f",
@@ -202,7 +282,13 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-f5847afbc07f879b629c.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA5MjRfODgg/MDAxNzkwMjEwMzc2NDIw.iwXwG1hzydfmiJthXYAsBZoiACqnYRPUjMfbTiNjfc8g.VyPj2Se17S6umibYoAQTwUETiqw2gvH_TAqt2h--xFog.JPEG/16431.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "dff22bb0b9cccb8f8269",
@@ -216,7 +302,17 @@
         "고급스러워요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-17c397ab83251d7c26b2.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMTY4/MDAxNzg5MzY3MzA3NTI1.gpIBsAzdAFOcz-8af0s_9KD5XwDqloqleFdMkqApudQg.ImAHCBeydGelHT0Ej1ruteX8BHLZD_4U50c46UEvjbog.JPEG/1000081967.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-8a6afe339c1390e05ca8.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA5MTRfMTE1/MDAxNzg5MzgzMDgwOTk5.zbVOZZT33BgvyMzsowKJ40WHLcndHeM7KrZicw2U2K0g.PQdrCOatrPq6YTlKjHkDcfKbbiGPANF-NV7ESFJpeTsg.JPEG/1000081967.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "d9094bc13809406b544b",
@@ -230,7 +326,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "3ca45fd8918a608e137c",
@@ -243,7 +340,17 @@
         "시설이 깔끔해요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-770be9d41a59f59b5b27.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDRfMjA4/MDAxNzg1ODMyMzU3NDU4.tyXmv5h2nAdm-ze83VP1TjxQfQ4PFvtOj3rSNbSaoxwg.ZmT0SA6v5cduDvAF5Hnk225CIwoIa7yEVwLBVQNsUU8g.JPEG/IMG_1887.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-ae9f3c437f34f0c4197d.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDRfMTEx/MDAxNzg1ODMyNDM0Nzgw.oqtk0jme0Z10ZhgHbTMcka1WJWlkaDHC_ve7DyOF7osg.iP8lxFp_weFDlDky8O2xJIIkAHbcacdQUXTuk-fUKNUg.JPEG/IMG_1886.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "80bb024dcf980a39a0df",
@@ -256,7 +363,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-12445089957ed524fd8a.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA4MDNfOTcg/MDAxNzg1NzI4NzY3MTgx.dGuWfCKmumurUYjXy0lwLw0McsvN6LODEbMOG3UfaYwg.W95SPalVHXUv9wHvmZoTUOYdF6GNbS83vkTU04iRVyIg.JPEG/IMG_6033.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "f7e7bfe52ce9c0d79710",
@@ -270,7 +383,13 @@
         "분위기가 편안해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-f17189f92c16252ef0fc.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MjVfMTU0/MDAxNzg0OTcyNjA5MDc4.36ZJuBsNFt0iU-3HKq92MpVdbV3EuxBRS2vUvZYqn9Eg.HD8KsGH8LKupLBI4HaKilsMa-enP84gJQGRlOGI1Xs4g.JPEG/31086.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "ff8a76054f9a681331b4",
@@ -281,7 +400,13 @@
         "가성비가 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-4f7f5d7ab2c3de589258.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MTlfMjcz/MDAxNzg0NDQ4MDY5NDk2.yPbvwa2FTOpC7IU2qLv3tQr7tdI4733o19aMOuKtXj8g.uqyPUk08fy6K7n3-UdzX-pule8HdUTcSUsnzOSUdEWQg.JPEG/1000024087.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9542c6b702e776b91c1f",
@@ -295,7 +420,13 @@
         "가성비가 좋아요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-b49168cb79267c90247f.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MThfMTkz/MDAxNzg0MzYwMzA3MDkw.USXW1_Gs9qlx-pSG9fo-eYKHXRPO16KHha551QJEXYog.dutM4j8ZLVh1O6FVqD0wfSSJmUZOT5DHMDH4Yswn3Ogg.JPEG/1784360282051.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "c79d85fa7f2145458437",
@@ -309,7 +440,13 @@
         "종류가 다양해요",
         "품질이 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-e2579148908428b20743.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MTJfMjc2/MDAxNzgzODQ5MDczOTE5.4ELK_lId-pJZBulaZYfEN7PlS0XRlaVGqyEls_Qif0og.C3cG1pEtUQb7K1CSNIEAhxVNaIzzi4OJH0m1cHnyT5wg.JPEG/16472.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "a4428a699255e51927b2",
@@ -323,7 +460,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-857b6b5000f8ca349671.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MTJfMjk5/MDAxNzgzODQ0ODg4OTE2.m1ZDv4-_-RwGzh5Pk7Ge-gl5K9H5tGq5faMFj5G5OjUg.cZdm68Eh5O1a5L-_kesYprkexuMU6huCXyJSph3YPgsg.JPEG/1000024037.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "aac0ada3dfd098f4e067",
@@ -334,7 +477,13 @@
         "품질이 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-0b6920bd880b09655696.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MTFfMTI2/MDAxNzgzNzU2ODEwNTY4.It2sLK0b-E6fDXSwjYsk7Mx12SX7k7Jk4UCUe8UX0HYg.0b7ezwit44NbyPN8sjP-mz91igXOuW7moGqoL2HpPlIg.JPEG/1000017903.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "2a32024838802990b76a",
@@ -348,7 +497,13 @@
         "A/S가 세심해요",
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-a094071838b705db247a.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDlfMjE4/MDAxNzgzNTY5NDg3ODU4.jxlXY1cQ-EmukOdeDAxoe-SWb8BTFfqWsLKKMJ9jJbkg.xq8Plddr_1Q3zw1W13B7DG3ph7bwdV1pEqmpKb4ee7gg.JPEG/IMG_7985.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "b5fcb3ce5cd0bd7d8eba",
@@ -362,7 +517,13 @@
         "친절해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-c4283a2f5c8ba020b190.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDlfMjMy/MDAxNzgzNTUzNzk1Mjg0.Ji_EsQdIIXY0tBl4n0bBFWY9S1jjOpx1fAm8KC_znqMg.ajs3xJ1Zr3QXmaxz0SYi5uz6ZLSvVbeA-Jkgq0HfYMsg.JPEG/1783553741304.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "476cbe81e42b31f16d3e",
@@ -376,7 +537,13 @@
         "품질이 좋아요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-cc592fdf0e3a883c80b5.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDVfMjk0/MDAxNzgzMjQ5NTU5ODYx.5zvlOn-HalBw903jRXs48uJ8hU8cP0GCTNN2AwSC0_gg.yAulGylWSEFhddZGKHfGCWIqN5GkMx-a5RKa2C1qhZYg.JPEG/1783249506542.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "c8b7e3bb4899d3351461",
@@ -390,7 +557,13 @@
         "시설이 깔끔해요",
         "트렌디해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-e19f9ef8b53bdc8235da.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDRfNTYg/MDAxNzgzMTMzODc3MjAz.JxCVwRf2LKJBtzsutFxrBOoNkUVc5Zzv5TqgE_JuslYg.gQUpdWv9RnxN1yI3tuDr_p1AjJQKFh5nL8oPpUtcvjIg.JPEG/1783133788584.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "fe92c6ba06ffd5b57a6d",
@@ -404,7 +577,13 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-1f176446878c8c8f436d.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDRfMjA0/MDAxNzgzMTMxNTgwOTM2.T0eYQ3qKDoAT00GuM96Vh7Y_JddAN9DiLKULGx1QJ_Yg.Mx2TTWg-DQnTCPJGLxltO1b-sLGGovZGdaJnu8d0A-Ug.JPEG/1783131560092.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "4ae38591abcf6b731dd6",
@@ -414,7 +593,13 @@
       "keywords": [
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-52f039073e5ed7a01013.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDJfMjA0/MDAxNzgyOTgyODE4NjEx.oeCT5iKvt6YgXNN-yLQ4CQstPSVODwSN0pLvHb_LihAg.WzipmnIzVigLCeqh_CseH4pJ29VxJNQRahN6LJMoN6wg.JPEG/20260702_125001.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "cb10bb2a126459e5e418",
@@ -425,7 +610,13 @@
         "품질이 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-f6c0dd39816314d310ce.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA3MDFfMTcg/MDAxNzgyODg4MDcyNjAy.tZu0rm5HpzLdf4291Uqvl6AP86kjYj08OqSyyGmtlOMg.tmnrAeyEgtbfU2Xrcem-gHf5ir1Ssob9Tr4YlQ6Xi0cg.JPEG/1782888032938.png.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "b380da8fd2b1a53558e1",
@@ -439,7 +630,8 @@
         "신상품이 많아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "db73cad101243f5f8a35",
@@ -452,7 +644,8 @@
         "친절해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "039ecca73d2ce748c6b9",
@@ -466,7 +659,17 @@
         "종류가 다양해요",
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-ba0104cf377aee355cf9.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjNfMTMw/MDAxNzgyMjA2ODU0MjE3.eLkVihiFwk9rtOL3yyTKVAgjBYJVbK2ZmK-a1INn7xkg.QWSYiw5X2WXMXh5nRnnxrfeTo7GKIayt4H64E1_izXkg.JPEG/20260623_175230.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-ca13509788e280d7a6f6.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjA2MjNfMTc1/MDAxNzgyMjA2ODU0MjYw.xTABSEGJggDE6XSuhmFxvdaa1C-Yl76RfA0GqhjEFDgg.2A2iyNeUVwKHAZ301KHutODKNMy-sFEJgPEqmGAKWK4g.JPEG/20260623_175245.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "f19a3a1a859b0f65d6aa",
@@ -477,7 +680,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "93b2539e51b809246f97",
@@ -490,7 +694,8 @@
         "종류가 다양해요",
         "품질이 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "d3ce2706b94d74ff1ba4",
@@ -504,7 +709,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "21d7c1f1decde41bc4d8",
@@ -517,7 +723,8 @@
         "추천을 잘해줘요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "a0857da5e4e4ca5098e3",
@@ -531,7 +738,8 @@
         "신상품이 많아요",
         "A/S가 세심해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "2426ba8b485b2ef1d91d",
@@ -545,7 +753,13 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-d02ba6d0d9cdba73e882.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTNfOTgg/MDAxNzczMzc0OTkzODcw.YN0uERwBh_0VtUWb5uVsLpXBqf3218eerdJ5GfOXnOwg.ASUwg82O669xObK804wekznjogY7fA5iMZppKviJ3-Yg.JPEG/20260313_130717.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9eb5c061509d272c09df",
@@ -559,7 +773,13 @@
         "시설이 깔끔해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-b32a224181918dcb61ea.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTFfMjEy/MDAxNzczMjE5MzY1NTI1.wmg-jWVDaOEsOoPlLjWZUBzvWdUIny7xTV__sxZ4vgAg.-KkRu4M3xQQSOWpwfMBPH1f22VX9xzBKYPA-T_nD5lcg.JPEG/20260311_175449.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "04155b043fd91fdff047",
@@ -572,7 +792,21 @@
         "친절해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-6cce9362f8926658f89d.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTFfMTM3/MDAxNzczMTk5MTE1Nzc4.NzxOJeQS3iqe1auVrNZyYCKuAKYdiPEgmJU8UvoV3Ngg.4iUHf6GsaINLPSwMyBbChZg97Gw6TbUNLfaajWxmLKkg.JPEG/A7780788-AAF1-4302-851C-093BE5838DEE.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-b03fbab1b4936bdf9dca.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTFfMjM3/MDAxNzczMTk5MTE2NjA2.JEe9RHhJY7zhnBwtIrHD07npHARb0GSXWLCNq3kVvuwg.DO7WDtXOilJl7yT2atCrZPaYlmE4rIIsgClu4PMUMscg.JPEG/FDE56228-3F16-45EA-89CF-5111C1CD0DBC.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-49a59064a02b1f3047b5.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMTFfNjkg/MDAxNzczMTk5MTE4NTYz.NPZPbVlvtc_cBKLj_RNCeWCLub_-5N4HQ8dNHae38mIg.RLbW5c3hp77vIsEUjOoC_e-4_v19aHrUkVjGe2-dDfkg.JPEG/DEB53065-0EAB-42DA-89F4-F240690CE9E7.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "add15b57c116255ca0ca",
@@ -586,7 +820,13 @@
         "시설이 깔끔해요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-67b263e37af62e9789e3.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDlfMTUw/MDAxNzczMDQ4MzMzNzg3.NFW7oDtU3XkD0k41Gj1Q9TYwBjl6fXxsfLCOvDGeBZsg.3HVm0N2asKP1d7V47OrERVF8WK72BC8QTRIeTsjstwUg.JPEG/20260309_172615.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "8b1f0c7ae63bf9385a13",
@@ -597,7 +837,8 @@
         "가성비가 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "9146d0052b2bb1e58e84",
@@ -611,7 +852,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "4b83e30481e3351fbdf3",
@@ -625,7 +867,8 @@
         "품질이 좋아요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "676660be8b6fe047ac4c",
@@ -638,7 +881,13 @@
         "시설이 깔끔해요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-f72c2135607771ddf132.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDFfODcg/MDAxNzcyMzM5MTY4NjY3.AH6w695Mp887ZA6R2pYE_gPifsLmqeyJ0sH5DoTG22kg.-E3PAPRpcZhOgepPMfbCU1VmB3JsTT3zRpg8xdQlfFUg.JPEG/20260301_130410.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9613f8340df577b9aab5",
@@ -652,7 +901,13 @@
         "종류가 다양해요",
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-84b6f081d2f747086baf.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAzMDFfMjYg/MDAxNzcyMzMzMzExNjEw.jBG1cCXIAkT-13jmik-wIG1HLEekFKOJzdmpVLHgr7Ug.I7z0sFBzatdYh4HtuJj_ekkZOhuqPmSMxygUc4g5pR8g.JPEG/41D113DA-35B4-4360-A01E-3948E20D3AFB.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "367f24612dd4f8a57a1c",
@@ -664,7 +919,13 @@
         "주차하기 편해요",
         "품질이 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-75b0bac95a0a1e42cf34.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAyMjdfMTYy/MDAxNzcyMTk5ODE4MDQy.eM85Jltj-hvRBaqcnc-GBZ6_YopmAkRMbahWXW_d0kcg.H2-49ARRj7do6ynFmJISWmrbUg7FDKel-6qNsZvFEh4g.JPEG/EC65364B-7971-4074-969D-C1FFF29EBF48.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "e1f8c87cd6807aa973c0",
@@ -676,7 +937,17 @@
         "주차하기 편해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-957b4cc6d3be1307c2bb.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTVfNTAg/MDAxNzcxMTM5NTE2ODUx.1m-wW6nlzjk_uqVrDs25hvazE2D7sNIT-Hi3n2VwxxIg.xl6JiXqk47rE2pawhw9cUZV3Hh07V_taAY8vPUJJ4qwg.JPEG/1771139510313.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-4eb28b3a6dddfe03a2e9.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAyMTVfMTg2/MDAxNzcxMTM5NTIzNDUw.L5TJVFreevbQ9WVIwPDWLC5V-RC-v1O2QUtThYZEptsg.OzY13Dh8aWIg5u-x88NSCLKY84RsNhyoyIaq7SV1HuEg.JPEG/1771139510463.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "259e213a515f952787c7",
@@ -690,7 +961,8 @@
         "A/S가 세심해요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "760b372cbf175ca8323f",
@@ -704,7 +976,21 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-353e0e9fc8e9a57be412.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjRfMjA5/MDAxNzY5MjMxMjI2NTc4.qK6s5H0J0HxN7G8U1TcGxd669vxUSjHWwRGs58fV-wIg.OirBjb3pALZEf_K6noafXxroRMUkAEODmJAct6jDFUog.JPEG/3C851123-CC5B-4094-83DB-5C8082D5642E.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-379b3d0a637adc50d4cf.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjRfNzkg/MDAxNzY5MjMxMjI1OTg2.d4o76gwPIf54JhdCUMR8YAK4XvdgO1b0qCgJC7zD838g.qcV-H_dZke0LUHxd3s5PSdh5FlsKHj2yTky6Cw4Um5og.JPEG/CFB0C621-3BB2-427F-8EA1-CC7867B23A5B.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-63db086c72d8c5afe185.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAxMjRfMTk1/MDAxNzY5MjMxMjI2MjI1.iDsvgqxaesn9EFiR93GMLNTowc5RtPbC8pW0IEY1AK8g.hIuLsKp98CV4obohxCXNQMjeRXgW1BaVECKcfk5czBog.JPEG/3A42491D-1203-4AB0-935D-0E688EBCF403.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "930dc88564c5315c2f3f",
@@ -716,7 +1002,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-8c321ce97cdaae0c78a3.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNjAxMDFfMjk3/MDAxNzY3MjM5MzQ0MDE3.BClE6L5ML5yYq-H3Jd8pYjZo8Oz11hfJbnKX8BfLFVAg.H4mTFoEE6aAT4OLSZH7nVtcBwseYuQtwT6P6lg3c81kg.JPEG/2836E7E9-BB1F-4D2A-99A0-34F8D913DA78.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "bbba3b51556aa3eb2ba9",
@@ -730,7 +1022,17 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-6abf1c93cdae397ead69.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjBfMTM1/MDAxNzY2MjEyNjYzNzIy.99fX9mP3NnuCqoGkZDtxvbrknOuFUCDKULdYXasc9TAg.bCu5WhMIM3IERM1mx3oFnWSLQ_VfOkTIl_xs3MeNcQog.JPEG/1000027198.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-fa8275d68c28af5c228f.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEyMjBfODcg/MDAxNzY2MjEyNjYzMjk5.czoKqy3stfx4DqTmb-PBUeOs-DmdySL0rXqJkwlZcfcg.hQY4etsdg6MiReKJGsIDh2glPoLub4swyo5Fk2yJgWcg.JPEG/1000027197.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9b1e0e118e7c22742513",
@@ -742,7 +1044,8 @@
         "주차하기 편해요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "1cd10159842b17e5910d",
@@ -752,7 +1055,8 @@
       "keywords": [
         "가성비가 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "9052b9128f6e801868e3",
@@ -766,7 +1070,17 @@
         "친절해요",
         "분위기가 편안해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-18b4345922c86f3c8094.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjdfNTcg/MDAxNzYxNTUxNTUzNjY0.ZAXrCOxF-iDDwtoCVtmd68M1jHOgonlgTQ8G0wVPZFcg.Lcf5GvNMA_ZJjk46ZoCqN-IE4GXrAzk0PVUchu6lEicg.JPEG/20251027_132358.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-6cabe536925c97c667d0.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjdfNzYg/MDAxNzYxNTUxNTYzOTk2.xCJU2hk4Dzp6QOLBKcuhetYuBvqkvYK2EMJXP6q2In4g.yYwZPqypkOKDGnj85K2PjWepqbN5PZgSgaaKhG89EHEg.JPEG/20251027_131904.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "914eba8eaec1fd2ac43f",
@@ -780,7 +1094,17 @@
         "A/S가 세심해요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-ce513f1189c3bdc82746.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMzBfMTA2/MDAxNzYxODA5ODQyNzI1.B4eiBAeqCBwOppZdHx-_pY0DmtdfuLqRy8wMBBO4Wqsg.36_i2Z3Xy-hnTpyToYmbyIpETTMcvtrfj-cS86akBMog.JPEG/1000011184.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-73fefbe73a0827af827a.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMzBfMjg0/MDAxNzYxODA5ODQyODQ4.L5Ey3qytoJsKGTyOllScdmea4srpyRD1m0c-PpEPTpQg.4-U6NbvF0hFJKfYZcE9Qtdd6PV-2BBRDa4iz5ZhbcMIg.JPEG/1000011183.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "925d9d93535a25ef9948",
@@ -791,7 +1115,8 @@
         "가성비가 좋아요",
         "친절해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "2bfbc4e70666ea8d690d",
@@ -805,7 +1130,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "357d136cd4798d07cc9d",
@@ -817,7 +1143,8 @@
         "친절해요",
         "추천을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "9de4493ed5149f9932b3",
@@ -831,7 +1158,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-1e71c9a0eeb5ecc6b7a9.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMTlfNDcg/MDAxNzYwODUwMDc1OTQ2.ZIJSLLaExZVrOMuyuMTUjI1i_HejpNmU8tlnRoYyKsQg.ElEuFoUujngxj-l40QgDgntofyqqnnCP0pcoiegdcIQg.JPEG/20251019_140034.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "987b495f9b6ea6726ead",
@@ -845,7 +1178,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "ec3e626448e8f0d24f78",
@@ -858,7 +1192,8 @@
         "시설이 깔끔해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "ae9da1826d10f5dfabe4",
@@ -872,7 +1207,8 @@
         "품질이 좋아요",
         "신상품이 많아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "f6b8d047b381c44afe78",
@@ -884,7 +1220,8 @@
         "설명이 자세해요",
         "종류가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "bff2bb6bee6079b0bdb3",
@@ -896,7 +1233,8 @@
         "주차하기 편해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "b074ab7c30f535fbafb7",
@@ -910,7 +1248,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-5d2a7ebd3812503f5cf1.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTEwMjdfNTgg/MDAxNzYxNTM4OTQ3NzEw.gyIwV6Yn6iT8JpBJEnbXBG32PQ4VwQl3qZNTjPehy8Ug.0Y6XUm-2pv_ApYiqMRKbTnoA-Y7o1iY5fhjQx6cQs3Ig.JPEG/20251027_131911.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "a796741957ed077127ef",
@@ -924,7 +1268,45 @@
         "추천을 잘해줘요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-2d5f82b46c49768dad8e.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfODEg/MDAxNzU3OTQ2ODgwMzMy.wfv4IP3Dxv9dHklKlOlVpC6_u8ha2ETovLJViwvSVW4g.MX0Nhrc8d1UZZN3jLdX5MB9OD_9EMXuVozyuX0jgbkcg.JPEG/20250907_153304.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-7c0f94c716e7d6366326.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfNzEg/MDAxNzU3OTQ2ODgyNzE4.bPUIH4VeLESWGMHyXvlMJH-5vQckgDMGhlgQ3Vpi9q0g.nvsrie624fyb-W5VsRLss8-W5tCySu_ZYDMlbVHOYvUg.JPEG/20250907_150533.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-97bd883a2a2e017bf70e.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfOTMg/MDAxNzU3OTQ2ODg0Mzc0.PUf1zk-4OpMhihDijidAExNVMF8vPPL89ku3xpW-exkg.tmXU8SNHIdMG4x5kuknAmiHxA9Dk5Z_dyoRqftBrZ_cg.JPEG/20250907_150642.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-2502fecbef687eca8525.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMjIw/MDAxNzU3OTQ2ODg2MTcz.vduzKboSOZLmGbhAkRBOgDxnsQPCSrXmeVf1z89595kg.Fc_0vBLSMawkaeQJZyJoQXbMoa_Un6ilDLFVbIhKcgUg.JPEG/20250907_145854.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-a24d789479fb2a430d80.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMTA4/MDAxNzU3OTQ2ODg5OTg3.uOIiOocMpzm-Pwq4NhUXJmD4XpJrVmqXcvMq6k5mGXYg.4x2gMpRA1O3KI6oH1YTItypKclzoaTDCa6_4gbREIjwg.JPEG/20250907_150124.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-e4937638b05db7e0304f.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMjc3/MDAxNzU3OTQ2ODg3MzUx.nTZ_r6MyUqPn-z7zuLooQoMLmgkiS_gE1_MasT4MDnYg.vWfknWpSEoWvE_6_fRTT_wLd9UZfKpcgXJsCTTTbZeog.JPEG/20250907_145819.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-e50cfaabbadc63309772.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMTMg/MDAxNzU3OTQ2ODg5MzYx.rjcAbqURw7mE61hefwhro7yNHnVdRBCKY21_mUvSjQ8g.mLINKoXYJO2Z2NluQYel_v9USOUjvgwZpLZPPCNwTfcg.JPEG/20250907_145658.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-aa739f67095f5f9f4071.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMzMg/MDAxNzU3OTQ2ODkwOTA1.qwBl6qiyetPo8ASMi2rcTItOvco_1dSSAXPKx-SCKXAg.rMtBHMJe47FbqAppwOfrQ8ZSql3k5j2qj0t1Rr_ryiEg.JPEG/20250907_145829.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-bd08a93d8b8e4069a507.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA5MTVfMTU0/MDAxNzU3OTQ2ODkwNjIw.cD8GGXpKjaZO09kI1vKFdCc-2_gyYrrJqQXb05jyIqAg.e9SWRAbCntvCRsscDwALxcgUkB2cAj01fnNsvxKi4wog.JPEG/20250907_152549.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "f57692724a0d8c23cb09",
@@ -938,7 +1320,8 @@
         "품질이 좋아요",
         "사이즈가 다양해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "3798e960d61d2675ad9d",
@@ -952,7 +1335,8 @@
         "시설이 깔끔해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "45c10dc335ddf5d9132c",
@@ -966,7 +1350,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-12c8c83b3bbcd756b4c7.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNTA2MDdfMjcw/MDAxNzQ5Mjc3ODUzNDMx.0BjF6qZB0oIsIwqz34Og185rJ159rZqf3cDVnB3sH-4g.ZmG61jdKwLkOKapyoTK8Jl7xDOB-zU-yf-9A-uwiJ6kg.JPEG/5F994F3D-DC24-436D-B609-2F4151DB9080.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "c51a59534e1d5f7a8279",
@@ -979,7 +1369,13 @@
         "시설이 깔끔해요",
         "품질이 좋아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-6780cfbeeb7f299460f6.webp",
+          "source": "https://search.pstatic.net/common/?autoRotate=true&quality=95&type=f&size=480x600&src=https%3A%2F%2Fvideo-phinf.pstatic.net%2F20250227_207%2F17406254215577lugh_JPEG%2FeW00MAjVwj_03.jpg"
+        }
+      ]
     },
     {
       "id": "ddd231fdb8a9a9f60292",
@@ -993,7 +1389,8 @@
         "시설이 깔끔해요",
         "설명이 자세해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "e0bacfd32747b4568b3a",
@@ -1007,7 +1404,17 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-6f502bf63d74f7b9ef97.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEyMDRfMjkx/MDAxNzMzMjc2NjA1NTEy.iYktH1OfoIbg5m3rPhlZmhxTTYAAS5sy9fKMDvr9fMUg.8nFPtlE9qCeXOzHDN2-aiyBspuCBTOtF2qSQ_SNtm9cg.JPEG/9FD7A038-EA06-424F-9EAD-0D255D0914AE.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-6ad3930e52c9c53fa31e.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEyMDRfMTIg/MDAxNzMzMjc2NjExODEx.MERalUetJg2R4UOyKFhbz1KfrhpCBkcbleUEWReyU-4g.p3plIoMiDBHJ9JH0eCsVl3gRWUMIsZn8XE_z0s2UBhcg.JPEG/3A141856-8C12-498A-AEE1-3811CA89F189.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "8aa72e10f5c407b16453",
@@ -1021,7 +1428,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-1eb570334dba9822c10e.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDExMDRfMjA2/MDAxNzMwNzE3MjYwMzQ4.LGeV-XTV_9sy6VJ696vlpkFq0sn2KY2ee_XSEWr1yiMg.s0gfb5a81xcUnFs-Ve4JDHcsAcmndVq6qTAF53AHNFkg.JPEG/20241104_194221.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "4b6bb599f892a472740e",
@@ -1035,7 +1448,13 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-513c16f67d2de5303be9.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEwMDNfMjc3/MDAxNzI3OTM1NjE4ODE4.pyeEW_7tSIeNksIpHamPNb1YxF2kUDQzJupa91_ItNMg.w1UI5qvV6OXl_pj8nryJsd4-KSSdguxsD970IGs9XJQg.JPEG/1000003026.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "a16950d92de5151e1043",
@@ -1049,7 +1468,21 @@
         "종류가 다양해요",
         "신상품이 많아요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-c25a9ac62c5c65b57ff1.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEwMDNfMjQw/MDAxNzI3OTMwMTEyODAw.HMbgvMNnVET4NuexMlJ3kaBhox602dYCl-m1yU8UvgYg.s8arLLRwBJHvds97rj45B9uRLmk6AZ3GE7WlZ9Ck0X0g.JPEG/EAD17FF3-1048-4B4B-8CEB-88B7CAB56FFB.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-c2db8c324b7dabdc9130.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEwMDNfMjgg/MDAxNzI3OTMwMTEyNjE2._xRQQeip0P-GX1JEonJ8OiefEdkuxZjEfixxlA-KXPQg.LztfutmzSxcgiY9vtPa0eWXB48FU7apuLEGwf57LFw8g.JPEG/C7C72947-7218-4088-8FDC-90E6CCDFE6AB.jpeg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-cb16eb1f1f80a0dd39be.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDEwMDNfNTUg/MDAxNzI3OTMwMTEyNjQ0.eioOG523n-LHVxaj9mt_CmtQLf3MybY9PmTzE3hAoQ8g.jou9XT0Ru-JN2h7pv3kd2xmll7XZtUyCdISdNpLY6aIg.JPEG/4BC12699-8589-49F8-99FB-538AC757719F.jpeg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "6250d9f5b1f01226cf2b",
@@ -1063,7 +1496,8 @@
         "친절해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "9fe2206998dfa9d8ffcf",
@@ -1077,7 +1511,29 @@
         "분위기가 편안해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-4a7ea3126a944679bccb.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDNfMTUy/MDAxNzIyNjY1NTk2NzIw.ICbCbIMFg-zqVPkof9G3pACaWVLa7xpplT4oQuuAZ-sg.8gXiBOSJpU1uwybSVq7qbtfrFLYFFRkdRIgExw8o3Iog.JPEG/20240803_150029.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-595506cf9c9bc85590cc.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDNfMTI1/MDAxNzIyNjY1NTk2OTI5.hF84TbV08jvstbNGEzVgEHa2QF1uKJUiFKhgM6bWxPgg.HEPdMvC5OhrIm533OTRy7tUZ0y_Dgc-z5Y4vjPIPoicg.JPEG/20240803_150036.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-9fe9e31151a807f84217.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDNfMTYg/MDAxNzIyNjY1NTk3MTIz.djj4QZjJduTezyP2nuICMsV6N4hewRoPt4P47IhS--4g.MxEQiJzB-lHhLpMiZDzjbGGe_x6i7fkKfWjDcEBO7Kkg.JPEG/20240803_150051.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-cb3bd6ea5e5283ec8ef6.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDNfMTQ0/MDAxNzIyNjY1NTk3Mzgx.oGiySJCGXqdtpPokIHYr0xsKs7_amDx8DCCHWw-PHwwg.wyAyZGTwq5gafLwPjQcYJ03gt-3ECiFhJTXg-jDDiJ4g.JPEG/20240803_150059.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-6cee9a3e501dfcef2536.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDNfMjE2/MDAxNzIyNjY1NTk3NjM5.R48ATAb2SGQFPXXnCmYdSe3xJS7x-t6nWXJYZ9HYjnIg.SmL7XWOERvayux0Z7KKIwUaXiwsJINg97jfEad3Y38wg.JPEG/20240803_150112.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9a3cb623909579a8bb8c",
@@ -1091,7 +1547,17 @@
         "주차하기 편해요",
         "추천을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-62cc2c09ac85d07be112.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDFfMjAw/MDAxNzIyNDk5NDk0Mjg3.v4T3chYmYHstUR_dTDz-NuEh5s3RU0mWOAL8GExBdYog.KYzwe_5GCfHcSwjI0V5dc1UTesxku4eVQAUYOgseEtIg.JPEG/20240801_131710.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-e9c1acf5439af5c40f55.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA4MDFfNzgg/MDAxNzIyNDk5NDk0NDA5.O5N7s2EAYVmHCspSwWT6uTkiF_StGPN8MUIy5vaK5Fwg.P-_4HZRppZRARS6b-LT_2jnlbWTPyDqdduHG7sqqRzMg.JPEG/20240801_131232.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "9b803fb67611486cd721",
@@ -1105,7 +1571,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": []
     },
     {
       "id": "f4b0bf0fec94ab7e9a87",
@@ -1119,7 +1586,29 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-c0f9b72b9948a173ccd2.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfMTgg/MDAxNzIxOTc2MTIyNDA1.rcewlcvR-FF0pyomVguocJbth6SLXAlHZYPC24uJw3Qg.F_D7781RFlo_SHefKzqWU3ZfoghmclkVVvLSdpwE2ysg.JPEG/20240715_175412.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-fdb65526f094bb93147a.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfNDAg/MDAxNzIxOTc2MTIyMjk5.JRJgBIqOMQx8MiaT7h8slyF3DWTDOzoit5UvcdDzI3kg.eVCvFB3erA3yJUDnxYqpNa8eMJi2WJ-kjeB_LunQEIUg.JPEG/20240715_175318.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-1ea396cc32020dbf0169.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfMTQy/MDAxNzIxOTc2MTIyNjc3.QFT6Tu1Mpf83AaMZDl7tbPPVrkAFLsPf_ARTf9E5baQg.aaHO8clXfoBcLuRttLAHFgKe1rpWXQIEZOFGrPUPf2Ag.JPEG/20240715_175343.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-6ea17bf41ccaa18d91bf.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfODkg/MDAxNzIxOTc2MTIyNjIx.902Q6CX9pPuze9fjYRX3C5SPDT_Xp2r7i4Jy0hPSgWsg.ri1SMVNZdbUpnCZp54j19OfIBgPEw3_RcYukEGAvK6gg.JPEG/20240715_175353.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-b54f93c4df7bfd9555bb.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfNzgg/MDAxNzIxOTc2MTIyNzY4.HcHr-Q9J4zoE3Cl1Z1E3fnrcQTibbs0_PRBNYwIf6mkg.zUiKcHbc6m-rePhJH7rm9650AbrZ8nvGLNd6zdv8_wYg.JPEG/20240715_175339.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "d875fe6f9652c2ce2d10",
@@ -1133,7 +1622,17 @@
         "주차하기 편해요",
         "추천을 잘해줘요"
       ],
-      "type": "text"
+      "type": "text",
+      "photos": [
+        {
+          "src": "assets/review-photo-a1a047fa3be561c9684b.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfNzAg/MDAxNzIxOTgzODczOTcx.cgM1OjHxEbTG285d0P5AiZn2RouRA_qd7nZVUwfS4vAg.eLb5xmRwQ1Hbe3ZMQLUxqEsH4Sd33uhgwh6xNStLmnwg.JPEG/20240725_190350.jpg.jpg?type=w1500_60_sharpen"
+        },
+        {
+          "src": "assets/review-photo-b6307171e6ca06677ea0.webp",
+          "source": "https://pup-review-phinf.pstatic.net/MjAyNDA3MjZfOCAg/MDAxNzIxOTgzODc0MzI0.Oh8HhnZv7qcKw7OW8a5rY3r6pROTAKlWZ8VgH5TQOvYg.dXIWw2c96EE15TlRTN9BsCY0P6rtdH6ofQVqEz1H4jsg.JPEG/20240725_190524.jpg.jpg?type=w1500_60_sharpen"
+        }
+      ]
     },
     {
       "id": "c2c5e72a09da112a2fac",
@@ -1145,7 +1644,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "617f1803f0f8f4727f4e",
@@ -1157,7 +1657,8 @@
         "가성비가 좋아요",
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "aef15426cf538a1517fa",
@@ -1167,7 +1668,8 @@
       "keywords": [
         "A/S가 세심해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "5410f053793b8bc89280",
@@ -1181,7 +1683,8 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "85040e7bf5e9f435f88d",
@@ -1191,7 +1694,8 @@
       "keywords": [
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "591b8e246ccdd77d65e8",
@@ -1205,7 +1709,8 @@
         "종류가 다양해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "65969c22c2c7a0a2d461",
@@ -1219,7 +1724,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "2f2e59e6fba98e9617a7",
@@ -1233,7 +1739,8 @@
         "시설이 깔끔해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "6f285790a1d0815813bc",
@@ -1247,7 +1754,8 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "4c0ade4093886995abe6",
@@ -1261,7 +1769,8 @@
         "종류가 다양해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "9466f7535d00a6e8a24c",
@@ -1275,7 +1784,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "56c59bf4566c8435616a",
@@ -1289,7 +1799,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "b4cb985f0b58b049b9c2",
@@ -1303,7 +1814,8 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "c7a237e6590cff642e7b",
@@ -1317,7 +1829,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "22a996ba2f5de47bd876",
@@ -1331,7 +1844,8 @@
         "품질이 좋아요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "dd0d62180f41895f2880",
@@ -1345,7 +1859,8 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "dd292a0bd89d73406aac",
@@ -1359,7 +1874,8 @@
         "시설이 깔끔해요",
         "가성비가 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "e40cb4440de15aadaf78",
@@ -1373,7 +1889,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "52db30fe8129182095e6",
@@ -1387,7 +1904,8 @@
         "친절해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "eef51cb0579ad60057cf",
@@ -1401,7 +1919,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "02758307223cee075b5f",
@@ -1415,7 +1934,8 @@
         "신상품이 많아요",
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "0cbf7e16c78569a4ddc1",
@@ -1429,7 +1949,8 @@
         "A/S가 세심해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "555cce7669c64d9d8b21",
@@ -1443,7 +1964,8 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "914ec95543e8620da26c",
@@ -1457,7 +1979,8 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "9cea0804a01b2456dbff",
@@ -1471,7 +1994,8 @@
         "친절해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "99171afcdfca23879140",
@@ -1484,7 +2008,8 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "674a3b72ab3235e0120a",
@@ -1498,7 +2023,8 @@
         "가성비가 좋아요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "9039a0eebef6a11a7b72",
@@ -1512,7 +2038,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "df08a51c610c95865898",
@@ -1526,7 +2053,8 @@
         "분위기가 편안해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "0c24fa648f14493896a8",
@@ -1540,7 +2068,8 @@
         "품질이 좋아요",
         "종류가 다양해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "e65aeb6f7784184159cd",
@@ -1554,7 +2083,8 @@
         "품질이 좋아요",
         "A/S가 세심해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "3f4920e5a85da1375595",
@@ -1568,7 +2098,8 @@
         "품질이 좋아요",
         "A/S가 세심해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "0b3980e42e01236dab19",
@@ -1582,7 +2113,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "7a3e8f6bba53248e084a",
@@ -1596,7 +2128,8 @@
         "가성비가 좋아요",
         "종류가 다양해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "d45a05f87dd762d4e657",
@@ -1610,7 +2143,8 @@
         "A/S가 세심해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "1a3367189ba3c5353d65",
@@ -1624,7 +2158,8 @@
         "A/S가 세심해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "e5cea54ad61620493d32",
@@ -1638,7 +2173,8 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "cb43832e17be8d019541",
@@ -1652,7 +2188,8 @@
         "종류가 다양해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "65cab715820f1b1217b7",
@@ -1666,7 +2203,8 @@
         "친절해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "c2e77e397a7bfa471cbe",
@@ -1680,7 +2218,8 @@
         "종류가 다양해요",
         "A/S가 세심해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "0a5f69e6c37aa8480551",
@@ -1694,7 +2233,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "b8372ab898ccc41fdfc4",
@@ -1708,7 +2248,8 @@
         "종류가 다양해요",
         "품질이 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "6a9cab0734f06596c54b",
@@ -1722,7 +2263,8 @@
         "친절해요",
         "주차하기 편해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "bdace01ef566daf32c12",
@@ -1736,7 +2278,8 @@
         "친절해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "1d088295eb932ac519a4",
@@ -1750,7 +2293,8 @@
         "주차하기 편해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "14c888ebe9db7d5d3bec",
@@ -1764,7 +2308,8 @@
         "주문제작을 잘해줘요",
         "가성비가 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "c6b62b04e6e6dbe9aafa",
@@ -1778,7 +2323,8 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "afe97d67c93be938dafa",
@@ -1792,7 +2338,8 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "c9974ab3a7b9b29a37e5",
@@ -1806,7 +2353,8 @@
         "A/S가 세심해요",
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "2e5d5ebe893888634144",
@@ -1816,7 +2364,8 @@
       "keywords": [
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "a1614ebd11ab045ddca8",
@@ -1830,7 +2379,8 @@
         "종류가 다양해요",
         "특색 있는 제품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "973157292740c661e09b",
@@ -1844,7 +2394,8 @@
         "추천을 잘해줘요",
         "특색 있는 제품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "8b3c0a0c7c26f5b8ee98",
@@ -1858,7 +2409,8 @@
         "품질이 좋아요",
         "종류가 다양해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "8166173a873cbb2e46e8",
@@ -1868,7 +2420,8 @@
       "keywords": [
         "친절해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "a00c89957eedf573f649",
@@ -1882,7 +2435,8 @@
         "시설이 깔끔해요",
         "종류가 다양해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "101605ca84a2b65b9131",
@@ -1896,7 +2450,8 @@
         "종류가 다양해요",
         "신상품이 많아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "dddf01af613d681a703d",
@@ -1910,7 +2465,8 @@
         "시설이 깔끔해요",
         "가성비가 좋아요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "e0b191e47c5cc0a7c839",
@@ -1924,7 +2480,8 @@
         "시설이 깔끔해요",
         "분위기가 편안해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "2e431b2c91bbf5503afa",
@@ -1938,7 +2495,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "652cc61626816d24e66d",
@@ -1949,7 +2507,8 @@
         "주차하기 편해요",
         "시설이 깔끔해요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     },
     {
       "id": "d8f92ada03a521610d82",
@@ -1963,7 +2522,8 @@
         "시설이 깔끔해요",
         "주문제작을 잘해줘요"
       ],
-      "type": "keyword"
+      "type": "keyword",
+      "photos": []
     }
   ]
 }

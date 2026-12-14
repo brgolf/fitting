@@ -40,7 +40,7 @@ export function PhotoDialog() {
       ref={dialog}
       id="photo-dialog"
       className="photo-dialog"
-      aria-label="매장 사진 크게 보기"
+      aria-label="사진 크게 보기"
       onClose={() => document.body.classList.remove("photo-open")}
       onClick={(event) => {
         const element = event.currentTarget;

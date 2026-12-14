@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import data from "@/reviews.json";
+import { sitePath } from "@/lib/site-path";
 
 export function CustomerReviews() {
   const [expanded, setExpanded] = useState(false);
@@ -28,6 +29,9 @@ export function CustomerReviews() {
               <strong>{review.author.includes("*") ? review.author : `${review.author.slice(0, 2)}***`}</strong>
               <time dateTime={review.date}>{review.date.replaceAll("-", ".")}</time>
             </div>
+            {review.photos.length > 0 && <div className="review-photos" aria-label="리뷰 첨부 사진">
+              {review.photos.map((photo, photoIndex) => <button key={photo.src} type="button" data-photo={sitePath(photo.src)} aria-label={`리뷰 첨부 사진 ${photoIndex + 1} 크게 보기`}><img src={sitePath(photo.src)} alt={`${review.date} 방문 리뷰 첨부 사진 ${photoIndex + 1}`} width={320} height={240} loading="lazy" decoding="async" /></button>)}
+            </div>}
             {review.text.length > 170 ? (
               <details className="review-full-text">
                 <summary><span>{review.text.slice(0, 170)}…</span><small>후기 전문 읽기 +</small></summary>
