@@ -1083,6 +1083,12 @@ export default function Page() {
                     <span>이미지를 누르면 네이버 지도가 열립니다 ↗</span>
                   </a>
                   <figure className="visit-storefront">
+                    <a
+                      href={sitePath("assets/storefront-visit-clean.png")}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="매장 사진 원본 크기로 보기 (새 창)"
+                    >
                     <img
                       src={sitePath("assets/storefront-visit-clean.png")}
                       width={1456}
@@ -1091,14 +1097,14 @@ export default function Page() {
                       decoding="async"
                       alt="바른골프피팅센터 동래점의 간판과 매장 출입구"
                     />
-                    <figcaption>매장 입구 · 삼정자이언츠파크 2층 210호</figcaption>
+                    </a>
+                    <figcaption>
+                      <strong>매장 입구</strong>
+                      <span>삼정자이언츠파크<br />2층 210호</span>
+                      <span>사진을 누르면 원본 크기로 볼 수 있습니다 ↗</span>
+                    </figcaption>
                   </figure>
                 </div>
-                <p>
-                  삼정자이언츠파크 · 2층 210호
-                  <br />
-                  약도 이미지를 눌러 네이버 지도에서 위치와 길찾기를 확인하세요.
-                </p>
               </div>
             </div>
           </section>
