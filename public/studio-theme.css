@@ -87,3 +87,7 @@ body .business-footer .business-details p,body .business-footer small,body .busi
 
 body .button.kakao-consult-button { background:#fee500; border-color:#fee500; color:#191600; }
 body .button.kakao-consult-button:hover { background:#f0d800; border-color:#f0d800; color:#191600; }
+/* Storefront photo below the visit map. */
+body .visit-storefront { margin:20px 0 0; }
+body .visit-storefront img { display:block; width:100%; height:auto; border-radius:10px; }
+body .visit-storefront figcaption { margin-top:10px; color:var(--muted); font-size:13px; line-height:1.6; }
