@@ -6,7 +6,12 @@ import { sitePath } from "@/lib/site-path";
 export function CustomerReviews() {
   const [expanded, setExpanded] = useState(false);
   const [filter, setFilter] = useState("all");
-  const reviews = data.reviews.filter(review => filter === "all" || review.type === filter).toSorted((a, b) => b.date.localeCompare(a.date));
+  const reviews = data.reviews
+    .filter(review => filter === "all" || review.type === filter)
+    .toSorted((a, b) =>
+      Number(b.photos.length > 0) - Number(a.photos.length > 0) ||
+      b.date.localeCompare(a.date)
+    );
   return (
     <section className="section customer-reviews" id="reviews" aria-labelledby="reviews-title">
       <div className="reviews-heading">

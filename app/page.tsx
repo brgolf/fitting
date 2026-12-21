@@ -226,11 +226,6 @@ export default function Page() {
               <br />
               데이터를 <em>확신으로.</em>
             </h2>
-            <p>
-              충분히 듣고, 정밀하게 분석하고,
-              <br />
-              직접 경험하며 맞춰갑니다.
-            </p>
           </div>
           <ol>
             <li>
@@ -252,7 +247,6 @@ export default function Page() {
                   </svg>
                   상담 &amp; 클럽 체크
                 </h3>
-                <p>플레이 스타일과 고민, 현재 사용하는 클럽을 확인합니다.</p>
               </div>
             </li>
             <li>
@@ -273,10 +267,6 @@ export default function Page() {
                   </svg>
                   스윙 데이터 분석
                 </h3>
-                <p>
-                  FlightScope·QED 데이터를 바탕으로 볼스피드, 발사각, 스핀과 샷
-                  패턴을 분석합니다.
-                </p>
               </div>
             </li>
             <li>
@@ -300,7 +290,6 @@ export default function Page() {
                   </svg>
                   테스트 &amp; 맞춤 피팅
                 </h3>
-                <p>헤드와 샤프트 조합을 비교하며 적합한 세팅을 찾습니다.</p>
               </div>
             </li>
             <li>
@@ -322,7 +311,6 @@ export default function Page() {
                   </svg>
                   최종 세팅 &amp; 피드백
                 </h3>
-                <p>완성된 클럽을 점검하고 사용 방향을 안내합니다.</p>
               </div>
             </li>
           </ol>
@@ -391,9 +379,6 @@ export default function Page() {
                   </svg>
                   드라이버 피팅
                 </h3>
-                <p>
-                  탄도·스핀·방향성의 균형을 찾습니다.
-                </p>
               </a>
               <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="아이언 피팅">
                 <div className="program-photo">
@@ -424,9 +409,6 @@ export default function Page() {
                   </svg>
                   아이언 · 웨지 피팅
                 </h3>
-                <p>
-                  거리 간격과 라이각을 세밀하게 조정합니다.
-                </p>
               </a>
               <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="풀백 피팅">
                 <div className="program-photo">
@@ -455,9 +437,6 @@ export default function Page() {
                   </svg>
                   풀백 피팅
                 </h3>
-                <p>
-                  클럽 전체의 연결과 밸런스를 설계합니다.
-                </p>
               </a>
             </div>
           </section>
@@ -482,9 +461,6 @@ export default function Page() {
 
                   <p className="service-concern">그립이 미끄럽거나 두께가 불편하다면</p>
                   <h3>그립 교체</h3>
-                  <p>
-                    마모와 두께를 확인하고, 손에 맞는 촉감과 그립을 비교합니다.
-                  </p>
                   <a href="tel:050713905980">그립 교체 문의 ↗</a>
                 </div>
               </article>
@@ -505,9 +481,6 @@ export default function Page() {
 
                   <p className="service-concern">샤프트 교체나 수리가 필요하다면</p>
                   <h3>클럽 점검 &amp; 수리 상담</h3>
-                  <p>
-                    클럽 상태에 맞는 수리와 세팅을 안내합니다.
-                  </p>
                   <a href="tel:050713905980">클럽 상태 상담 ↗</a>
                 </div>
               </article>
