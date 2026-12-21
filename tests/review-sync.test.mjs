@@ -20,7 +20,8 @@ test('partial or lazy-loaded collections cannot replace the existing snapshot',a
     assert.throws(()=>validateCollection({pendingPhotos:0,rows:[]},{text:85,keyword:61},'2026-12-15'),/Incomplete/);
     await assert.rejects(writeVerifiedSnapshot({checkedAt:'2026-12-15',counts:{text:85,keyword:61},reviews:[]},output));
     assert.equal(await fs.readFile(output,'utf8'),raw);
-    const unchanged=JSON.parse(raw);unchanged.checkedAt='2026-12-15';
+    const unchanged=JSON.parse(raw);
+    unchanged.checkedAt=new Date(Date.parse(unchanged.checkedAt+'T00:00:00Z')+86400000).toISOString().slice(0,10);
     assert.equal(await writeVerifiedSnapshot(unchanged,output),false);
     assert.equal(await fs.readFile(output,'utf8'),raw);
   } finally {await fs.rm(dir,{recursive:true,force:true});}
