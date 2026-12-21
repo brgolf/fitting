@@ -24,8 +24,11 @@ body .fitting-services>#care { background:#edf0e6; border-color:#d2ddc5; border-
 body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#e4eadc; }
 body .fitting-services .program-photo img.fullbag-product-photo { object-fit:cover; object-position:50% 100%; }
 body #care.fitting-care .care-grid article:first-child .care-photo-crop>img { object-fit:cover; object-position:50% 60%; }
-body #products .product-guide-grid img { object-fit:cover; object-position:center; }
-body #products #product-shafts img { object-position:50% 65%; }
+body .studio-products { grid-template-columns:minmax(0,1fr); }
+body #studio .studio-photo { height:260px; }
+@media(max-width:700px) {
+ body #studio .studio-photo { height:168px; }
+}
 body .fitting-services .tag { background:#e5ebdc; color:#617b50; }
 body #care.fitting-care .care-grid article>div:last-child>a { color:#597348; }
 body .service-guidance-call { background:#344b3d; border-color:#344b3d; color:#fff; }

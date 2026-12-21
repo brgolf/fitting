@@ -674,62 +674,6 @@ export default function Page() {
             </figure>
           </div>
         </section>
-        <section className="section product-guide compact-showcase" id="products">
-          <p className="eyebrow">제품 안내</p>
-          <h2>내 클럽을 이루는 세 가지 선택.</h2>
-          <p>취급 제품과 재고, 주문 가능한 브랜드는 상담 시 확인해 주세요.</p>
-          <div className="product-guide-grid">
-            <article id="product-clubs">
-              <img
-                src={sitePath("assets/product-club-iron.jpg")}
-                alt="실버 컬러 단조 아이언 헤드"
-                loading="lazy"
-                width={1200}
-                height={1200}
-              />
-              <h3>클럽</h3>
-              <details className="product-description"><summary>상세 안내</summary><p>
-                헤드 형태와 구성, 원하는 샷을 함께 살펴봅니다. 다른 클럽 제품과
-                피팅 체크 포인트는 이토보리 소개 글에서도 확인할 수 있습니다.
-              </p>
-              <a
-                href="https://blog.naver.com/yhjo0720/224132949745"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                이토보리 제품 소개 ↗
-              </a>
-            </details></article>
-            <article id="product-shafts">
-              <img
-                src={sitePath("assets/product-shaft-ventus.jpg")}
-                alt="잔디 위에 놓인 후지쿠라 벤투스 샤프트와 드라이버 헤드"
-                loading="lazy"
-              />
-              <h3>샤프트</h3>
-              <details className="product-description"><summary>상세 안내</summary><p>
-                스윙 템포와 무게감, 기존 클럽의 사용감을 바탕으로 상담합니다.
-                정확한 모델과 사양은 재고 확인 후 안내합니다.
-              </p>
-              <a href="tel:050713905980">샤프트 문의 ↗</a>
-            </details></article>
-            <article id="product-grips">
-              <img
-                src={sitePath("assets/grip-collection.jpg")}
-                alt="블루·레드·카키·크림·네이비·오렌지 컬러의 골프 그립"
-                loading="lazy"
-                width={966}
-                height={644}
-              />
-              <h3>그립</h3>
-              <details className="product-description"><summary>상세 안내</summary><p>
-                손에 맞는 두께와 질감, 선호하는 색상을 비교해 보세요. 그립 교체
-                가능 여부와 비용은 전화로 확인할 수 있습니다.
-              </p>
-              <a href="#care">그립 교체 안내 ↗</a>
-            </details></article>
-          </div>
-        </section>
         </div>
         <section className="section fitting-faq" id="faq">
           <div>

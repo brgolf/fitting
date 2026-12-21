@@ -85,7 +85,7 @@ export function HomeHeader() {
             <a href="#about">피팅 철학</a>
             <a href="#fitter">상담·피팅 과정</a>
             <a href="#programs">피팅·클럽 케어</a>
-            <a href="#studio">시설·제품 안내</a>
+            <a href="#studio">시설·장비 안내</a>
             <a href="#faq">자주 묻는 질문</a>
           </div>
         </details>
