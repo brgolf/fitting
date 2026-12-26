@@ -5,6 +5,7 @@ import { HomeHeader } from "@/components/HomeHeader";
 import { PhotoDialog } from "@/components/PhotoDialog";
 import { BlogPosts } from "@/components/BlogPosts";
 import { CustomerReviews } from "@/components/CustomerReviews";
+import { HeroVideo } from "@/components/HeroVideo";
 import { primarySiteUrl } from "@/lib/seo";
 
 const title = "부산 동래 바른골프피팅센터 | 정밀 골프 피팅·시타 예약";
@@ -70,7 +71,6 @@ export default function Page() {
       <HomeHeader />
       <main>
         <section className="hero cinematic-hero fitting-room-hero" id="home">
-          <div className="cinematic-background static-golf-background" aria-hidden="true"><img src={sitePath("assets/fitting-room-hero-local.png")} alt="" width={1792} height={1024} fetchPriority="high" /></div>
           <div className="cinematic-content">
             <p className="cinematic-eyebrow">BUSAN SAJIK / DATA-DRIVEN GOLF FITTING</p>
             <p className="cinematic-studio">부산 동래 바른골프피팅센터</p>
@@ -80,6 +80,7 @@ export default function Page() {
               <span className="cinematic-brand-qed"><img src={sitePath("assets/qed-brand-supplied.png")} alt="QED" width={447} height={447} /></span>
             </div>
             <p className="cinematic-description">스윙 분석부터 샤프트·헤드 최적 조합까지.<br />레이더와 초고속 카메라로 나에게 맞는 클럽을 찾습니다.</p>
+            <HeroVideo />
             <div className="cinematic-actions">
               <a className="naver-reservation-button" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer">네이버예약 <span aria-hidden="true">↗</span></a>
               <a className="cinematic-phone" href="tel:050713905980">전화 상담 <span aria-hidden="true">↗</span></a>
