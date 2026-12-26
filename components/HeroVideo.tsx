@@ -5,6 +5,7 @@ import { sitePath } from "@/lib/site-path";
 
 export function HeroVideo() {
   const video = useRef<HTMLVideoElement>(null);
+  const soundEnabledByUser = useRef(false);
   const [muted, setMuted] = useState(false);
 
   useEffect(() => {
@@ -21,11 +22,11 @@ export function HeroVideo() {
     return () => { active = false; };
   }, []);
 
-  function repeatSilently() {
+  function repeatVideo() {
     const player = video.current;
     if (!player) return;
-    player.muted = true;
-    setMuted(true);
+    player.muted = !soundEnabledByUser.current;
+    setMuted(player.muted);
     player.loop = true;
     player.currentTime = 0;
     void player.play().catch(() => {});
@@ -35,6 +36,7 @@ export function HeroVideo() {
     const player = video.current;
     if (!player) return;
     const nextMuted = !player.muted;
+    soundEnabledByUser.current = !nextMuted;
     player.muted = nextMuted;
     setMuted(nextMuted);
     void player.play().catch(() => {});
@@ -52,7 +54,7 @@ export function HeroVideo() {
           autoPlay
           playsInline
           preload="auto"
-          onEnded={repeatSilently}
+          onEnded={repeatVideo}
         />
       </div>
       <button className="hero-sound-toggle" type="button" onClick={toggleSound} aria-label={muted ? "영상 소리 켜기" : "영상 소리 끄기"}>

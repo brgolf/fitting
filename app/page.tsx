@@ -414,7 +414,7 @@ export default function Page() {
               <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="전체 클럽 점검·피팅">
                 <div className="program-photo">
                   <img
-                    src={sitePath("assets/fullbag-club-check.webp")}
+                    src={sitePath("assets/fullbag-club-check-bright.webp")}
                     alt="잔디 위에 놓인 드라이버, 아이언, 웨지와 퍼터"
                     loading="lazy"
                     className="fullbag-product-photo"
