@@ -22,7 +22,7 @@ body .consultation-process>.fitter-swing { border-color:#c8d3bb; box-shadow:0 10
 body .fitting-services>#programs { background:#eaf0e2; border-color:#d2ddc5; border-top-color:#8c9e70; }
 body .fitting-services>#care { background:#edf0e6; border-color:#d2ddc5; border-top-color:#aeba96; }
 body .fitting-services :is(.program-photo,.care-photo-crop),body #products .product-guide-grid img { background:#e4eadc; }
-body .fitting-services .program-photo img.fullbag-product-photo { object-fit:cover; object-position:50% 100%; }
+body .fitting-services .program-photo img.fullbag-product-photo { object-fit:cover; object-position:50% 48%; }
 body #care.fitting-care .care-grid article:first-child .care-photo-crop>img { object-fit:cover; object-position:50% 60%; }
 body .studio-products { grid-template-columns:minmax(0,1fr); }
 body #studio .studio-photo { height:260px; }

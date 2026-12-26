@@ -410,11 +410,11 @@ export default function Page() {
                   아이언 · 웨지 피팅
                 </h3>
               </a>
-              <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="풀백 피팅">
+              <a className="card" href="https://pcmap.place.naver.com/place/1759569518/booking" target="_blank" rel="noopener noreferrer" data-program="전체 클럽 점검·피팅">
                 <div className="program-photo">
                   <img
-                    src={sitePath("assets/fullbag-fitting.jpg")}
-                    alt="드라이버부터 아이언까지 구성한 맞춤 골프 클럽 세트"
+                    src={sitePath("assets/fullbag-club-check.webp")}
+                    alt="잔디 위에 놓인 드라이버, 아이언, 웨지와 퍼터"
                     loading="lazy"
                     className="fullbag-product-photo"
                   />
@@ -435,7 +435,7 @@ export default function Page() {
                     <rect x="5" y="7" width={14} height={14} rx="3"></rect>
                     <path d="M9 7V3m4 4V2m4 5V4M5 13h14M9 17h6"></path>
                   </svg>
-                  풀백 피팅
+                  전체 클럽 점검·피팅
                 </h3>
               </a>
             </div>

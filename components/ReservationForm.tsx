@@ -8,6 +8,7 @@ const programItems: Record<string, string> = {
   "드라이버 피팅": "스윙분석",
   "아이언 피팅": "스윙분석",
   "풀백 피팅": "클럽점검",
+  "전체 클럽 점검·피팅": "클럽점검",
 };
 
 export function ReservationForm() {
