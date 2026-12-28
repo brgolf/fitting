@@ -47,8 +47,8 @@ export function HeroVideo() {
       <div className="cinematic-background hero-video-background" aria-hidden="true">
         <video
           ref={video}
-          src={sitePath("assets/store-introduction-clean.mp4")}
-          poster={sitePath("assets/fitting-room-hero-local.png")}
+          src={sitePath("assets/store-introduction-selected.mp4")}
+          poster={sitePath("assets/store-introduction-selected-poster.jpg")}
           width={1280}
           height={720}
           autoPlay
